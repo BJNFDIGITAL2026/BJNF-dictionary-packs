@@ -165,13 +165,13 @@ class Rejections(Base):
     def test_key_must_match_input(self): self.bad(lambda r: r[0].update(key="other"), "lower-cased input")
     def test_latin_letters_in_telugu_target(self): self.bad(lambda r: r[0].update(target="alowd"), "outside the te script")
     def test_other_script_in_telugu_target(self): self.bad(lambda r: r[0].update(target="अल"), "outside the te script")
-    def test_translation_is_refused(self): self.bad(lambda r: r[2].update(target="పాఠశాల"), "meaning translation")
+    def test_translation_is_refused(self): self.bad(lambda r: r[3].update(target="పాఠశాల"), "meaning translation")
     def test_duplicate_entry(self): self.bad(lambda r: r.append(copy.deepcopy(r[0])), "duplicate entry")
     def test_unknown_source_is_quarantined(self): self.bad(lambda r: r[0].update(target_source_id="mystery"), "unknown target_source_id")
     def test_unknown_licence_is_quarantined(self): self.bad(lambda r: r[0].update(target_licence_id="MYSTERY"), "unknown target_licence_id")
     def test_licence_must_match_source(self): self.bad(lambda r: r[0].update(target_licence_id="CMUDICT-BSD-STYLE"), "does not match the licence of source")
-    def test_acronym_needs_capitals(self): self.bad(lambda r: r[10].update(input="Trs", key="trs"), "2-8 capital")
-    def test_acronym_case_handling(self): self.bad(lambda r: r[10].update(case_handling="fold"), "acronym-upper-only")
+    def test_acronym_needs_capitals(self): self.bad(lambda r: r[11].update(input="Trs", key="trs"), "2-8 capital")
+    def test_acronym_case_handling(self): self.bad(lambda r: r[11].update(case_handling="fold"), "acronym-upper-only")
     def test_bad_phonemes(self): self.bad(lambda r: r[0].update(phonemes="not phonemes!"), "phonemes must be")
     def test_non_nfc_target(self): self.bad(lambda r: r[0].update(target="\u0c15\u0c46\u0c56"), "not NFC-normalized")
 
@@ -203,7 +203,7 @@ class Rejections(Base):
         self.bad(m, "phonemes need pronunciation_source_id and pronunciation_licence_id")
 
     def test_pronunciation_provenance_without_phonemes_is_rejected(self):
-        def m(r): r[10].update(pronunciation_source_id="cmudict-74790861", pronunciation_licence_id="CMUDICT-BSD-STYLE")
+        def m(r): r[11].update(pronunciation_source_id="cmudict-74790861", pronunciation_licence_id="CMUDICT-BSD-STYLE")
         self.bad(m, "pronunciation provenance given without phonemes")
 
     def test_phonemes_must_exist_in_a_pronunciation_layer(self):
@@ -219,7 +219,7 @@ class Rejections(Base):
         self.assertTrue(any("is not the source of those phonemes" in e for e in errs), errs)
 
     def test_acronym_cannot_have_phonemes(self):
-        def m(r): r[10].update(phonemes="T IY1", pronunciation_source_id="cmudict-74790861", pronunciation_licence_id="CMUDICT-BSD-STYLE")
+        def m(r): r[11].update(phonemes="T IY1", pronunciation_source_id="cmudict-74790861", pronunciation_licence_id="CMUDICT-BSD-STYLE")
         errs = self.try_errors(m)
         self.assertTrue(any("acronym is spelled by letter names" in e for e in errs), errs)
 
@@ -242,10 +242,10 @@ class Rejections(Base):
 
     # ---- Telugu acronym U+200C placement ----
     def test_stray_zwnj_in_acronym_is_rejected(self):
-        self.bad(lambda r: r[10].update(target="\u200c" + r[10]["target"]), "U+200C must stand between a virama and the next Telugu letter")
+        self.bad(lambda r: r[11].update(target="\u200c" + r[11]["target"]), "U+200C must stand between a virama and the next Telugu letter")
 
     def test_zwnj_after_a_vowel_sign_is_rejected(self):
-        self.bad(lambda r: r[12].update(target="\u0c1f\u0c40\u200c\u0c21\u0c40\u0c2a\u0c40"), "U+200C must stand between a virama")
+        self.bad(lambda r: r[13].update(target="\u0c1f\u0c40\u200c\u0c21\u0c40\u0c2a\u0c40"), "U+200C must stand between a virama")
 
     def test_pronunciation_bad_phonemes(self): self.bad(lambda r: r[0].update(phonemes="aa bb"), "phonemes must be", self.PR)
     def test_pronunciation_duplicate(self): self.bad(lambda r: r.append(copy.deepcopy(r[0])), "duplicate key and variant", self.PR)

@@ -34,3 +34,6 @@ allowed అలౌడ్, union యూనియన్, school స్కూల్,
 ## Notes for Stage 2 (not started)
 - The current app's `TeluguAcronym.spell` yields టీఆర్ఎస్ / బీజేఎన్ఎఫ్ without U+200C; Stage 2 must change this with regression tests.
 - Indian English override file is empty: no pronunciation is invented without a reviewer.
+
+## Addendum 2026-12-01 (Stage 2 review, Part 3)
+- Added `indian` (CMUdict `indian IH1 N D IY0 AH0 N`, line 59340 of the pinned file; Telugu ఇండియన్, owner-supplied) to the Telugu samples and the pronunciation samples; `union` (line 125750) was already verified. 14 Telugu entries and 13 pronunciation entries now; all still NOT NATIVE-APPROVED, source still not production-verified (P3 pending).

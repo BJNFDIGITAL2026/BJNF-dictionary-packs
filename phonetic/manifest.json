@@ -10,9 +10,9 @@
       "version": 1,
       "path": "phonetic/en-to-te/1/entries.jsonl",
       "publish": false,
-      "sha256": "9dc96373a2ba2820e5b9030bd98b91e76e85fdbf2f14238aeca9b30fe088120e",
-      "bytes": 6464,
-      "entries": 13
+      "sha256": "493fe9b169c575711b8d25373dea1e031fbee92791b20c1f4f6e4ce290d4e723",
+      "bytes": 6963,
+      "entries": 14
     }
   ],
   "pronunciation_layers": [
@@ -22,9 +22,9 @@
       "version": 1,
       "path": "phonetic/pronunciations/en-us-cmudict/1/sample_entries.jsonl",
       "publish": false,
-      "sha256": "3fd3194733335b2c3d50ad4905aff73ed78b05a3704fb26a3ad656ca35773c05",
-      "bytes": 3422,
-      "entries": 12
+      "sha256": "6ef5cf7f90206cb6148899059b6b098b7e50d50aeac03e193eb421f3b832ea71",
+      "bytes": 3706,
+      "entries": 13
     },
     {
       "id": "en-in-bjnf",
