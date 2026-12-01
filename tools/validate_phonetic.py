@@ -28,10 +28,12 @@ SRC_RE = re.compile(r"^[a-z0-9][a-z0-9._\-]{1,63}$")
 LIC_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._\-]{1,63}$")
 PH_RE = re.compile(r"^[A-Z]{1,3}[0-2]?( [A-Z]{1,3}[0-2]?)*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-ENTRY_REQUIRED = ["input", "key", "lang", "target", "alternates", "acronym", "case_handling", "source_id", "licence_id", "review_status", "native_approval"]
-ENTRY_ALLOWED = set(ENTRY_REQUIRED) | {"phonemes", "reviewed_by", "reviewed_at", "notes"}
+# Provenance is recorded separately: the target spelling (who wrote the Telugu etc.) and the pronunciation (where the phonemes came from).
+ENTRY_REQUIRED = ["input", "key", "lang", "target", "alternates", "acronym", "case_handling", "target_source_id", "target_licence_id", "review_status", "native_approval"]
+ENTRY_ALLOWED = set(ENTRY_REQUIRED) | {"phonemes", "pronunciation_source_id", "pronunciation_licence_id", "reviewed_by", "reviewed_at", "notes"}
 PRON_REQUIRED = ["key", "variant", "phonemes", "layer", "source_id", "licence_id", "review_status"]
-PRON_ALLOWED = set(PRON_REQUIRED) | {"dialect", "source_line", "reason"}
+PRON_ALLOWED = set(PRON_REQUIRED) | {"dialect", "source_line", "source_ref", "reason"}
+SOURCE_KINDS = ("pronunciation", "target-spelling")
 # Licence ids that can never be used (the BJNF Legal Safe Data Policy forbids non-commercial data).
 FORBIDDEN_LICENCE = re.compile(r"(^|[-_.])NC([-_.]|$)|NONCOMMERCIAL|NON-COMMERCIAL", re.I)
 
@@ -135,21 +137,33 @@ def check_registry(root, rep):
         where = f"sources.json[{sid}]"
         if not isinstance(sid, str) or not SRC_RE.match(sid): rep.err(where, "bad source id")
         if s.get("licence_id") not in lic: rep.err(where, f"unknown licence_id {s.get('licence_id')!r} (quarantine)")
+        if s.get("kind") not in SOURCE_KINDS: rep.err(where, f"kind must be one of {SOURCE_KINDS}")
+        if s.get("kind") == "pronunciation" and s.get("verified_upstream"):
+            for k in ("upstream_commit", "file_sha256"):
+                if not re.fullmatch(r"[0-9a-f]{40}" if k == "upstream_commit" else r"[0-9a-f]{64}", str(s.get(k, ""))): rep.err(where, f"a verified pronunciation source needs a pinned {k}")
+            if not isinstance(s.get("file_bytes"), int) or s["file_bytes"] <= 0: rep.err(where, "a verified pronunciation source needs file_bytes")
     return lic, src
 
 
-def check_common(where, e, lic, src, rep, production):
-    sid, lid = e.get("source_id"), e.get("licence_id")
-    if not isinstance(sid, str) or not SRC_RE.match(sid): rep.err(where, "bad source_id")
-    elif sid not in src: rep.err(where, f"unknown source_id {sid!r} (quarantine: unknown provenance)")
-    if not isinstance(lid, str) or not LIC_RE.match(lid): rep.err(where, "bad licence_id")
-    elif lid not in lic: rep.err(where, f"unknown licence_id {lid!r} (quarantine: unknown licence)")
-    elif isinstance(lid, str) and FORBIDDEN_LICENCE.search(lid): rep.err(where, "non-commercial licence is forbidden")
-    if sid in src and lid in lic and src[sid].get("licence_id") != lid:
-        rep.err(where, f"licence_id {lid!r} does not match the licence of source {sid!r}")
-    if sid in src and not src[sid].get("verified_upstream"):
+def check_provenance(where, label, sid, lid, kind, lic, src, rep, production):
+    """One provenance pair (source id + licence id) of the given kind. label is target or pronunciation."""
+    if not isinstance(sid, str) or not SRC_RE.match(sid):
+        rep.err(where, f"bad {label}_source_id"); return
+    if sid not in src:
+        rep.err(where, f"unknown {label}_source_id {sid!r} (quarantine: unknown provenance)"); return
+    if not isinstance(lid, str) or not LIC_RE.match(lid):
+        rep.err(where, f"bad {label}_licence_id"); return
+    if lid not in lic:
+        rep.err(where, f"unknown {label}_licence_id {lid!r} (quarantine: unknown licence)"); return
+    if FORBIDDEN_LICENCE.search(lid): rep.err(where, "non-commercial licence is forbidden")
+    if src[sid].get("kind") != kind:
+        rep.err(where, f"{label} provenance points to source {sid!r} of kind {src[sid].get('kind')!r}; a {label} must come from a {kind!r} source")
+    if src[sid].get("licence_id") != lid:
+        rep.err(where, f"{label}_licence_id {lid!r} does not match the licence of source {sid!r}")
+    if not src[sid].get("verified_upstream"):
         (rep.err if production else rep.warn)(where, f"source {sid!r} is not verified against upstream (sample data only)")
-    if lid in lic and not lic[lid].get("production_ok"):
+    if production and not src[sid].get("production_verified"): rep.err(where, f"source {sid!r} is not production-verified")
+    if not lic[lid].get("production_ok"):
         (rep.err if production else rep.warn)(where, f"licence {lid!r} is not marked production_ok")
 
 
@@ -176,7 +190,7 @@ def load_blocklist(root):
     return bl
 
 
-def check_entries(root, path, lic, src, rep, production, blocklist):
+def check_entries(root, path, lic, src, rep, production, blocklist, pron_index):
     rows = load_jsonl(os.path.join(root, path), rep)
     seen = set()
     for n, e in rows:
@@ -214,10 +228,34 @@ def check_entries(root, path, lic, src, rep, production, blocklist):
         dup = (key, lang, e.get("acronym"), target)
         if dup in seen: rep.err(where, "duplicate entry (same key, language, target)")
         seen.add(dup)
-        check_common(where, e, lic, src, rep, production)
+        check_provenance(where, "target", e.get("target_source_id"), e.get("target_licence_id"), "target-spelling", lic, src, rep, production)
+        has_ph = "phonemes" in e
+        has_pp = "pronunciation_source_id" in e or "pronunciation_licence_id" in e
+        if has_ph:
+            if "pronunciation_source_id" not in e or "pronunciation_licence_id" not in e:
+                rep.err(where, "phonemes need pronunciation_source_id and pronunciation_licence_id (provenance of the pronunciation)")
+            else:
+                check_provenance(where, "pronunciation", e.get("pronunciation_source_id"), e.get("pronunciation_licence_id"), "pronunciation", lic, src, rep, production)
+                hit = pron_index.get((key, e.get("phonemes")))
+                if hit is None: rep.err(where, "phonemes are not found in any pronunciation layer for this key")
+                elif e.get("pronunciation_source_id") not in hit: rep.err(where, f"pronunciation_source_id {e.get('pronunciation_source_id')!r} is not the source of those phonemes (layers say {sorted(hit)})")
+        elif has_pp:
+            rep.err(where, "pronunciation provenance given without phonemes")
+        if e.get("acronym") is True and has_ph: rep.err(where, "an acronym is spelled by letter names; it has no pronunciation phonemes")
+        if e.get("acronym") is True and lang == "te" and isinstance(target, str): check_telugu_acronym_zwnj(where, target, rep)
         check_review(where, e, rep)
     rep.stats[path] = len(rows)
     return rows
+
+
+def check_telugu_acronym_zwnj(where, target, rep):
+    """U+200C may only stand between a virama (U+0C4D) and the next Telugu letter (never first, last, doubled or after another sign)."""
+    for i, ch in enumerate(target):
+        if ch != "\u200c": continue
+        prev = target[i - 1] if i > 0 else ""
+        nxt = target[i + 1] if i + 1 < len(target) else ""
+        if prev != "\u0c4d" or not nxt or not ("\u0c05" <= nxt <= "\u0c39"):
+            rep.err(where, "U+200C must stand between a virama and the next Telugu letter")
 
 
 def check_pron(root, path, lic, src, rep, production, expect_layer):
@@ -239,7 +277,7 @@ def check_pron(root, path, lic, src, rep, production, expect_layer):
             if e.get("dialect") != "en-IN": rep.err(where, "an override must have dialect en-IN")
         if (e.get("key"), e.get("variant")) in seen: rep.err(where, "duplicate key and variant")
         seen.add((e.get("key"), e.get("variant")))
-        check_common(where, e, lic, src, rep, production)
+        check_provenance(where, "pronunciation", e.get("source_id"), e.get("licence_id"), "pronunciation", lic, src, rep, production)
         rs = e.get("review_status")
         if rs not in REVIEW: rep.err(where, f"review_status must be one of {REVIEW}")
         if rs == "native-approved": rep.err(where, "pronunciation entries are never native-approved here (only target spellings are)")
@@ -281,8 +319,11 @@ def validate(root, production=False):
     blocklist = load_blocklist(root)
     m = check_manifest(root, rep, production)
     if m:
-        for d in m.get("datasets", []): check_entries(root, d["path"], lic, src, rep, production, blocklist)
-        for d in m.get("pronunciation_layers", []): check_pron(root, d["path"], lic, src, rep, production, d.get("layer"))
+        pron_index = {}
+        for d in m.get("pronunciation_layers", []):
+            for _, r in check_pron(root, d["path"], lic, src, rep, production, d.get("layer")):
+                pron_index.setdefault((r.get("key"), r.get("phonemes")), set()).add(r.get("source_id"))
+        for d in m.get("datasets", []): check_entries(root, d["path"], lic, src, rep, production, blocklist, pron_index)
     # the root word-pack contract must be untouched by this layer
     try:
         root_m = read_json(os.path.join(root, "manifest.json"))

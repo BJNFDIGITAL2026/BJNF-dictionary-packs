@@ -2,30 +2,37 @@
   "schema": 1,
   "sources": [
     {
-      "id": "cmudict-0.7b",
-      "name": "CMU Pronouncing Dictionary 0.7b (General American English)",
+      "id": "cmudict-74790861",
+      "kind": "pronunciation",
+      "name": "CMU Pronouncing Dictionary, upstream master at commit 74790861 (General American English)",
       "licence_id": "CMUDICT-BSD-STYLE",
       "upstream": "https://github.com/cmusphinx/cmudict",
-      "version": "0.07 (cmudict-0.7b, 2015-07-15)",
-      "read_from": "https://huggingface.co/unity/sentis-jets-text-to-speech/raw/61a1454e793a42b232f1247a1d2b608553854594/phoneme_dict.txt",
+      "upstream_commit": "74790861f652b15e4ac49015a90074ad62a27690",
+      "upstream_commit_date": "2025-10-24T13:40:26-04:00",
+      "upstream_commit_subject": "Merge pull request #44 from cmusphinx/kal-make-ps-dict",
+      "file": "cmudict.dict",
+      "file_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "file_bytes": 3618488,
+      "licence_file_sha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a",
+      "version": "upstream master @ 74790861 (the file itself carries no version header; earlier releases were numbered 0.7b)",
       "retrieved": "2026-12-01",
-      "verified_upstream": false,
-      "upstream_commit": "PENDING",
-      "upstream_sha256": "PENDING",
-      "notes": "Sample lines only. Verify against upstream before any production use (see licenses/phonetic/CMUDICT_NOTICE.md)."
+      "retrieval_method": "git clone --depth 1 https://github.com/cmusphinx/cmudict.git (HEAD = refs/heads/master = 74790861...)",
+      "verified_upstream": true,
+      "verification": "P2 VERIFIED 2026-12-01: all sample lines compared with the pinned cmudict.dict (tools/verify_cmudict_samples.py)",
+      "production_verified": false,
+      "notes": "Not production-verified: licence P3 (commercial redistribution confirmation) is still pending the owner."
     },
     {
       "id": "bjnf-owner-spec-2026-12-01",
+      "kind": "target-spelling",
       "name": "Owner's example table in the BJNF Phonetic Transliteration task document (2026-12-01)",
       "licence_id": "BJNF-OWNED",
       "upstream": "",
       "version": "1",
-      "read_from": "owner task document",
       "retrieved": "2026-12-01",
       "verified_upstream": true,
-      "upstream_commit": "",
-      "upstream_sha256": "",
-      "notes": "Telugu spellings supplied by the owner. Not reviewed by a native speaker."
+      "production_verified": false,
+      "notes": "Telugu target spellings and acronym letter-name spellings supplied by the owner. Not reviewed by a native speaker."
     }
   ]
 }

@@ -12,8 +12,8 @@
     "alternates",
     "acronym",
     "case_handling",
-    "source_id",
-    "licence_id",
+    "target_source_id",
+    "target_licence_id",
     "review_status",
     "native_approval"
   ],
@@ -88,15 +88,25 @@
       "pattern": "^[A-Z]{1,3}[0-2]?( [A-Z]{1,3}[0-2]?)*$",
       "description": "ARPAbet phonemes used for this entry (optional)."
     },
-    "source_id": {
+    "target_source_id": {
       "type": "string",
       "pattern": "^[a-z0-9][a-z0-9._\\-]{1,63}$",
-      "description": "Id in phonetic/sources.json."
+      "description": "Source (kind target-spelling) of the target-script spelling, id in phonetic/sources.json."
     },
-    "licence_id": {
+    "target_licence_id": {
       "type": "string",
       "pattern": "^[A-Za-z0-9][A-Za-z0-9._\\-]{1,63}$",
-      "description": "Id in phonetic/licences.json."
+      "description": "Licence of the target spelling."
+    },
+    "pronunciation_source_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._\\-]{1,63}$",
+      "description": "Source (kind pronunciation) of the phonemes. Required when phonemes are given, forbidden otherwise."
+    },
+    "pronunciation_licence_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._\\-]{1,63}$",
+      "description": "Licence of the pronunciation source."
     },
     "review_status": {
       "enum": [
@@ -125,5 +135,6 @@
       "type": "string",
       "maxLength": 300
     }
-  }
+  },
+  "description": "Target spelling provenance (target_*) and pronunciation provenance (pronunciation_*) are separate: never attribute both to the same source unless it really supplied both."
 }

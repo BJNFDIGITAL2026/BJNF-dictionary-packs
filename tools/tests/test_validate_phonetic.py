@@ -39,6 +39,13 @@ class Base(unittest.TestCase):
 
     def errors(self, production=False): return v.validate(self.tmp, production).errors
 
+    def try_errors(self, mutate, rel=None):
+        rel = rel or self.TE
+        rows = self.rows(rel)
+        mutate(rows)
+        self.write_rows(rel, rows)
+        return self.errors()
+
     TE = "phonetic/en-to-te/1/entries.jsonl"
     PR = "phonetic/pronunciations/en-us-cmudict/1/sample_entries.jsonl"
 
@@ -72,9 +79,66 @@ class SampleData(Base):
             self.assertNotIn(r["target"], ("పాఠశాల", "ఆరోగ్యం", "ప్రభుత్వం"))
 
     def test_every_entry_keeps_source_and_licence(self):
-        for rel in (self.TE, self.PR):
-            for r in self.rows(rel):
-                self.assertTrue(r["source_id"] and r["licence_id"])
+        for r in self.rows(self.TE):
+            self.assertTrue(r["target_source_id"] and r["target_licence_id"])
+            self.assertNotIn("source_id", r)
+            self.assertNotIn("licence_id", r)
+        for r in self.rows(self.PR):
+            self.assertTrue(r["source_id"] and r["licence_id"] and r["source_ref"])
+
+    def test_target_and_pronunciation_provenance_are_separate(self):
+        for r in self.rows(self.TE):
+            self.assertEqual((r["target_source_id"], r["target_licence_id"]), ("bjnf-owner-spec-2026-12-01", "BJNF-OWNED"))
+            if r["acronym"]:
+                self.assertNotIn("phonemes", r)
+                self.assertNotIn("pronunciation_source_id", r)
+            else:
+                self.assertEqual((r["pronunciation_source_id"], r["pronunciation_licence_id"]), ("cmudict-74790861", "CMUDICT-BSD-STYLE"))
+
+    def test_pinned_cmudict_source_record(self):
+        src = {x["id"]: x for x in v.read_json(self.path("phonetic/sources.json"))["sources"]}["cmudict-74790861"]
+        self.assertEqual(src["upstream_commit"], "74790861f652b15e4ac49015a90074ad62a27690")
+        self.assertEqual(src["file_sha256"], "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22")
+        self.assertEqual(src["file_bytes"], 3618488)
+        self.assertEqual(src["kind"], "pronunciation")
+        self.assertFalse(src["production_verified"])
+
+    def test_licence_text_is_the_verified_upstream_text(self):
+        import hashlib
+        b = v.read_bytes(self.path("licenses/phonetic/CMUDICT_LICENSE.txt"))
+        self.assertEqual(hashlib.sha256(b).hexdigest(), "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a")
+        text = b.decode("utf-8")
+        self.assertIn("Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.", text)
+        self.assertIn("1. Redistributions of source code must retain the above copyright", text)
+        self.assertIn("2. Redistributions in binary form must reproduce the above copyright", text)
+        self.assertIn("THIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND", text)
+
+    def test_government_uses_the_cmudict_variant_that_matches_the_owner_spelling(self):
+        gov = [r for r in self.rows(self.TE) if r["key"] == "government"][0]
+        self.assertEqual(gov["phonemes"], "G AH1 V ER0 N M AH0 N T")
+        variants = {r["variant"]: r["phonemes"] for r in self.rows(self.PR) if r["key"] == "government"}
+        self.assertEqual(variants[1], gov["phonemes"])
+        self.assertEqual(variants[0], "G AH1 V ER0 M AH0 N T")
+
+    def test_acronym_exact_code_points(self):
+        exp = {
+            "TRS": [0x0C1F, 0x0C40, 0x0C06, 0x0C30, 0x0C4D, 0x200C, 0x0C0E, 0x0C38, 0x0C4D],
+            "BJNF": [0x0C2C, 0x0C40, 0x0C1C, 0x0C47, 0x0C0E, 0x0C28, 0x0C4D, 0x200C, 0x0C0E, 0x0C2B, 0x0C4D],
+            "TDP": [0x0C1F, 0x0C40, 0x0C21, 0x0C40, 0x0C2A, 0x0C40],
+        }
+        got = {r["input"]: r["target"] for r in self.rows(self.TE) if r["acronym"]}
+        for k, cps in exp.items():
+            self.assertEqual([ord(c) for c in got[k]], cps, k)
+
+    def test_acronym_owner_literals(self):
+        # the strings exactly as the owner wrote them (TRS and BJNF contain U+200C)
+        got = {r["input"]: r["target"] for r in self.rows(self.TE) if r["acronym"]}
+        self.assertEqual(got["TRS"], "\u0c1f\u0c40\u0c06\u0c30\u0c4d\u200c\u0c0e\u0c38\u0c4d")
+        self.assertEqual(got["BJNF"], "\u0c2c\u0c40\u0c1c\u0c47\u0c0e\u0c28\u0c4d\u200c\u0c0e\u0c2b\u0c4d")
+        self.assertEqual(got["TDP"], "\u0c1f\u0c40\u0c21\u0c40\u0c2a\u0c40")
+        self.assertEqual(got["TRS"].count("\u200c"), 1)
+        self.assertEqual(got["BJNF"].count("\u200c"), 1)
+        self.assertEqual(got["TDP"].count("\u200c"), 0)
 
     def test_override_file_exists_and_is_empty(self):
         self.assertEqual(self.rows("phonetic/overrides/en-in-bjnf/1/entries.jsonl"), [])
@@ -94,7 +158,7 @@ class Rejections(Base):
         errs = self.errors()
         self.assertTrue(any(expect in e for e in errs), (expect, errs))
 
-    def test_missing_field(self): self.bad(lambda r: r[0].pop("licence_id"), "missing field licence_id")
+    def test_missing_field(self): self.bad(lambda r: r[0].pop("target_licence_id"), "missing field target_licence_id")
     def test_unknown_field(self): self.bad(lambda r: r[0].update(extra=1), "unknown field")
     def test_bad_language(self): self.bad(lambda r: r[0].update(lang="xx"), "lang is not one of")
     def test_key_must_be_lowercase_input(self): self.bad(lambda r: r[0].update(key="Allowed"), "key must be lower-case")
@@ -103,9 +167,9 @@ class Rejections(Base):
     def test_other_script_in_telugu_target(self): self.bad(lambda r: r[0].update(target="अल"), "outside the te script")
     def test_translation_is_refused(self): self.bad(lambda r: r[2].update(target="పాఠశాల"), "meaning translation")
     def test_duplicate_entry(self): self.bad(lambda r: r.append(copy.deepcopy(r[0])), "duplicate entry")
-    def test_unknown_source_is_quarantined(self): self.bad(lambda r: r[0].update(source_id="mystery"), "unknown source_id")
-    def test_unknown_licence_is_quarantined(self): self.bad(lambda r: r[0].update(licence_id="MYSTERY"), "unknown licence_id")
-    def test_licence_must_match_source(self): self.bad(lambda r: r[0].update(licence_id="CMUDICT-BSD-STYLE"), "does not match the licence of source")
+    def test_unknown_source_is_quarantined(self): self.bad(lambda r: r[0].update(target_source_id="mystery"), "unknown target_source_id")
+    def test_unknown_licence_is_quarantined(self): self.bad(lambda r: r[0].update(target_licence_id="MYSTERY"), "unknown target_licence_id")
+    def test_licence_must_match_source(self): self.bad(lambda r: r[0].update(target_licence_id="CMUDICT-BSD-STYLE"), "does not match the licence of source")
     def test_acronym_needs_capitals(self): self.bad(lambda r: r[10].update(input="Trs", key="trs"), "2-8 capital")
     def test_acronym_case_handling(self): self.bad(lambda r: r[10].update(case_handling="fold"), "acronym-upper-only")
     def test_bad_phonemes(self): self.bad(lambda r: r[0].update(phonemes="not phonemes!"), "phonemes must be")
@@ -118,6 +182,70 @@ class Rejections(Base):
         self.bad(lambda r: r[0].update(native_approval="NATIVE-APPROVED", review_status="auto-generated", reviewed_by="x", reviewed_at="2026-12-01"), "can never be native-approved")
 
     def test_native_approved_status_needs_flag(self): self.bad(lambda r: r[0].update(review_status="native-approved"), "requires native_approval")
+
+    # ---- provenance separation (Stage 1 correction C) ----
+    def test_old_single_source_fields_are_rejected(self):
+        def m(r): r[0].update(source_id="bjnf-owner-spec-2026-12-01", licence_id="BJNF-OWNED")
+        self.bad(m, "unknown field source_id")
+
+    def test_both_provenances_attributed_to_the_owner_is_rejected(self):
+        def m(r): r[0].update(pronunciation_source_id="bjnf-owner-spec-2026-12-01", pronunciation_licence_id="BJNF-OWNED")
+        errs = self.try_errors(m)
+        self.assertTrue(any("must come from a 'pronunciation' source" in e for e in errs), errs)
+
+    def test_target_attributed_to_cmudict_is_rejected(self):
+        def m(r): r[0].update(target_source_id="cmudict-74790861", target_licence_id="CMUDICT-BSD-STYLE")
+        errs = self.try_errors(m)
+        self.assertTrue(any("must come from a 'target-spelling' source" in e for e in errs), errs)
+
+    def test_phonemes_need_pronunciation_provenance(self):
+        def m(r): r[0].pop("pronunciation_source_id"); r[0].pop("pronunciation_licence_id")
+        self.bad(m, "phonemes need pronunciation_source_id and pronunciation_licence_id")
+
+    def test_pronunciation_provenance_without_phonemes_is_rejected(self):
+        def m(r): r[10].update(pronunciation_source_id="cmudict-74790861", pronunciation_licence_id="CMUDICT-BSD-STYLE")
+        self.bad(m, "pronunciation provenance given without phonemes")
+
+    def test_phonemes_must_exist_in_a_pronunciation_layer(self):
+        self.bad(lambda r: r[0].update(phonemes="AH0 L AW1 T"), "not found in any pronunciation layer")
+
+    def test_pronunciation_source_must_be_the_layers_source(self):
+        lp = self.path("phonetic/sources.json")
+        d = v.read_json(lp)
+        d["sources"].append({"id": "other-pron", "kind": "pronunciation", "licence_id": "CMUDICT-BSD-STYLE", "verified_upstream": False})
+        v.write_text(lp, json.dumps(d))
+        def m(r): r[0].update(pronunciation_source_id="other-pron")
+        errs = self.try_errors(m)
+        self.assertTrue(any("is not the source of those phonemes" in e for e in errs), errs)
+
+    def test_acronym_cannot_have_phonemes(self):
+        def m(r): r[10].update(phonemes="T IY1", pronunciation_source_id="cmudict-74790861", pronunciation_licence_id="CMUDICT-BSD-STYLE")
+        errs = self.try_errors(m)
+        self.assertTrue(any("acronym is spelled by letter names" in e for e in errs), errs)
+
+    def test_source_kind_is_required_and_checked(self):
+        lp = self.path("phonetic/sources.json")
+        d = v.read_json(lp)
+        d["sources"][1]["kind"] = "whatever"
+        v.write_text(lp, json.dumps(d))
+        self.assertTrue(any("kind must be one of" in e for e in self.errors()))
+
+    def test_verified_pronunciation_source_needs_pinned_commit_and_hash(self):
+        lp = self.path("phonetic/sources.json")
+        d = v.read_json(lp)
+        d["sources"][0]["upstream_commit"] = "PENDING"
+        v.write_text(lp, json.dumps(d))
+        self.assertTrue(any("pinned upstream_commit" in e for e in self.errors()))
+
+    def test_production_needs_production_verified_source(self):
+        self.assertTrue(any("not production-verified" in e for e in self.errors(production=True)))
+
+    # ---- Telugu acronym U+200C placement ----
+    def test_stray_zwnj_in_acronym_is_rejected(self):
+        self.bad(lambda r: r[10].update(target="\u200c" + r[10]["target"]), "U+200C must stand between a virama and the next Telugu letter")
+
+    def test_zwnj_after_a_vowel_sign_is_rejected(self):
+        self.bad(lambda r: r[12].update(target="\u0c1f\u0c40\u200c\u0c21\u0c40\u0c2a\u0c40"), "U+200C must stand between a virama")
 
     def test_pronunciation_bad_phonemes(self): self.bad(lambda r: r[0].update(phonemes="aa bb"), "phonemes must be", self.PR)
     def test_pronunciation_duplicate(self): self.bad(lambda r: r.append(copy.deepcopy(r[0])), "duplicate key and variant", self.PR)
@@ -197,6 +325,27 @@ class SchemaConsistency(unittest.TestCase):
         jsonschema.Draft202012Validator.check_schema(sp)
         for line in v.read_text(os.path.join(ROOT, "phonetic/pronunciations/en-us-cmudict/1/sample_entries.jsonl")).splitlines():
             jsonschema.validate(json.loads(line), sp)
+
+
+class VerifyTool(unittest.TestCase):
+    def test_parse_cmudict_reads_variants_and_comments(self):
+        import verify_cmudict_samples as vc
+        idx = vc.parse_cmudict("hello HH AH0 L OW1\nhello(2) HH EH0 L OW1\nx Y Z # a comment\n")
+        self.assertEqual(idx[("hello", 0)][0], "HH AH0 L OW1")
+        self.assertEqual(idx[("hello", 1)][0], "HH EH0 L OW1")
+        self.assertEqual(idx[("x", 0)][0], "Y Z")
+        self.assertEqual(idx[("hello", 1)][1], 2)
+
+    def test_wrong_file_is_refused(self):
+        import verify_cmudict_samples as vc
+        d = tempfile.mkdtemp()
+        try:
+            f = os.path.join(d, "cmudict.dict")
+            with open(f, "w") as fh: fh.write("allowed AH0 L AW1 D\n")
+            checked, problems = vc.verify(ROOT, f)
+            self.assertTrue(problems and "not the pinned file" in problems[0])
+        finally:
+            shutil.rmtree(d, ignore_errors=True)
 
 
 if __name__ == "__main__":

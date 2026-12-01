@@ -8,7 +8,7 @@
       "attribution_required": true,
       "text_file": "licenses/phonetic/CMUDICT_LICENSE.txt",
       "notice_file": "licenses/phonetic/CMUDICT_NOTICE.md",
-      "verification": "text-compared-in-two-copies; upstream-LICENSE-not-yet-opened",
+      "verification": "P1 VERIFIED 2026-12-01: text identical to https://github.com/cmusphinx/cmudict/blob/master/LICENSE (owner inspection + byte comparison with commit 74790861f652b15e4ac49015a90074ad62a27690); P3 (commercial redistribution confirmation) PENDING owner",
       "production_ok": false
     },
     {

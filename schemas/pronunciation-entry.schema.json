@@ -66,6 +66,11 @@
       "type": "string",
       "maxLength": 300,
       "description": "Required for overrides: why the Indian English pronunciation differs."
+    },
+    "source_ref": {
+      "type": "string",
+      "maxLength": 120,
+      "description": "File and line in the pinned source, e.g. cmudict.dict:3001."
     }
   }
 }
