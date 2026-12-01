@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "licences": [
+    {
+      "id": "CMUDICT-BSD-STYLE",
+      "name": "CMU Pronouncing Dictionary licence (BSD-style, Carnegie Mellon University)",
+      "commercial_use_ok": true,
+      "attribution_required": true,
+      "text_file": "licenses/phonetic/CMUDICT_LICENSE.txt",
+      "notice_file": "licenses/phonetic/CMUDICT_NOTICE.md",
+      "verification": "text-compared-in-two-copies; upstream-LICENSE-not-yet-opened",
+      "production_ok": false
+    },
+    {
+      "id": "BJNF-OWNED",
+      "name": "Written or supplied by BJNF (owner examples); BJNF holds the rights",
+      "commercial_use_ok": true,
+      "attribution_required": false,
+      "text_file": "",
+      "notice_file": "",
+      "verification": "owner-supplied",
+      "production_ok": false
+    }
+  ]
+}

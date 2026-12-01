@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "kind": "phonetic",
+  "status": "stage1-sample-not-published",
+  "note": "Separate from the root manifest.json (word packs, schema 1). The app does not read this file yet.",
+  "datasets": [
+    {
+      "id": "en-to-te",
+      "lang": "te",
+      "version": 1,
+      "path": "phonetic/en-to-te/1/entries.jsonl",
+      "publish": false,
+      "sha256": "ff27072891bf4467b82b750e1596698a6c6cad91d24f37facf03a329170614ee",
+      "bytes": 5013,
+      "entries": 13
+    }
+  ],
+  "pronunciation_layers": [
+    {
+      "id": "en-us-cmudict",
+      "layer": "base",
+      "version": 1,
+      "path": "phonetic/pronunciations/en-us-cmudict/1/sample_entries.jsonl",
+      "publish": false,
+      "sha256": "0170b5853839cd141086eb4fab356a363bc89c0c597ac0da06f1533b3a43edac",
+      "bytes": 2690,
+      "entries": 11
+    },
+    {
+      "id": "en-in-bjnf",
+      "layer": "override",
+      "version": 1,
+      "path": "phonetic/overrides/en-in-bjnf/1/entries.jsonl",
+      "publish": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "entries": 0
+    }
+  ]
+}

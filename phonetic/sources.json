@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "id": "cmudict-0.7b",
+      "name": "CMU Pronouncing Dictionary 0.7b (General American English)",
+      "licence_id": "CMUDICT-BSD-STYLE",
+      "upstream": "https://github.com/cmusphinx/cmudict",
+      "version": "0.07 (cmudict-0.7b, 2015-07-15)",
+      "read_from": "https://huggingface.co/unity/sentis-jets-text-to-speech/raw/61a1454e793a42b232f1247a1d2b608553854594/phoneme_dict.txt",
+      "retrieved": "2026-12-01",
+      "verified_upstream": false,
+      "upstream_commit": "PENDING",
+      "upstream_sha256": "PENDING",
+      "notes": "Sample lines only. Verify against upstream before any production use (see licenses/phonetic/CMUDICT_NOTICE.md)."
+    },
+    {
+      "id": "bjnf-owner-spec-2026-12-01",
+      "name": "Owner's example table in the BJNF Phonetic Transliteration task document (2026-12-01)",
+      "licence_id": "BJNF-OWNED",
+      "upstream": "",
+      "version": "1",
+      "read_from": "owner task document",
+      "retrieved": "2026-12-01",
+      "verified_upstream": true,
+      "upstream_commit": "",
+      "upstream_sha256": "",
+      "notes": "Telugu spellings supplied by the owner. Not reviewed by a native speaker."
+    }
+  ]
+}
