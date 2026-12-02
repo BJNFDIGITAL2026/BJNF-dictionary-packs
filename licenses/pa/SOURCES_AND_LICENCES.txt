@@ -1,0 +1,15 @@
+BJNF AI Keyboard - Punjabi word pack (pa) - sources and licences
+Generated: 2026-12-02
+
+SOURCES
+  1. AI4Bharat IndicCorp V2 (Punjabi), dataset revision 2d7285e6ce14fdb3fb2449c9f89427b9f582ac3f. Dataset card: all datasets created as part of this work are released under CC-0.
+  Only single words and counts were extracted; no sentence is stored. The underlying text was collected from public web pages (news, Wikipedia, OSCAR); the words are facts, the wording is not kept.
+  Words seen in the CC0-tagged rows of AI4Bharat Aksharantar (tags IndicCorp/Samanantar/Existing) are marked as corroborated and allowed a lower frequency bar.
+  2. Wikidata labels (CC0 1.0, https://www.wikidata.org/wiki/Wikidata:Licensing): names of rivers, mountains, lakes, islands, parks, temples, forts, museums, birds, animals, plants, professions, places, villages, family and given names, people and companies - labels only, one language.
+
+WHAT WAS DONE
+  Words only. Unicode NFC; script-validity rules for Punjabi; digits, URLs, mixed scripts, repeated-letter noise, one-letter words removed. indiccorp-v2-pa (CC0 declaration); relaxed (>=20, or corroborated) because the corpus is small
+  Pack words: 150000 (the most useful first; the complete list has 320446 words and is kept for the recognition tier). Sector words (places, rivers, birds, names...) in the full list: 19968 ({"animals": 63, "animals, birds, plants (common names)": 49, "birds": 148, "companies": 2114, "designations": 487, "destinations": 1525, "islands": 188, "mountains": 185, "person names": 10230, "places": 6696, "rivers": 337, "villages": 13, "water bodies": 907}).
+
+REVIEW STATUS (honest)
+  NOT reviewed by a native speaker. An AI (Claude, not a native speaker) checked samples; see review/pa/AI_REVIEW.md. No offensive-word blocklist exists for this language so offensive words may be present.

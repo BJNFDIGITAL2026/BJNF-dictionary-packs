@@ -1,0 +1,15 @@
+BJNF AI Keyboard - Sanskrit word pack (sa) - sources and licences
+Generated: 2026-12-02
+
+SOURCES
+  1. AI4Bharat IndicCorp V2 (Sanskrit), dataset revision 2d7285e6ce14fdb3fb2449c9f89427b9f582ac3f. Dataset card: all datasets created as part of this work are released under CC-0.
+  Only single words and counts were extracted; no sentence is stored. The underlying text was collected from public web pages (news, Wikipedia, OSCAR); the words are facts, the wording is not kept.
+  Words seen in the CC0-tagged rows of AI4Bharat Aksharantar (tags IndicCorp/Samanantar/Existing) are marked as corroborated and allowed a lower frequency bar.
+  2. Wikidata labels (CC0 1.0, https://www.wikidata.org/wiki/Wikidata:Licensing): names of rivers, mountains, lakes, islands, parks, temples, forts, museums, birds, animals, plants, professions, places, villages, family and given names, people and companies - labels only, one language.
+
+WHAT WAS DONE
+  Words only. Unicode NFC; script-validity rules for Sanskrit; digits, URLs, mixed scripts, repeated-letter noise, one-letter words removed. indiccorp-v2-sa (CC0 declaration); strict (>=50, or >=5 when corroborated)
+  Pack words: 150000 (the most useful first; the complete list has 600000 words and is kept for the recognition tier). Sector words (places, rivers, birds, names...) in the full list: 4609 ({"animals": 35, "animals, birds, plants (common names)": 25, "birds": 29, "companies": 261, "designations": 65, "destinations": 218, "islands": 68, "mountains": 107, "person names": 2256, "places": 1503, "rivers": 109, "villages": 2, "water bodies": 48}).
+
+REVIEW STATUS (honest)
+  NOT reviewed by a native speaker. An AI (Claude, not a native speaker) checked samples; see review/sa/AI_REVIEW.md. No offensive-word blocklist exists for this language so offensive words may be present.

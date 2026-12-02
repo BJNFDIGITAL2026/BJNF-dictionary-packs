@@ -1,8 +1,85 @@
 {
   "schema": 1,
   "repository": "BJNFDIGITAL2026/BJNF-dictionary-packs",
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-02",
   "packs": [
+    {
+      "code": "as",
+      "version": 1,
+      "path": "packs/as/1/as.txt.gz",
+      "sha256": "77dc5462481e8db1a31ed3e59ff2aa7cd07ea38416d6e12a4b372b987fbae83e",
+      "bytes": 823238,
+      "words": 150000,
+      "license_file": "licenses/as/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/as/AI_REVIEW.md)"
+    },
+    {
+      "code": "bn",
+      "version": 1,
+      "path": "packs/bn/1/bn.txt.gz",
+      "sha256": "e3c49c3929145bd3a0ae55bedff2d187c0a86403c13d5bc21324249dafa8d19c",
+      "bytes": 853417,
+      "words": 150000,
+      "license_file": "licenses/bn/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/bn/AI_REVIEW.md)"
+    },
+    {
+      "code": "brx",
+      "version": 1,
+      "path": "packs/brx/1/brx.txt.gz",
+      "sha256": "1ed342a4a93ed6de5a64668c56eadc27a8891546f624aa747a2435666e9de9b7",
+      "bytes": 80343,
+      "words": 16878,
+      "license_file": "licenses/brx/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/brx/AI_REVIEW.md)"
+    },
+    {
+      "code": "doi",
+      "version": 1,
+      "path": "packs/doi/1/doi.txt.gz",
+      "sha256": "c0db038f11e16ac69349f5daee75c17ca03462589026209530ccc1dcfead4d61",
+      "bytes": 2637,
+      "words": 647,
+      "license_file": "licenses/doi/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/doi/AI_REVIEW.md)"
+    },
+    {
+      "code": "en",
+      "version": 1,
+      "path": "packs/en/1/en.txt.gz",
+      "sha256": "3a6cc343f4ddb0a7650d6cbf9da9fdfa17a95ab2d98eb318e0ad290ad71a902d",
+      "bytes": 570298,
+      "words": 150000,
+      "license_file": "licenses/en/SOURCES_AND_LICENCES.txt",
+      "source": "SCOWL + Wikidata (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/en/AI_REVIEW.md)"
+    },
+    {
+      "code": "gom",
+      "version": 1,
+      "path": "packs/gom/1/gom.txt.gz",
+      "sha256": "2cc34975ff7dc0d07abc9e75cb4418f405a42567916e812fc9bd3b9378a792ca",
+      "bytes": 789503,
+      "words": 150000,
+      "license_file": "licenses/gom/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/gom/AI_REVIEW.md)"
+    },
+    {
+      "code": "gu",
+      "version": 1,
+      "path": "packs/gu/1/gu.txt.gz",
+      "sha256": "82fe0b3c2fca3a5cbc71d9fdd5fc9208bb60205aac45c72b6859971246b33c35",
+      "bytes": 828258,
+      "words": 150000,
+      "license_file": "licenses/gu/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/gu/AI_REVIEW.md)"
+    },
     {
       "code": "hi",
       "version": 1,
@@ -15,6 +92,138 @@
       "licence_review": "source licence verified CC0; every word auto-checked and borderline words hand-reviewed; native sign-off sheet: review/hi/expert_review.tsv"
     },
     {
+      "code": "hi",
+      "version": 2,
+      "path": "packs/hi/2/hi.txt.gz",
+      "sha256": "3f231a8ea06a347eccdf46144aba737236200189fa70d58aadf3d54fdb24bb95",
+      "bytes": 801946,
+      "words": 150000,
+      "license_file": "licenses/hi/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/hi/AI_REVIEW.md)"
+    },
+    {
+      "code": "kn",
+      "version": 1,
+      "path": "packs/kn/1/kn.txt.gz",
+      "sha256": "e87a7d050e93b687caa22a9d55d9f1d829cb626b0f6e5f1a228f55d8f1d607de",
+      "bytes": 924358,
+      "words": 150000,
+      "license_file": "licenses/kn/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/kn/AI_REVIEW.md)"
+    },
+    {
+      "code": "mai",
+      "version": 1,
+      "path": "packs/mai/1/mai.txt.gz",
+      "sha256": "0bcacf5e94b1819e85329998ecf7ece63467041452ac240bc8cc3e3a68575c44",
+      "bytes": 376981,
+      "words": 76021,
+      "license_file": "licenses/mai/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/mai/AI_REVIEW.md)"
+    },
+    {
+      "code": "ml",
+      "version": 1,
+      "path": "packs/ml/1/ml.txt.gz",
+      "sha256": "2340b8540eff1af528476467c6e27a9c8b84e2a7460b6e02ad5bb3e531a4e3c6",
+      "bytes": 1006428,
+      "words": 150000,
+      "license_file": "licenses/ml/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/ml/AI_REVIEW.md)"
+    },
+    {
+      "code": "mr",
+      "version": 1,
+      "path": "packs/mr/1/mr.txt.gz",
+      "sha256": "861aed5930e37113843dfe88d4c93d7497cc9138471275ef87cb59052cb9f72c",
+      "bytes": 871711,
+      "words": 150000,
+      "license_file": "licenses/mr/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/mr/AI_REVIEW.md)"
+    },
+    {
+      "code": "ne",
+      "version": 1,
+      "path": "packs/ne/1/ne.txt.gz",
+      "sha256": "b20d3844408362c0ca6350a8dd4cd6ab23100193b9b7845aa041309fbaebd6bd",
+      "bytes": 869383,
+      "words": 150000,
+      "license_file": "licenses/ne/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/ne/AI_REVIEW.md)"
+    },
+    {
+      "code": "or",
+      "version": 1,
+      "path": "packs/or/1/or.txt.gz",
+      "sha256": "2fca0cf038032566d0d55d73ea06ffeba8275b5db8b37ace8414740446b2afa0",
+      "bytes": 837850,
+      "words": 150000,
+      "license_file": "licenses/or/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/or/AI_REVIEW.md)"
+    },
+    {
+      "code": "pa",
+      "version": 1,
+      "path": "packs/pa/1/pa.txt.gz",
+      "sha256": "004efd063538476a66a6e97974be044b5353edaa6573cdaec2ab12e34bae23ba",
+      "bytes": 754286,
+      "words": 150000,
+      "license_file": "licenses/pa/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/pa/AI_REVIEW.md)"
+    },
+    {
+      "code": "sa",
+      "version": 1,
+      "path": "packs/sa/1/sa.txt.gz",
+      "sha256": "3e34a82d09fe36f91e5ccb699c7ec5935b2c1c8909ecc6f90c4ac76dd619bba5",
+      "bytes": 925568,
+      "words": 150000,
+      "license_file": "licenses/sa/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/sa/AI_REVIEW.md)"
+    },
+    {
+      "code": "sat",
+      "version": 1,
+      "path": "packs/sat/1/sat.txt.gz",
+      "sha256": "cf2ca3749a4fdfa820a83c49499490eb2a6dc29ee7479e5815309a952d04c002",
+      "bytes": 69983,
+      "words": 16011,
+      "license_file": "licenses/sat/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/sat/AI_REVIEW.md)"
+    },
+    {
+      "code": "sd",
+      "version": 1,
+      "path": "packs/sd/1/sd.txt.gz",
+      "sha256": "353a9cf97fa55d81427a9605e5b954a8e010e26523e6fd974683001f63142ee2",
+      "bytes": 139270,
+      "words": 34638,
+      "license_file": "licenses/sd/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/sd/AI_REVIEW.md)"
+    },
+    {
+      "code": "ta",
+      "version": 1,
+      "path": "packs/ta/1/ta.txt.gz",
+      "sha256": "dc72fdd625a6b56b099da1e41fa728737df101f3af072e72a7ef4e60a9f098f9",
+      "bytes": 890147,
+      "words": 150000,
+      "license_file": "licenses/ta/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/ta/AI_REVIEW.md)"
+    },
+    {
       "code": "te",
       "version": 1,
       "path": "packs/te/1/te.txt.gz",
@@ -24,6 +233,17 @@
       "license_file": "licenses/te/SOURCES_AND_LICENCES.txt",
       "source": "IndicCorp v2 (AI4Bharat) - CC0-1.0 - words only; each word cross-checked (see licence file)",
       "licence_review": "source licence verified CC0; every word auto-checked and borderline words hand-reviewed; native sign-off sheet: review/te/expert_review.tsv"
+    },
+    {
+      "code": "te",
+      "version": 2,
+      "path": "packs/te/2/te.txt.gz",
+      "sha256": "7624616bac03884aca60627e5bad731637537ad3f6bfb2fb5dd91244ff640a66",
+      "bytes": 914186,
+      "words": 150000,
+      "license_file": "licenses/te/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/te/AI_REVIEW.md)"
     },
     {
       "code": "tep",
@@ -46,6 +266,17 @@
       "license_file": "licenses/tex/SOURCES_AND_LICENCES.txt",
       "source": "BJNF-written Telugu word list (everyday and dialect words, Tenglish, nature, districts, offices, companies, science and social terms, community names, and Volume 1 of the India names collection: leaders, parties, rivers, mountains, forests, sanctuaries, wetlands, nature words). No third-party dictionary text.",
       "licence_review": "written by BJNF; names and plain words only"
+    },
+    {
+      "code": "ur",
+      "version": 1,
+      "path": "packs/ur/1/ur.txt.gz",
+      "sha256": "06c0c32e5cc5772d071f834aeacadde4a1716ca074b664544a8b0d67e0dc33ff",
+      "bytes": 658321,
+      "words": 150000,
+      "license_file": "licenses/ur/SOURCES_AND_LICENCES.txt",
+      "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
+      "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/ur/AI_REVIEW.md)"
     }
   ]
 }

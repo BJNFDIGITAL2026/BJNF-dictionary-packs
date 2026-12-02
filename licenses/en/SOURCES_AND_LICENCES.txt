@@ -1,0 +1,19 @@
+BJNF AI Keyboard - English word pack (en) - sources and licences
+Generated: 2026-12-02
+
+SOURCES
+  1. SCOWL (Spell Checker Oriented Word Lists, en-wl/wordlist), release rel-2026.02.25 - hunspell en_US/en_GB/en_CA/en_AU large dictionaries.
+  Licence: permissive notice-retention licence (see notice below). Copyright 2000-2026 Kevin Atkinson; Australian data Copyright 2016 Benjamin Titze.
+  Notice (must stay with every copy):
+  Permission to use, copy, modify, distribute, and sell any part of SCOWLv2, or word lists created from it, is hereby granted without fee, provided that the
+  above copyright notice appears in all copies and that both the above copyright notice and this notice appear in supporting documentation. Kevin Atkinson makes
+  no representations about the suitability of this database for any purpose. It is provided "as is" without express or implied warranty.
+  Caveat from the SCOWL README: data from COCA 3-gram counts was used under an NDA purchase; the -large dictionaries are less carefully checked.
+  2. Wikidata labels (CC0 1.0, https://www.wikidata.org/wiki/Wikidata:Licensing): names of rivers, mountains, lakes, islands, parks, temples, forts, museums, birds, animals, plants, professions, places, villages, family and given names, people and companies - labels only, one language.
+
+WHAT WAS DONE
+  Words only. Unicode NFC; script-validity rules for English; digits, URLs, mixed scripts, repeated-letter noise, one-letter words removed. scowl-en (SCOWL rel-2026.02.25, notice in dictprep/docs/SCOWL_NOTICE.txt) + app-bundled English ranking
+  Pack words: 150000 (the most useful first; the complete list has 690000 words and is kept for the recognition tier). Sector words (places, rivers, birds, names...) in the full list: 561790 ({"animals": 16422, "birds": 12371, "companies": 85131, "designations": 78267, "destinations": 48898, "islands": 85633, "mountains": 215922, "person names": 44256, "places": 82674, "villages": 209, "water bodies": 108605}).
+
+REVIEW STATUS (honest)
+  NOT reviewed by a native speaker. An AI (Claude, not a native speaker) checked samples; see review/en/AI_REVIEW.md. No offensive-word blocklist exists for this language (the published English/Hindi/Telugu blocklists were applied where they exist).

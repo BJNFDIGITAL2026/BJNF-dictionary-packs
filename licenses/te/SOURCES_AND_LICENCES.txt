@@ -47,3 +47,9 @@ ATTRIBUTION (courtesy - not required by CC0)
 
 STATUS
   Source licence: verified (CC0).  Native-speaker review: see review/te/ - pending until signed off.
+
+
+==== VERSION 2 (2026-12-02) - addition ====
+Pack v2 keeps every word of v1 (already verified as described above, same order) at the top and adds more words: the next most frequent words of IndicCorp v2 (frequency >= 50, or >= 5 when also in the CC0-tagged Aksharantar rows) and Wikidata (CC0) sector labels (places, rivers, birds, animals, names, companies).
+The words added in v2 are NOT covered by the v1 verification steps (Wikipedia second-source check) and are NOT reviewed by a native speaker. They were checked by script-validity rules and an AI (Claude, not a native speaker) sample review: see review/te/AI_REVIEW.md.
+Offensive words: the starter blocklist tools/blocklist/te.txt was applied to the added words too.
