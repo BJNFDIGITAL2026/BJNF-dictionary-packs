@@ -79,18 +79,23 @@ def main():
         else:
             body = f"SELECT DISTINCT ?item ?label WHERE {{ {pat} ?item rdfs:label ?label . FILTER(LANG(?label) = '{lang}') }} ORDER BY ?item"
         t0 = time.time(); got = 0; pages = 0; bad = []; h = hashlib.sha256()
-        for pg in range(MAX_PAGES):
-            raw = sparql(f"{body} LIMIT {PAGE} OFFSET {pg * PAGE}", timeout=90)
-            if raw is None: bad.append(f"page{pg}:failed/timeout"); break
-            try: rows = json.loads(raw, strict=False)["results"]["bindings"]
-            except Exception as e: bad.append(f"page{pg}:unparseable"); break
-            h.update(raw); pages += 1; got += len(rows)
-            for b in rows:
-                lab = " ".join(b["label"]["value"].split())
-                lines.append(f"{cat}\t{b['item']['value'].rsplit('/', 1)[1]}\t{lab}")
-            if len(rows) < PAGE: break
-            time.sleep(2)
-        else: bad.append(f"stopped at page cap {MAX_PAGES} ({MAX_PAGES * PAGE} rows)")
+        # try the stable ordered paging first; if the very first page fails (too heavy to sort), retry without ORDER BY and with smaller pages
+        for attempt, (q_body, page_size) in enumerate(((body, PAGE), (body.replace(" ORDER BY ?item", ""), 800))):
+            got = 0; pages = 0; bad = []; seen_lines = len(lines); stop = False
+            for pg in range(MAX_PAGES):
+                raw = sparql(f"{q_body} LIMIT {page_size} OFFSET {pg * page_size}", timeout=90)
+                if raw is None: bad.append(f"page{pg}:failed/timeout"); break
+                try: rows = json.loads(raw, strict=False)["results"]["bindings"]
+                except Exception as e: bad.append(f"page{pg}:unparseable"); break
+                h.update(raw); pages += 1; got += len(rows)
+                for b in rows:
+                    lab = " ".join(b["label"]["value"].split())
+                    lines.append(f"{cat}\t{b['item']['value'].rsplit('/', 1)[1]}\t{lab}")
+                if len(rows) < page_size: stop = True; break
+                time.sleep(2)
+            else: bad.append(f"stopped at page cap {MAX_PAGES} ({MAX_PAGES * page_size} rows)")
+            if got > 0 or attempt == 1 or not bad: break
+            del lines[seen_lines:]      # nothing usable from the first attempt: discard and retry lighter
         el = round(time.time() - t0, 1)
         stats[cat] = {"status": "ok" if not bad else "partial" if got else "failed", "rows": got, "pages": pages, "problems": bad, "seconds": el, "responses_sha256": h.hexdigest()}
         print("CAT", cat, got, "pages", pages, bad, el, flush=True)

@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        lang: [kn, mr, bn, or, hi, te, ml, as, ne, sa, doi, sat, sd, en]
+        lang: [kn, mr, bn, or, te, ml, as, ne, sa, doi, sat, sd, en, gu, pa, ta, ur, hi, mai, gom, brx]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
