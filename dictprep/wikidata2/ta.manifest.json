@@ -1,0 +1,294 @@
+{
+ "language": "ta",
+ "source": "Wikidata (CC0 1.0)",
+ "licence_evidence": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+ "endpoint": "https://query.wikidata.org/sparql",
+ "retrieved": "2026-12-02T16:19:34+00:00",
+ "label_file_sha256": "cc5723ff4af9ea568f9d1d5a368080f69ba15d1ae65d80f8ebe8734145bb0110",
+ "rows_total": 47089,
+ "queries": {
+  "river": {
+   "status": "ok",
+   "rows": 1067,
+   "pages": 1,
+   "problems": [],
+   "seconds": 34.4,
+   "responses_sha256": "0062fed07dab3a7e0933e5c2d35e4ebfbe993b2052c282d0dcf69ed8df0af227"
+  },
+  "mountain": {
+   "status": "ok",
+   "rows": 341,
+   "pages": 1,
+   "problems": [],
+   "seconds": 231.2,
+   "responses_sha256": "0db26b7c5972f880a802678d7846f93b72fc45af453c81c2b84528c4d182f048"
+  },
+  "mountain_range": {
+   "status": "ok",
+   "rows": 145,
+   "pages": 1,
+   "problems": [],
+   "seconds": 20.2,
+   "responses_sha256": "7f21af7297492bb16d0f78ed16fa6a88f867c3a9fa1dc48e64145765f8f1bc50"
+  },
+  "lake": {
+   "status": "ok",
+   "rows": 413,
+   "pages": 1,
+   "problems": [],
+   "seconds": 248.1,
+   "responses_sha256": "b1b644595170e72d005898bf11e19a6a7059e3d4c393bf050ad04163565afe14"
+  },
+  "island": {
+   "status": "ok",
+   "rows": 601,
+   "pages": 1,
+   "problems": [],
+   "seconds": 140.0,
+   "responses_sha256": "fa294cea3d0ea664836c2b15f4a3ca5a55db619755a36a29ff30ac7bc14768eb"
+  },
+  "waterfall": {
+   "status": "ok",
+   "rows": 283,
+   "pages": 1,
+   "problems": [],
+   "seconds": 2.9,
+   "responses_sha256": "99b819bf658370cb3495a869830bbe9ef9c9b105f9f1cddeaa62517c4b495f28"
+  },
+  "national_park": {
+   "status": "ok",
+   "rows": 206,
+   "pages": 1,
+   "problems": [],
+   "seconds": 18.0,
+   "responses_sha256": "7e5201c0cfe9af3a41c5f98e1bdb1d953ddd7a01edbe85c6758d59f3ae150d52"
+  },
+  "tourist_attraction": {
+   "status": "ok",
+   "rows": 239,
+   "pages": 1,
+   "problems": [],
+   "seconds": 23.4,
+   "responses_sha256": "13edc4eefdb36e9f1bd3b4cd1cc888b9b63fae9bed76f1fdd0d0d9431245cc2b"
+  },
+  "world_heritage": {
+   "status": "ok",
+   "rows": 236,
+   "pages": 1,
+   "problems": [],
+   "seconds": 4.3,
+   "responses_sha256": "f752070697aca301135cfc2e110953f51c6f7822776ec40cfb8962f69a4a3974"
+  },
+  "temple": {
+   "status": "ok",
+   "rows": 14777,
+   "pages": 6,
+   "problems": [],
+   "seconds": 416.3,
+   "responses_sha256": "b96dd24a5d1847c45181f366a5633545cfb7d8e1fb30111247b3b53589a6c8f1"
+  },
+  "fort_palace": {
+   "status": "ok",
+   "rows": 94,
+   "pages": 1,
+   "problems": [],
+   "seconds": 9.4,
+   "responses_sha256": "0d00cf195d17185ffbd3215837ab12a11d82d0bd1e0206aa8e16dd65379ab5a3"
+  },
+  "museum": {
+   "status": "ok",
+   "rows": 285,
+   "pages": 1,
+   "problems": [],
+   "seconds": 18.4,
+   "responses_sha256": "cc9c5807a2aeda3fe49af998ca81dc55eeb52d4720fdc1e533aecc8bbc6cd64f"
+  },
+  "bird": {
+   "status": "partial",
+   "rows": 800,
+   "pages": 1,
+   "problems": [
+    "page1:unparseable"
+   ],
+   "seconds": 382.7,
+   "responses_sha256": "27fc263e02acd82855cee373dd74b7fc2df910f49f46ca254ac37e7592bab3bf"
+  },
+  "mammal": {
+   "status": "ok",
+   "rows": 731,
+   "pages": 1,
+   "problems": [],
+   "seconds": 36.3,
+   "responses_sha256": "25625a22437abff209e6c95a344d327da5cff948d83255334d3d7ae16cce7262"
+  },
+  "reptile_amphibian_fish": {
+   "status": "failed",
+   "rows": 0,
+   "pages": 0,
+   "problems": [
+    "page0:unparseable"
+   ],
+   "seconds": 675.4,
+   "responses_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "insect": {
+   "status": "failed",
+   "rows": 0,
+   "pages": 0,
+   "problems": [
+    "page0:failed/timeout"
+   ],
+   "seconds": 1280.2,
+   "responses_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "plant_tree": {
+   "status": "failed",
+   "rows": 0,
+   "pages": 0,
+   "problems": [
+    "page0:failed/timeout"
+   ],
+   "seconds": 1224.1,
+   "responses_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "taxon_common_name": {
+   "status": "ok",
+   "rows": 224,
+   "pages": 1,
+   "problems": [],
+   "seconds": 49.9,
+   "responses_sha256": "9d364e30d71b6f627fb9c62eb25b7d481d16af4dfa22be3eed358bb7d79c4537"
+  },
+  "profession": {
+   "status": "ok",
+   "rows": 399,
+   "pages": 1,
+   "problems": [],
+   "seconds": 27.9,
+   "responses_sha256": "9d002c867f47ac4a1113e8c426ae4e1d78c99cbdda6730d29cfcebc571e1785e"
+  },
+  "occupation": {
+   "status": "ok",
+   "rows": 300,
+   "pages": 1,
+   "problems": [],
+   "seconds": 12.0,
+   "responses_sha256": "569800a70cbc5e9308718752f856aed958091fc39044db6897dee0820e26a34a"
+  },
+  "position": {
+   "status": "partial",
+   "rows": 800,
+   "pages": 1,
+   "problems": [
+    "page1:failed/timeout"
+   ],
+   "seconds": 1225.0,
+   "responses_sha256": "079dbe17f81777da494eaff5058f09bd71fc9d89767db197d296093b5a8360f2"
+  },
+  "given_name": {
+   "status": "failed",
+   "rows": 0,
+   "pages": 0,
+   "problems": [
+    "page0:unparseable"
+   ],
+   "seconds": 747.1,
+   "responses_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "family_name": {
+   "status": "failed",
+   "rows": 0,
+   "pages": 0,
+   "problems": [
+    "page0:failed/timeout"
+   ],
+   "seconds": 1188.7,
+   "responses_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "person_india": {
+   "status": "partial",
+   "rows": 17600,
+   "pages": 22,
+   "problems": [
+    "page22:unparseable"
+   ],
+   "seconds": 2178.0,
+   "responses_sha256": "6810fe404b6e768f65c2f461d8bfbe68b5b1c65ab4d4917025c7d394c0025991"
+  },
+  "company_india": {
+   "status": "failed",
+   "rows": 0,
+   "pages": 0,
+   "problems": [
+    "page0:unparseable"
+   ],
+   "seconds": 629.9,
+   "responses_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "place_village": {
+   "status": "ok",
+   "rows": 47,
+   "pages": 1,
+   "problems": [],
+   "seconds": 15.0,
+   "responses_sha256": "d85bc9585c3c2efacdb0553a90c6972d578b66bcd3e719dbb4df33f293773e67"
+  },
+  "place_town_city": {
+   "status": "ok",
+   "rows": 1058,
+   "pages": 1,
+   "problems": [],
+   "seconds": 4.5,
+   "responses_sha256": "a22bfff66e5a36a0e113cd9f29f3b87f1ae74a3de909f41aa9de21f2e37ee1d3"
+  },
+  "place_settlement_india": {
+   "status": "partial",
+   "rows": 5600,
+   "pages": 7,
+   "problems": [
+    "page7:failed/timeout"
+   ],
+   "seconds": 2087.7,
+   "responses_sha256": "1b1caf2d935d19d1f625e3e53f1b3ae3f96231dc1bb6af849265add1fdda2252"
+  },
+  "district_state": {
+   "status": "ok",
+   "rows": 843,
+   "pages": 1,
+   "problems": [],
+   "seconds": 14.9,
+   "responses_sha256": "dba7a071763ff1e57f460ddbc323bb98515fad70404a6ca0c66d8fb50a8be54c"
+  }
+ },
+ "query_templates": {
+  "river": "?item wdt:P31/wdt:P279* wd:Q4022 .",
+  "mountain": "?item wdt:P31/wdt:P279* wd:Q8502 .",
+  "mountain_range": "?item wdt:P31/wdt:P279* wd:Q46831 .",
+  "lake": "?item wdt:P31/wdt:P279* wd:Q23397 .",
+  "island": "?item wdt:P31/wdt:P279* wd:Q23442 .",
+  "waterfall": "?item wdt:P31/wdt:P279* wd:Q34038 .",
+  "national_park": "?item wdt:P31/wdt:P279* wd:Q46169 .",
+  "tourist_attraction": "?item wdt:P31/wdt:P279* wd:Q570116 .",
+  "world_heritage": "?item wdt:P1435 wd:Q9259 .",
+  "temple": "?item wdt:P31/wdt:P279* wd:Q44539 . ?item wdt:P17 wd:Q668 .",
+  "fort_palace": "VALUES ?cls { wd:Q57831 wd:Q16560 wd:Q23413 } ?item wdt:P31 ?cls . ?item wdt:P17 wd:Q668 .",
+  "museum": "?item wdt:P31/wdt:P279* wd:Q33506 . ?item wdt:P17 wd:Q668 .",
+  "bird": "?item wdt:P171* wd:Q5113 . ?item wdt:P105 wd:Q7432 .",
+  "mammal": "?item wdt:P171* wd:Q7377 . ?item wdt:P105 wd:Q7432 .",
+  "reptile_amphibian_fish": "VALUES ?grp { wd:Q10811 wd:Q10908 wd:Q152 } ?item wdt:P171* ?grp . ?item wdt:P105 wd:Q7432 .",
+  "insect": "?item wdt:P171* wd:Q1390 . ?item wdt:P105 wd:Q7432 .",
+  "plant_tree": "?item wdt:P171* wd:Q756 . ?item wdt:P105 wd:Q7432 . ?item wdt:P1843 ?x .",
+  "taxon_common_name": "?item wdt:P1843 ?label .",
+  "profession": "?item wdt:P31/wdt:P279* wd:Q28640 .",
+  "occupation": "?item wdt:P31 wd:Q12737077 .",
+  "position": "?item wdt:P31/wdt:P279* wd:Q4164871 .",
+  "given_name": "VALUES ?gn { wd:Q202444 wd:Q12308941 wd:Q11879590 wd:Q3409032 } ?item wdt:P31 ?gn .",
+  "family_name": "?item wdt:P31 wd:Q101352 .",
+  "person_india": "?item wdt:P31 wd:Q5 . ?item wdt:P27 wd:Q668 .",
+  "company_india": "?item wdt:P31/wdt:P279* wd:Q4830453 . ?item wdt:P17 wd:Q668 .",
+  "place_village": "?item wdt:P31 wd:Q532 . ?item wdt:P17 wd:Q668 .",
+  "place_town_city": "VALUES ?cls { wd:Q515 wd:Q3957 wd:Q1549591 wd:Q15284 wd:Q1115575 } ?item wdt:P31 ?cls . ?item wdt:P17 wd:Q668 .",
+  "place_settlement_india": "?item wdt:P31/wdt:P279* wd:Q486972 . ?item wdt:P17 wd:Q668 .",
+  "district_state": "VALUES ?cls { wd:Q1149652 wd:Q131541 wd:Q12443800 wd:Q1132541 wd:Q10864048 } ?item wdt:P31 ?cls . ?item wdt:P17 wd:Q668 ."
+ }
+}
