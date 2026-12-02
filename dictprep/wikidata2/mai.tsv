@@ -1,0 +1,3435 @@
+category	qid	label
+river	Q1047528	मानिच
+river	Q1060631	चम्बल नदी
+river	Q1111197	अरूण नदी
+river	Q1129931	कूवम नदी
+river	Q118625	इन्द्रावती नदी
+river	Q12562791	बिस्त्राया सोस्ना
+river	Q13184079	बुढीगण्डकी नदी
+river	Q132726	यमुना नदी
+river	Q1334522	बेतवा नदी
+river	Q1419768	अलकनन्दा नदी
+river	Q1462981	कोल्वा नदी
+river	Q1535189	मेदवेदित्सा
+river	Q1576907	साल नदी
+river	Q16238796	बबई नदी
+river	Q17018531	सेतीगण्डकी
+river	Q170218	भागीरथी नदी
+river	Q18340305	गण्डकी नदी
+river	Q18394503	तिनाउ नदी
+river	Q191238	डोनेट्स
+river	Q191314	गोदावरी नदी
+river	Q193499	कृष्णा नदी
+river	Q19682608	मुगु कर्णाली
+river	Q20748289	तामाकोशी
+river	Q2095324	महाकाली नदी
+river	Q21000111	लिखू नदी
+river	Q214874	झेलम नदी
+river	Q216239	कावेरी नदी
+river	Q2212097	सई नदी
+river	Q234004	नर्मदा नदी
+river	Q2428539	महानन्दा नदी
+river	Q2542105	क्रासिवाया मेचा
+river	Q2557120	इलोव्ल्या
+river	Q2723150	हिण्डन नदी
+river	Q2866240	मेची नदी
+river	Q2869013	राप्ती नदी
+river	Q317899	रावी नदी
+river	Q3322395	केन नदी
+river	Q3389077	मर्स्याङ्दी नदी
+river	Q3520922	मन्दाकिनी नदी, उत्तराखण्ड
+river	Q3658276	Carboj
+river	Q3695348	बरुण नदी
+river	Q3695379	कन्काई नदी
+river	Q3696512	किशनगंगा नदी
+river	Q390232	कर्णाली नदी
+river	Q4461769	बागमती नदी
+river	Q4463211	त्रिशूली नदी
+river	Q630397	साबरमती नदी
+river	Q6352845	कालिंदी नदी
+river	Q6355608	कमला नदी
+river	Q647052	खोप्योर
+river	Q690360	तीखाया सोस्ना
+river	Q695610	कोशी नदी
+river	Q71122	चिर
+river	Q756156	पनिका
+river	Q756242	स्तारी डॉन
+river	Q756318	काज़िंका
+river	Q756337	ख्वोरोस्तान
+river	Q756472	अर्ज़ावा
+river	Q756616	स्क्विर्न्या
+river	Q756663	नेगा
+river	Q756919	राकित्यांका
+river	Q7638365	सुनकोशी नदी
+river	Q7798764	ठूली भेरी
+river	Q782845	अवश नदी
+river	Q847893	वोरोनेज़
+river	Q849494	कालीगण्डकी नदी
+river	Q878830	बित्युग
+river	Q907883	टिस्टा नदी
+river	Q3392	नाइल नदी
+river	Q35591	दजला नदी
+river	Q3783	अमेजन नदी
+river	Q45403	ब्रह्मपुत्र नदी
+river	Q5089	गंगा नदी
+river	Q584	राइन नदी
+river	Q7348	सिन्धु नदी
+river	Q8168	पेचोरा नदी
+mountain	Q105124	शिशापाङ्मा
+mountain	Q1051394	माछापुच्छ्रे हिमालय
+mountain	Q1137644	पुमोरी
+mountain	Q1139538	नुबचे
+mountain	Q1145646	हिमालचुली
+mountain	Q130736	नङ्गा पर्वत
+mountain	Q1410514	थम्सेर्कु
+mountain	Q1441337	मेरा पीक
+mountain	Q1496289	गौरीशंकर हिमाल
+mountain	Q1551402	लाङटाङ लिरुङ
+mountain	Q165440	धौलागिरी हिमालय
+mountain	Q1660406	यांग्रा
+mountain	Q168702	ल्होत्से हिमालय
+mountain	Q169986	मकालु हिमालय
+mountain	Q170070	मनास्लु हिमालय
+mountain	Q170089	चोयु हिमालय
+mountain	Q1754634	गाडी चुली
+mountain	Q180996	ब्रोड शिखर
+mountain	Q187138	ग्यासरब्रम १
+mountain	Q21054888	सेरो तामागास
+mountain	Q213262	नन्दा देवी
+mountain	Q229107	कैलाश पर्वत
+mountain	Q29015634	पुन हिल
+mountain	Q3115880	काब्रु
+mountain	Q4141286	गोक्यो रि
+mountain	Q451697	आमा दब्लम हिमाल
+mountain	Q4779782	अपी हिमाल
+mountain	Q4840748	बेडेन पावेल शिखर
+mountain	Q582128	ग्याचुङ काङ
+mountain	Q645451	माउंट बर्लिन
+mountain	Q695221	माउण्ट आबू
+mountain	Q750190	सुलेमन हिमाल
+mountain	Q82019	कञ्चनजङ्घा पर्वत
+mountain	Q38954	तेइदे
+mountain	Q43512	के२ हिमालय
+mountain	Q513	सगरमाथा
+mountain	Q583	मोन्ट ब्लाङ्क
+mountain_range	Q159621	अन्नपूर्ण हिमालय
+mountain_range	Q1763730	मनसिरी हिमाल
+mountain_range	Q190048	तससिली एन अज्जेर
+mountain_range	Q308807	टाडरर्ट एकाकसक चट्टान-कला क्षेत्रसभ
+mountain_range	Q501638	शिरकामी-सांची
+mountain_range	Q559784	एटलान्टिक वन दक्षिण-पूर्व निकुञ्ज
+mountain_range	Q584688	डोङ फया येन हिमालय
+mountain_range	Q613624	शिवालिक पर्वत
+mountain_range	Q626690	अरावली
+mountain_range	Q805805	बाल्तोरो मुज्ताघ
+mountain_range	Q10094	नीलगिरि पर्वत
+mountain_range	Q17252	तिब्बत
+mountain_range	Q4527	पश्चिमी घाट
+mountain_range	Q5451	हिमालय
+mountain_range	Q5456	एन्डिज
+mountain_range	Q5469	काराकोरम
+mountain_range	Q5472	हिन्दु कुश
+mountain_range	Q5477	ककेसस पर्वत
+lake	Q1032254	पाङगोङ छो
+lake	Q1049722	गुलाबी ताल
+lake	Q1192928	फेवा ताल
+lake	Q13183162	पाँच पोखरी
+lake	Q1520385	हट लागुन
+lake	Q1520438	गुलाबी ताल
+lake	Q1522557	रेट्बा ताल
+lake	Q15245380	मनसर ताल
+lake	Q18342275	खास्टे ताल
+lake	Q19681783	बुलबुले ताल
+lake	Q19683137	रामारोशन ताल
+lake	Q19828219	खप्तड ताल
+lake	Q203536	त्सिमल्यांस्क जलाशय
+lake	Q2087758	छोमोरिरी ताल
+lake	Q2089664	मानसबल ताल
+lake	Q2120180	रारा ताल
+lake	Q233627	मानसरोवर
+lake	Q2421886	इम्जा हिमताल
+lake	Q24930625	मावठा सरोवर
+lake	Q2641899	वेम्बनाड ताल
+lake	Q2723483	पिछोला ताल
+lake	Q2995601	लोकतक ताल
+lake	Q30123706	जखेरा ताल
+lake	Q3215132	फोक्सुण्डो ताल
+lake	Q325391	डल ताल
+lake	Q3275994	हुसैन सागर
+lake	Q3348756	पवई ताल
+lake	Q3451065	रुपा ताल
+lake	Q3451677	बेगनास ताल
+lake	Q3764964	कोल्लरू ताल
+lake	Q4901916	भोज ताल
+lake	Q4967844	भृगु ताल
+lake	Q5071315	चन्द्र ताल
+lake	Q5300315	रानी पोखरी
+lake	Q5370458	इमरल्ड ताल, भारत
+lake	Q542864	छोङ्मो ताल
+lake	Q619766	तिलिचो ताल
+lake	Q628327	राक्षस ताल
+lake	Q638699	डोभ ताल
+lake	Q6749758	मणिमहेश ताल
+lake	Q6960678	नाको ताल
+lake	Q708366	पुलिकट ताल
+lake	Q7238517	परासर ताल
+lake	Q7261801	पुष्कर सरोवर
+lake	Q7313585	रेणुका ताल
+lake	Q7333197	सुखना ताल
+lake	Q7334956	नक्की ताल
+lake	Q7349160	सुर्य ताल
+lake	Q7351431	सूरजकुण्ड
+lake	Q7355948	वेन्ना ताल
+lake	Q7363375	उपवन ताल
+lake	Q7375406	शेषनाग कुण्ड
+lake	Q744741	वुलर ताल
+lake	Q75254	सस्थामकोट्टा ताल
+lake	Q7688661	टौदह
+lake	Q1062	ओन्टारिओ ताल
+lake	Q1066	सुपेरियर ताल
+lake	Q1169	मिचिगन ताल
+lake	Q1383	ह्युरन ताल
+lake	Q15288	लाडोगा ताल
+lake	Q16384	काङ्करिया ताल
+lake	Q23883	मृत सागर
+lake	Q35342	टिटीकाका ताल
+lake	Q45894	इचेकुल राष्ट्रिय निकुञ्ज
+lake	Q5484	क्यासपियन सागर
+lake	Q5492	इरी ताल
+island	Q145	संयुक्त अधिराज्य
+island	Q17	जापान
+island	Q189	आइसलैंड
+island	Q223	ग्रीनल्याण्ड
+island	Q241	क्युबा
+island	Q252	इन्डोनेसिया
+island	Q107640	कोमोडो टापू
+island	Q1741475	किल्वा किसिवानी
+island	Q192493	रोब्बेन टापु
+island	Q207193	स्केलिग माइकल
+island	Q213188	जेम्स टापु
+island	Q2304639	श्रीरङ्गम
+island	Q241074	एटोल दास रोकास
+island	Q242176	याकुशिमा
+island	Q244347	गोरी टापु
+island	Q271287	कवरत्ती
+island	Q4283228	अस्तोला द्वीप
+island	Q949090	रोता द्वीप
+island	Q23666	ग्रेट ब्रिटेन
+island	Q23681	उत्तरी साइप्रस
+island	Q31063	क्रिसमस द्वीप
+island	Q334	सिंगापुर
+island	Q3492	सुमात्रा
+island	Q398	बहाराइन
+island	Q4648	बाली
+island	Q574	पूर्वी तिमोर
+island	Q664	न्युजिल्यान्ड
+island	Q712	फिजी
+island	Q7343	ग्रेट ब्यारियर रिफ
+island	Q754	त्रिनिदाद आ टोबैगो
+island	Q778	द बहामस
+island	Q781	एन्टिगुआ आ बर्बुडा
+island	Q826	माल्दिभ्स
+island	Q854	श्रीलंका
+island	Q865	ताइवान
+island	Q928	फिलिपिन्स
+waterfall	Q104880312	झोर झरना
+waterfall	Q11045117	ह्यातुङ झरना
+waterfall	Q13182987	पचाल झरना
+waterfall	Q13185628	रूप्से झरना
+waterfall	Q19679435	नमस्ते झरना
+waterfall	Q30693020	टोड्के झरना
+waterfall	Q36332	इग्वासु झरना
+waterfall	Q37724	पाताले छाँगो
+national_park	Q1075023	चितवन राष्ट्रिय निकुञ्ज
+national_park	Q1140583	सेतोनाइकाई राष्ट्रीय उद्यान
+national_park	Q1544213	ग्रेट हिमालयन राष्ट्रिय निकुञ्ज
+national_park	Q1573525	शुक्लाफाँट वन्यजन्तु आरक्ष
+national_park	Q1648266	नन्दा देवी राष्ट्रिय निकुञ्ज
+national_park	Q1858071	पन्ना राष्ट्रिय उद्यान
+national_park	Q192764	काजिरङ्गा राष्ट्रिय निकुञ्ज
+national_park	Q202845	टोङ्गारिरो राष्ट्रिय निकुञ्ज
+national_park	Q215992	लोस ग्लासिआरेस राष्ट्रिय निकुञ्ज
+national_park	Q2211959	सगरमाथा राष्ट्रिय निकुञ्ज
+national_park	Q223589	भिरुङ्गा राष्ट्रिय निकुञ्ज
+national_park	Q235878	केवलादेव राष्ट्रिय निकुञ्ज
+national_park	Q257598	ग्रोस मोर्ने राष्ट्रिय निकुञ्ज
+national_park	Q2625399	खप्तड राष्ट्रिय निकुञ्ज
+national_park	Q3123431	शिवपुरी नागार्जुन राष्ट्रिय निकुञ्ज
+national_park	Q3236458	शे-फोक्सुण्डो राष्ट्रिय निकुञ्ज
+national_park	Q332381	केन्द्रीय अमेजन संरक्षण परिसर
+national_park	Q3505873	रारा राष्ट्रिय निकुञ्ज
+national_park	Q3695702	बाँके राष्ट्रिय निकुञ्ज
+national_park	Q386420	खाओ याई राष्ट्रिय निकुञ्ज
+national_park	Q390208	सलोम डेल्टा राष्ट्रिय निकुञ्ज
+national_park	Q4351267	लाङ्टाङ राष्ट्रिय निकुञ्ज
+national_park	Q4351857	पर्सा वन्यजन्तु आरक्ष
+national_park	Q474205	इगुयाजु राष्ट्रिय निकुञ्ज
+national_park	Q506511	मानस राष्ट्रिय निकुञ्ज
+national_park	Q532440	सुन्दरवन राष्ट्रिय निकुञ्ज
+national_park	Q605897	फुलसभक उपत्यका राष्ट्रिय निकुञ्ज
+national_park	Q679568	पर्नुलुलु राष्ट्रिय निकुञ्ज
+national_park	Q679891	निकोलो-कोबा राष्ट्रिय निकुञ्ज
+national_park	Q693254	मान पुल्स
+national_park	Q726863	डब्लु राष्ट्रिय निकुञ्ज
+national_park	Q733676	जोउद राष्ट्रिय चरा विहार
+national_park	Q750251	चपादा दोस भेदिरोस राष्ट्रिय निकुञ्ज
+national_park	Q752218	इमास राष्ट्रिय निकुञ्ज
+national_park	Q756790	किलिमन्जारो राष्ट्रिय निकुञ्ज
+national_park	Q808021	बर्दिया राष्ट्रिय निकुञ्ज
+national_park	Q824602	पोर्टो प्रिन्सिस भूमिगत नदी राष्ट्रिय निकुञ्ज
+national_park	Q834893	किनाबलु निकुञ्ज
+national_park	Q909755	देसेमबार्को देल ग्रान्मा राष्ट्रिय निकुञ्ज
+national_park	Q964013	मकालु-बरूण राष्ट्रिय निकुञ्ज
+national_park	Q4516	लोरेन्ज राष्ट्रिय निकुञ्ज
+national_park	Q4520	कोमोदो राष्ट्रिय निकुञ्ज
+national_park	Q4522	उजुङ कुलोन राष्ट्रिय निकुञ्ज
+national_park	Q48153	अलेज्यान्द्रो दे हुम्बोल्त राष्ट्रिय निकुञ्ज
+national_park	Q61535	गुनुङ मुलु राष्ट्रिय निकुञ्ज
+tourist_attraction	Q243	आइफिल टावर
+tourist_attraction	Q134703891	माइको समुद्री सैरगाह
+tourist_attraction	Q16977242	महेन्द्र गुफा
+tourist_attraction	Q183536	टोक्यो टावर
+tourist_attraction	Q656743	किङ्गडम सेन्टर
+tourist_attraction	Q80290	फरबिडन सिटी
+tourist_attraction	Q838359	इमाम अली मस्जिद
+tourist_attraction	Q12495	बुर्ज खलिफा
+tourist_attraction	Q38888	ओलिम्पिया,ग्रीस
+tourist_attraction	Q38954	तेइदे
+tourist_attraction	Q45178	सिड्नी ओपेरा हाउस
+tourist_attraction	Q4519	मेदन इमाम, इसफहान
+world_heritage	Q237	भ्याटिकन सिटी
+world_heritage	Q1025100	अयुटथायाक एतिहासिक सहर
+world_heritage	Q10428494	राजस्थानक पहाडी किलासभ
+world_heritage	Q1074330	कुतुब परिसर
+world_heritage	Q1075023	चितवन राष्ट्रिय निकुञ्ज
+world_heritage	Q10810559	ट्राङ एन परिदृश्य परिसर
+world_heritage	Q1100964	इस्लामिक कायरो
+world_heritage	Q1130112	जिवाश्म होमिनिड क्षेत्रसभक स्टर्कफोन्टेइन, स्वार्टक्रन्स, क्रोमद्राइ, आ इन्भिरोन्स
+world_heritage	Q1136251	मपुङ्गुब्वे सांस्कृतिक परिदृश्य
+world_heritage	Q1137314	ल्यापोनियन क्षेत्र
+world_heritage	Q1256501	इसफहानक जामे मस्जिद
+world_heritage	Q1333799	बौद्ध स्मारक होरयु-जी क्षेत्र
+world_heritage	Q1353565	रेक्टरवेल्ड सांस्कृतिक आ वनस्पति परिदृश्य
+world_heritage	Q1544213	ग्रेट हिमालयन राष्ट्रिय निकुञ्ज
+world_heritage	Q155188	रोहतास किला
+world_heritage	Q156093	तक्षशिला
+world_heritage	Q1642003	हलसिङ्गल्याण्डक सजाएल फार्महाउस
+world_heritage	Q1648266	नन्दा देवी राष्ट्रिय निकुञ्ज
+world_heritage	Q167298	खजुराहोमे रहल स्मारकसभक समूह
+world_heritage	Q171857	आगरा किला
+world_heritage	Q17277933	सिल्क सडकसभ: चाङ्गन-तियानशन गल्ली मार्ग सञ्जाल
+world_heritage	Q1756286	ग्यामेलस्ताद चर्च टाउन
+world_heritage	Q179046	फतेहपुर सिकरी
+world_heritage	Q181123	साँचीक स्तुप
+world_heritage	Q184427	अजन्ता गुफासभ
+world_heritage	Q187635	कुतुब मीनार
+world_heritage	Q188754	हिमेजी महल
+world_heritage	Q189616	एलोरा गुफासभ
+world_heritage	Q189648	हुमायुँक मकबरा
+world_heritage	Q190048	तससिली एन अज्जेर
+world_heritage	Q190060	हो वंशक कोट
+world_heritage	Q190128	हा लोङ खाडी
+world_heritage	Q190165	लुआङ प्रबाङ शहर
+world_heritage	Q191504	लेप्टिस मग्ना
+world_heritage	Q192243	स्त्रुभे जियोडेटिक आर्क
+world_heritage	Q192493	रोब्बेन टापु
+world_heritage	Q192518	शिबम
+world_heritage	Q192764	काजिरङ्गा राष्ट्रिय निकुञ्ज
+world_heritage	Q193325	प्राचीन मर्भ राज्य एतिहासिक आ सांस्कृतिक निकुञ्ज
+world_heritage	Q1974274	केप पुष्प क्षेत्र संरक्षित क्षेत्रसभ
+world_heritage	Q200200	अशुर
+world_heritage	Q202845	टोङ्गारिरो राष्ट्रिय निकुञ्ज
+world_heritage	Q203197	क्यान्डी
+world_heritage	Q206219	थाङ लोङक शाही कोट
+world_heritage	Q206236	एर्बिल कोट
+world_heritage	Q207193	स्केलिग माइकल
+world_heritage	Q208559	द्रोतनिङ्घोम महल
+world_heritage	Q209217	ग्रेट जिम्बाब्वे
+world_heritage	Q210610	गोलेस्तान दरबार
+world_heritage	Q2114279	पुरानो क्युबेक
+world_heritage	Q215992	लोस ग्लासिआरेस राष्ट्रिय निकुञ्ज
+world_heritage	Q216243	नालन्दा
+world_heritage	Q2211959	सगरमाथा राष्ट्रिय निकुञ्ज
+world_heritage	Q223589	भिरुङ्गा राष्ट्रिय निकुञ्ज
+world_heritage	Q230025	पसारगडे
+world_heritage	Q235004	भिगन
+world_heritage	Q235878	केवलादेव राष्ट्रिय निकुञ्ज
+world_heritage	Q235884	छत्रपति शिवाजी महाराज टर्मिनस
+world_heritage	Q241074	एटोल दास रोकास
+world_heritage	Q242176	याकुशिमा
+world_heritage	Q244347	गोरी टापु
+world_heritage	Q2559020	सरयार्का – उत्तरी कजाख्स्तानक मैदान आ तालसभ
+world_heritage	Q257598	ग्रोस मोर्ने राष्ट्रिय निकुञ्ज
+world_heritage	Q272153	सिगिरिया
+world_heritage	Q272680	बोस्राक पुरान सहर
+world_heritage	Q278512	केर्रादो
+world_heritage	Q2916296	बस्सारी कन्ट्री
+world_heritage	Q305044	सोमपुरा महाविहार
+world_heritage	Q308807	टाडरर्ट एकाकसक चट्टान-कला क्षेत्रसभ
+world_heritage	Q309436	ऐत-बेन-हद्दोक सार
+world_heritage	Q310719	इसिमङ्गालिसो सिमसार क्षेत्र निकुञ्ज
+world_heritage	Q318181	गोबुस्तान चट्टान सांस्कृतिक कला परिदृश्य
+world_heritage	Q330095	व्रेडेफोर्ट गजुर
+world_heritage	Q331603	भिमबेटका चट्टान आश्रय
+world_heritage	Q332381	केन्द्रीय अमेजन संरक्षण परिसर
+world_heritage	Q3522747	महाबलिपुरममे रहल स्मारकसभक समूह
+world_heritage	Q3678596	प्राचीन दमास्कस शहर
+world_heritage	Q375634	सिंहराजा वन्यजन्तु आरक्ष
+world_heritage	Q391215	भोलुबिलिस
+world_heritage	Q393841	मृत सहरसभ
+world_heritage	Q394443	पोलोननरुवा
+world_heritage	Q4115349	एलेपोक पुरान सहर
+world_heritage	Q422941	श्रीलंकाक केन्द्रीय पहाडी इलाकासभ
+world_heritage	Q457362	जेमिला
+world_heritage	Q459629	तिमगड
+world_heritage	Q464695	फसिल घेब्बी
+world_heritage	Q474205	इगुयाजु राष्ट्रिय निकुञ्ज
+world_heritage	Q477157	चाँगदेओकगुङ
+world_heritage	Q482423	हवासेओङ किल्ला
+world_heritage	Q490497	जोङ्गम्यो
+world_heritage	Q495241	ग्येओङ्गजु ऐतिहासिक क्षेत्रसभ
+world_heritage	Q495276	जोसेओन राजवंशक शाही चिहानसभ
+world_heritage	Q495733	जेजु ज्वालामुखिय टापु आ लाभा ट्युब
+world_heritage	Q500367	बेनी हमादक अल किला
+world_heritage	Q501638	शिरकामी-सांची
+world_heritage	Q503823	असकियाक गुम्बा
+world_heritage	Q506511	मानस राष्ट्रिय निकुञ्ज
+world_heritage	Q508634	जन्तर मन्तर
+world_heritage	Q532440	सुन्दरवन राष्ट्रिय निकुञ्ज
+world_heritage	Q535577	इत्चन कला
+world_heritage	Q562529	नामहनसानसेओङ
+world_heritage	Q569766	शख्रिसब्ज
+world_heritage	Q584125	बन चियाङ पुरातात्विक क्षेत्र
+world_heritage	Q605897	फुलसभक उपत्यका राष्ट्रिय निकुञ्ज
+world_heritage	Q606763	गोन्बद-ए कबुस
+world_heritage	Q636714	दक्षिण-पूर्व क्युबाक पहिल कफी बगानक सांस्कृतिक परिदृश्य
+world_heritage	Q649384	एलिफेन्टा गुफासभ
+world_heritage	Q650546	बन्दीएगराक भीर
+world_heritage	Q662102	अल्जियर्सक कस्बाह
+world_heritage	Q66485	जयपुर
+world_heritage	Q679568	पर्नुलुलु राष्ट्रिय निकुञ्ज
+world_heritage	Q679891	निकोलो-कोबा राष्ट्रिय निकुञ्ज
+world_heritage	Q695229	महान चोल मन्दिर
+world_heritage	Q724484	मजब
+world_heritage	Q72895	क्यानेडियन रकी हिमालय निकुञ्ज
+world_heritage	Q7293002	रानी कि वाव
+world_heritage	Q733676	जोउद राष्ट्रिय चरा विहार
+world_heritage	Q750190	सुलेमन हिमाल
+world_heritage	Q752091	कोणार्क सूर्य मन्दिर
+world_heritage	Q756790	किलिमन्जारो राष्ट्रिय निकुञ्ज
+world_heritage	Q799893	बगेरहाटक ऐतिहासिक मस्जिद सहर
+world_heritage	Q817250	पत्तदकल
+world_heritage	Q824602	पोर्टो प्रिन्सिस भूमिगत नदी राष्ट्रिय निकुञ्ज
+world_heritage	Q8343758	किनफुएगोस
+world_heritage	Q834893	किनाबलु निकुञ्ज
+world_heritage	Q842328	सङ्गिरण प्रारम्भिक मानव क्षेत्र
+world_heritage	Q844427	चम्पानेर पावागढ पुरातत्विक निकुञ्ज
+world_heritage	Q854672	निसाक पार्थियन किलासभ
+world_heritage	Q865097	सुखोथाइक एतिहासिक सहर आ सम्बद्ध एतिहासिक सहरसभ
+world_heritage	Q874027	प्राचीन क्योटोको ऐतिहासिक स्मारक
+world_heritage	Q877626	शिरकावा-गो आ गोकयामाक ऐतिहासिक गाँउ
+world_heritage	Q909755	देसेमबार्को देल ग्रान्मा राष्ट्रिय निकुञ्ज
+world_heritage	Q910189	क्यासटिलो दे स्यान पेद्रो दे ला रोका
+world_heritage	Q927108	तुबबतहा रिफ
+world_heritage	Q936884	एङ्लवर्ग आयरनवर्कस
+world_heritage	Q938685	खामि अवशेष राष्ट्रिय धरोहर
+world_heritage	Q943327	तमगली
+world_heritage	Q970717	काठमाडौं उपत्यका
+world_heritage	Q22647	ट्रोयक पुरातात्विक क्षेत्र
+world_heritage	Q26732	हम्पी
+world_heritage	Q2844	ब्रसिलिया
+world_heritage	Q29070	बोरोबुदुर मन्दिर परिसरसभ
+world_heritage	Q3551	रबाट
+world_heritage	Q36947	साल्भाडोर दे बाहिया
+world_heritage	Q38888	ओलिम्पिया,ग्रीस
+world_heritage	Q43277	बम आ ओकर सांस्कृतिक परिदृश्य
+world_heritage	Q44112	काइरेन, लिबिया
+world_heritage	Q4513	महाबोधी मन्दिर
+world_heritage	Q4516	लोरेन्ज राष्ट्रिय निकुञ्ज
+world_heritage	Q45178	सिड्नी ओपेरा हाउस
+world_heritage	Q4519	मेदन इमाम, इसफहान
+world_heritage	Q4520	कोमोदो राष्ट्रिय निकुञ्ज
+world_heritage	Q4521	सुमात्राक उष्णप्रदेशीय वर्षावन धरोहर
+world_heritage	Q4522	उजुङ कुलोन राष्ट्रिय निकुञ्ज
+world_heritage	Q4527	पश्चिमी घाट
+world_heritage	Q4528	भारतक पर्वतीय रेल
+world_heritage	Q45690	डाम्बुला गुफा मन्दिर
+world_heritage	Q45957	लाल किला
+world_heritage	Q46069	खोजा अहमद यसावी चिहान
+world_heritage	Q47721	प्रम्बनन मन्दिर परिसरसभ
+world_heritage	Q48108	भिनालेस उपत्यका
+world_heritage	Q48153	अलेज्यान्द्रो दे हुम्बोल्त राष्ट्रिय निकुञ्ज
+world_heritage	Q48472	कुन्या-उर्गेञ्च
+world_heritage	Q5724	अनुराधापुरा
+world_heritage	Q5725	मोहन जोदडो
+world_heritage	Q5747	पलमेराक क्षेत्र
+world_heritage	Q5832	अक्सुम
+world_heritage	Q5859	चिचेन इट्जा
+world_heritage	Q61535	गुनुङ मुलु राष्ट्रिय निकुञ्ज
+world_heritage	Q7343	ग्रेट ब्यारियर रिफ
+world_heritage	Q9141	ताजमहल
+world_heritage	Q9213	लुम्बिनी
+world_heritage	Q9276	आप्रवासी घाट
+world_heritage	Q9278	अबु मिना
+world_heritage	Q9427	तिमबुक्तु
+world_heritage	Q9468	धोलावीरा
+temple	Q1089275	नागेश्वर ज्योतिर्लिङ्ग मन्दिर
+temple	Q1089897	बाबाधाम
+temple	Q1092799	घृष्णेश्वर मन्दिर
+temple	Q1093326	भीमाशंकर
+temple	Q1093334	ॐकारेश्वर
+temple	Q1143887	सोमनाथ मन्दिर
+temple	Q1144279	तटीय मन्दिर, महाबलिपुरम
+temple	Q1157765	दक्षिणेश्वर काली मन्दिर
+temple	Q12062312	नन्दी मन्दिर
+temple	Q12429912	टपकेश्वर मन्दिर
+temple	Q12437742	पार्श्वनाथ मन्दिर, खजुराहो
+temple	Q12459599	हनुमान मन्दिर, कन्नाट प्लेस
+temple	Q1268294	द्वारकाधिश मन्दिर
+temple	Q1268562	कैलास मन्दिर, एलोरा
+temple	Q13114582	वलिय कूनमबैकुलम मन्दिर
+temple	Q1424358	मिनाक्षी अम्मन मन्दिर
+temple	Q14565670	रामानाथस्वामी मन्दिर
+temple	Q15243723	महावीर मन्दिर
+temple	Q15646113	काल भैरव मन्दिर, उज्जैन
+temple	Q16609019	प्रेम मन्दिर
+temple	Q167298	खजुराहोमे रहल स्मारकसभक समूह
+temple	Q1678260	जगन्नाथ मन्दिर,पुरी
+temple	Q16902821	वृन्दावन चन्द्रोदय मन्दिर
+temple	Q16916459	खुडाला मन्दिर, पाली
+temple	Q17996989	भयहरणनाथ मन्दिर
+temple	Q1801200	लक्ष्मण मन्दिर, खजुराहो
+temple	Q180422	हरिमन्दिर साहिब
+temple	Q184427	अजन्ता गुफासभ
+temple	Q1849858	अक्षरधाम मन्दिर, दिल्ली
+temple	Q19882307	भारत माता मन्दिर
+temple	Q19891383	दुर्गा मन्दिर, वाराणसी
+temple	Q19966666	वाणेश्वर महादेव मन्दिर
+temple	Q2426584	लक्ष्मी नारायण मन्दिर, दिल्ली
+temple	Q2426825	त्रयम्बकेश्वर
+temple	Q24283708	अरसावल्ली सूर्य मन्दिर
+temple	Q24931106	अम्बामाता मन्दिर
+temple	Q24931320	बोहरा गणेश मन्दिर
+temple	Q24948316	करणी माता मन्दिर, उदयपुर
+temple	Q24950404	उगना महादेव, भवानीपुर
+temple	Q24951898	भोजेश्वर मन्दिर
+temple	Q2620389	सिम्हाचलम मन्दिर
+temple	Q26258398	पाला गणेश मन्दिर
+temple	Q26258426	परहुल देवी मन्दिर
+temple	Q2666459	गुरुवायुर मन्दिर
+temple	Q2671548	रङ्गनाथस्वामी मन्दिर, श्रीरङ्गम
+temple	Q2721642	गर्जिया देवी मन्दिर
+temple	Q2721992	महाकालेश्वर ज्योतिर्लिग
+temple	Q2767976	मल्लिकार्जुन स्वामी
+temple	Q29415012	श्री रघुनाथ जी मन्दिर
+temple	Q3437182	ऐरावटेश्वर मन्दिर
+temple	Q3522747	महाबलिपुरममे रहल स्मारकसभक समूह
+temple	Q3536222	चेन्नकेशव मन्दिर, बेलुर
+temple	Q3629418	कामाख्या मन्दिर
+temple	Q3630572	बाँके बिहारी मन्दिर
+temple	Q3634500	खाटू श्याम मन्दिर
+temple	Q455167	अमरनाथ मन्दिर
+temple	Q4741465	अम्बिका माता मन्दिर, उदयपुर
+temple	Q4842016	बागनाथ मन्दिर
+temple	Q4868834	बटेश्वर हिन्दू मन्दिर,मध्य प्रदेश
+temple	Q4955510	ब्रह्मा मन्दिर, पुष्कर
+temple	Q5087986	चतुर्भुज मन्दिर (खजुराहो)
+temple	Q5087989	चतुर्भुज मन्दिर, ओरछा
+temple	Q5208069	दधिमती माता मन्दिर, नागौर
+temple	Q5266947	देवी जगदम्बी मन्दिर
+temple	Q5313281	दुलादेव मन्दिर
+temple	Q535970	कालीघाट काली मन्दिर
+temple	Q5521034	गङ्गईकोण्ड चोलपुरम मन्दिर
+temple	Q5584305	गोपीनाथ मन्दिर, उत्तराखण्ड
+temple	Q5584394	गोरखनाथ मन्दिर
+temple	Q5673931	हर्षनाथ मन्दिर
+temple	Q611371	वैष्णो देवी
+temple	Q6165262	जावरी मन्दिर, खजुराहो
+temple	Q6350697	कालाराम मन्दिर
+temple	Q6444812	कुन्जल माता मन्दिर
+temple	Q6666361	लोधेश्वर महादेव मन्दिर
+temple	Q6732769	महादेव मन्दिर, इतगी
+temple	Q7198608	पीताम्बरा पीठ
+temple	Q7288561	रामराजा मन्दिर, ओरछा
+temple	Q7377510	रुद्रनाथ मन्दिर
+temple	Q7396764	सच्चियाय माता मन्दिर
+temple	Q752091	कोणार्क सूर्य मन्दिर
+temple	Q7797068	हजार स्तम्भ मन्दिर
+temple	Q7912912	वामन मन्दिर, खजुराहो
+temple	Q7915406	वराह मन्दिर, खजुराहो
+temple	Q7933660	विराट रामायण मन्दिर
+temple	Q799695	बद्रीनाथ मन्दिर
+temple	Q8054419	योग माया
+temple	Q866014	केदारनाथ मन्दिर
+temple	Q916943	बृहदेश्वर मन्दिर
+temple	Q9375937	तिरुपती बेङ्कटेश्वर मन्दिर
+temple	Q940843	कमल मन्दिर
+temple	Q96401169	राम मन्दिर, अयोध्या
+temple	Q96405601	श्यामा माई मन्दिर
+temple	Q30924	तख्त श्री पटना साहिब
+temple	Q3675	काशी विश्वनाथ मन्दिर
+temple	Q4513	महाबोधी मन्दिर
+fort_palace	Q1246283	कुम्भलगढ किला
+fort_palace	Q3630501	असीरगढ़
+fort_palace	Q456575	मैसूर महल
+fort_palace	Q456817	आमेर किला
+museum	Q15961638	बिहार सङ्ग्रहालय
+museum	Q463735	निलगिरी हिमालय रेलवे
+museum	Q463874	दार्जिलिङ हिमालय रेलवे
+museum	Q7171560	कालका-शिमला रेलवे
+museum	Q844427	चम्पानेर पावागढ पुरातत्विक निकुञ्ज
+bird	Q116667	मैना
+bird	Q205477	ब्ल्यु गोल्ड सुगा
+bird	Q477133	नीलकण्ठ पक्षी
+bird	Q840349	वनमुर्गी
+bird	Q25399	खजिन चिड़ैयाँ
+bird	Q61865	भारतीय मयूर
+mammal	Q122783	अमेरिकी कारी भालु
+mammal	Q124410	कारी भालु
+mammal	Q1914208	अर्ना
+mammal	Q494436	घोरल
+mammal	Q79794	लाल हिरण
+mammal	Q19939	बाघ
+mammal	Q34706	चितवा
+mammal	Q36341	भुरा भालु
+mammal	Q53462	लाल कङ्गारू
+taxon_common_name	Q3286822	दतिवन
+profession	Q10429346	ग्रंथसूचीकार
+profession	Q10798782	टेलिभिजन कलाकार
+profession	Q10800557	चलचित्र कलाकार
+profession	Q10873124	शतरंज खेलाड़ी
+profession	Q13141064	ब्याडमिन्टन खेलाडी
+profession	Q131512	किसान
+profession	Q131524	उद्यमी
+profession	Q15977927	कला शिक्षक
+profession	Q170790	गणितज्ञ
+profession	Q193391	कुटनीतिज्ञ
+profession	Q201788	इतिहासकार
+profession	Q21169216	अभिनेत्री
+profession	Q212980	मनोवैज्ञानिक
+profession	Q2252262	रैपर
+profession	Q2526255	चलचित्र निर्देशक
+profession	Q2901587	योगी
+profession	Q3427922	भोजनालयक मालिक
+profession	Q3922505	डीजे निर्माता
+profession	Q4610556	मोडल
+profession	Q484876	प्रमुख कार्यकारी अधिकृत
+profession	Q488111	अश्लील चलचित्र कलाकार
+profession	Q56884373	पुस्तक कलाकार
+profession	Q639669	संगीतकार
+profession	Q777952	प्रशिक्षक
+profession	Q81096	अभियन्ता
+profession	Q82955	राजनीतिज्ञ
+profession	Q850805	दत्तात्रेय
+profession	Q8563456	पेशेवर फिटनेस प्रशिक्षक
+profession	Q937857	फुटबल खेलाडी
+profession	Q33999	अभिनेता
+profession	Q37226	शिक्षक
+profession	Q42973	वास्तुकार
+profession	Q49757	कवि
+profession	Q901	वैज्ञानिक
+occupation	Q131512	किसान
+occupation	Q15977927	कला शिक्षक
+occupation	Q170790	गणितज्ञ
+occupation	Q18814623	आत्मकथाकार
+occupation	Q2252262	रैपर
+occupation	Q2798820	ह्याकर
+occupation	Q2901587	योगी
+occupation	Q4197743	खिलाड़ी
+occupation	Q484876	प्रमुख कार्यकारी अधिकृत
+occupation	Q639669	संगीतकार
+occupation	Q8359428	सामाजिक कार्यकर्ता
+occupation	Q937857	फुटबल खेलाडी
+occupation	Q33999	अभिनेता
+occupation	Q37226	शिक्षक
+occupation	Q42973	वास्तुकार
+occupation	Q49757	कवि
+position	P39	धारित पद
+position	P1308	पदधारक
+position	P2388	सङ्गठनक प्रमुखक पद
+position	Q10429346	ग्रंथसूचीकार
+position	Q106237145	15म पश्चिम बंगाल विधानसभाक सदस्य
+position	Q106237179	16म पश्चिम बंगाल विधानसभाक सदस्य
+position	Q106237205	17म पश्चिम बंगाल विधानसभाक सदस्य
+position	Q1067610	महामहिम
+position	Q10798782	टेलिभिजन कलाकार
+position	Q10800557	चलचित्र कलाकार
+position	Q10873124	शतरंज खेलाड़ी
+position	Q109747502	कानून, न्याय तथा संसदीय मामिला मन्त्री
+position	Q116694727	राष्ट्रिय सभा सदस्य
+position	Q120638159	SAG केर अध्यक्ष
+position	Q120998946	प्रतिनिधि सभाक सभामुख (नेपाल)
+position	Q13141064	ब्याडमिन्टन खेलाडी
+position	Q131512	किसान
+position	Q131524	उद्यमी
+position	Q135041169	कत्सुरनो मंदिर
+position	Q135041374	मुरोहिमेनो मंदिर
+position	Q140959858	प्रतिनिधि सभा सदस्य
+position	Q1480896	सम्माननीय
+position	Q15686905	12म लोकसभाक सदस्य
+position	Q15686910	13म लोकसभाक सदस्य
+position	Q15686915	14म लोकसभाक सदस्य
+position	Q15686919	15म लोकसभाक सदस्य
+position	Q15977927	कला शिक्षक
+position	Q16308300	10म लोकसभाक सदस्य
+position	Q165503	बैरन
+position	Q1670755	मुख्यमन्त्री
+position	Q16972476	नेपालक प्रधानन्यायाधीश
+position	Q170790	गणितज्ञ
+position	Q1790154	दिल्लीक मुख्यमन्त्रीसभक सूची
+position	Q1816155	पेशवा
+position	Q181784	मानव तस्करी
+position	Q18814623	आत्मकथाकार
+position	Q192711	भारतक प्रधानमन्त्री
+position	Q193391	कुटनीतिज्ञ
+position	Q19700527	नेपालक राजा
+position	Q201788	इतिहासकार
+position	Q21169216	अभिनेत्री
+position	Q212980	मनोवैज्ञानिक
+position	Q2252262	रैपर
+position	Q2526255	चलचित्र निर्देशक
+position	Q2798820	ह्याकर
+position	Q28470012	आचेहक सुल्तान
+position	Q2901587	योगी
+position	Q30100626	नेपालक प्रधानमन्त्री
+position	Q313383	भारतक राष्ट्रपति
+position	Q3243690	मुख्य न्यायधीश (भारत)
+position	Q3314851	महिला अंतर्राष्ट्रीय मास्टर
+position	Q3352252	महिला फिडे मास्टर
+position	Q3417060	महिला ग्रैंडमास्टर
+position	Q3427922	भोजनालयक मालिक
+position	Q3809586	निवासमें विकिमिडियन
+position	Q3922505	डीजे निर्माता
+position	Q4197743	खिलाड़ी
+position	Q42529522	8म लोकसभाक सदस्य
+position	Q42529900	11म लोकसभाक सदस्य
+position	Q4610556	मोडल
+position	Q484876	प्रमुख कार्यकारी अधिकृत
+position	Q488111	अश्लील चलचित्र कलाकार
+position	Q50598388	महाकवि
+position	Q5096847	मुख्यमन्त्री (भारत)
+position	Q56723908	नेपालक प्रधान सेनापतिसभ
+position	Q56884373	पुस्तक कलाकार
+position	Q639669	संगीतकार
+position	Q641589	भारतक महाराज्यपाल
+position	Q752119	अंतर्राष्ट्रीय मास्टर
+position	Q777952	प्रशिक्षक
+position	Q81096	अभियन्ता
+position	Q82955	राजनीतिज्ञ
+position	Q8359428	सामाजिक कार्यकर्ता
+position	Q850805	दत्तात्रेय
+position	Q8563456	पेशेवर फिटनेस प्रशिक्षक
+position	Q937857	फुटबल खेलाडी
+position	Q18125	म्यानचेस्टर
+position	Q30185	मेयर
+position	Q33999	अभिनेता
+position	Q37226	शिक्षक
+position	Q37349	दलाई लामा
+position	Q42841	पदस्थ
+position	Q42973	वास्तुकार
+position	Q49757	कवि
+position	Q7055	बुद्धत्व
+position	Q901	वैज्ञानिक
+given_name	Q104673022	गीता
+given_name	Q108872723	कार्ल-अरमिन
+given_name	Q109554159	संकर
+given_name	Q113586863	योगिता
+given_name	Q125025835	Albert-Peter
+given_name	Q14159020	लुडविग
+given_name	Q1497736	Geert
+given_name	Q1501048	राशिद
+given_name	Q15651202	पञ्चकन्या
+given_name	Q18002623	प्याट्रिक
+given_name	Q1884869	माहिर
+given_name	Q19803442	A.
+given_name	Q19828995	राहुल
+given_name	Q20111791	रमा
+given_name	Q2110096	ओलिवर
+given_name	Q2111323	प्रिया
+given_name	Q23759502	गणेशः
+given_name	Q25114394	गीताजंली
+given_name	Q25202842	अनुपमा
+given_name	Q27862146	Hanke
+given_name	Q28803035	Zéphirine
+given_name	Q29515600	José Ángel
+given_name	Q29956041	Virtudes
+given_name	Q3282209	मल्लिका
+given_name	Q3510405	गीता
+given_name	Q4170545	महागौरी
+given_name	Q424496	मुकेश
+given_name	Q4526903	शैलपुत्री
+given_name	Q4684789	Adriaen
+given_name	Q47530448	निरूपा
+given_name	Q47530466	किशोर
+given_name	Q47531033	आभा
+given_name	Q47531094	अंकिता
+given_name	Q47531128	अचला
+given_name	Q47531181	अंजना
+given_name	Q47531183	अंजली
+given_name	Q47531184	अणु
+given_name	Q47531187	अनमोल
+given_name	Q47531191	अनुराधा
+given_name	Q47531193	अन्विता
+given_name	Q47531194	अपराजिता
+given_name	Q47531197	अपूर्वा
+given_name	Q47531200	अंबा
+given_name	Q47531202	अंबिका
+given_name	Q47531205	अभिलाषा
+given_name	Q47531208	अभिहिता
+given_name	Q47531209	अभ्युदिता
+given_name	Q47531210	अमिता
+given_name	Q47531211	अमृता
+given_name	Q47531213	अरुणा
+given_name	Q47531215	अर्चना
+given_name	Q47531217	अवनि
+given_name	Q47531218	अवन्तिका
+given_name	Q47531219	अहल्या
+given_name	Q47531221	अहिल्या
+given_name	Q47531224	आकांक्षा
+given_name	Q47531226	आकृति
+given_name	Q47531228	आनंदी
+given_name	Q47531231	आराधना
+given_name	Q47531234	आर्या
+given_name	Q47531236	आशा
+given_name	Q47531237	आश्रिता
+given_name	Q47531239	इंद्राणी
+given_name	Q47531240	इंन्दिरा
+given_name	Q47531243	इला
+given_name	Q47531244	उपासना
+given_name	Q47531246	उमा
+given_name	Q47531248	उर्वि
+given_name	Q47531250	उर्वीजा
+given_name	Q47531253	एकता
+given_name	Q47531256	कंचन
+given_name	Q47531259	कमला
+given_name	Q47531260	कला
+given_name	Q47531262	कल्पना
+given_name	Q47531264	कविता
+given_name	Q47531266	काजल
+given_name	Q47531268	कामना
+given_name	Q47531270	कामाक्षी
+given_name	Q47531273	कामायनी
+given_name	Q47531274	कामिनी
+given_name	Q47531275	कावेरी
+given_name	Q47531277	किरण
+given_name	Q47531279	किशोरी
+given_name	Q47531281	कीर्ति
+given_name	Q47531283	कुमुद
+given_name	Q47531285	कुमुदिनी
+given_name	Q47531286	कुहुक
+given_name	Q47531289	कृति
+given_name	Q47531292	केतकी
+given_name	Q47531293	कोमल
+given_name	Q47531294	कोयल
+given_name	Q47531295	कौमुदी
+given_name	Q47531297	क्षमा
+given_name	Q47531300	गंगा
+given_name	Q47531301	गायत्री
+given_name	Q47531302	गायिका
+given_name	Q47531303	गार्गी
+given_name	Q47531305	गिरिजा
+given_name	Q47531307	गीता
+given_name	Q47531309	गीतांजली
+given_name	Q47531310	गीतिका
+given_name	Q47531311	गौतमी
+given_name	Q47531312	गौरांगी
+given_name	Q47531316	गौरी
+given_name	Q47531318	चंद्रिका
+given_name	Q47531319	चारु
+given_name	Q47531321	चित्रा
+given_name	Q47531324	चित्रांगदा
+given_name	Q47531326	छाया
+given_name	Q47531327	जगदंबा
+given_name	Q47531330	जयंती
+given_name	Q47531332	जयनी
+given_name	Q47531335	जया
+given_name	Q47531336	जागृति
+given_name	Q47531337	जाग्रति
+given_name	Q47531339	जानकी
+given_name	Q47531341	जाह्नवी
+given_name	Q47531343	जूही
+given_name	Q47531345	ज्योति
+given_name	Q47531347	ज्योत्स्ना
+given_name	Q47531348	तृष्णा
+given_name	Q47531350	दक्षा
+given_name	Q47531351	दिव्या
+given_name	Q47531354	दीपिका
+given_name	Q47531357	दीप्ती
+given_name	Q47531358	दुर्गा
+given_name	Q47531361	दृष्टि
+given_name	Q47531362	देवकी
+given_name	Q47531365	देवी
+given_name	Q47531366	धरणी
+given_name	Q47531367	धरित्री
+given_name	Q47531368	धात्री
+given_name	Q47531369	नन्दा
+given_name	Q47531371	नन्दिनी
+given_name	Q47531372	नम्रता
+given_name	Q47531373	नर्मदा
+given_name	Q47531374	नलिनी
+given_name	Q47531376	नारायणी
+given_name	Q47531377	निद्रा
+given_name	Q47531379	निधि
+given_name	Q47531382	निरुपमा
+given_name	Q47531385	निर्गुना
+given_name	Q47531388	निर्मला
+given_name	Q47531389	निशा
+given_name	Q47531391	निशि
+given_name	Q47531392	निष्ठा
+given_name	Q47531393	नीलम
+given_name	Q47531396	नीलिमा
+given_name	Q47531401	नैना
+given_name	Q47531404	पद्मा
+given_name	Q47531408	पवित्र
+given_name	Q47531410	पार्वती
+given_name	Q47531412	पिपासा
+given_name	Q47531415	पूजा
+given_name	Q47531418	प्रतिभा
+given_name	Q47531420	प्रतिमा
+given_name	Q47531422	प्रीति
+given_name	Q47531424	फिरकी
+given_name	Q47531426	फुल्ल
+given_name	Q47531428	बिंदिया
+given_name	Q47531429	बिन्दु
+given_name	Q47531432	बीना
+given_name	Q47531434	भगवती
+given_name	Q47531436	भवानी
+given_name	Q47531437	भागीरथी
+given_name	Q47531438	भारती
+given_name	Q47531440	मंजरी
+given_name	Q47531441	मंजु
+given_name	Q47531443	मंजुल
+given_name	Q47531444	मधु
+given_name	Q47531446	मधुर
+given_name	Q47531447	मनीषा
+given_name	Q47531448	मनोरमा
+given_name	Q47531450	मन्दाकिनी
+given_name	Q47531451	ममता
+given_name	Q47531453	मयूरी
+given_name	Q47531456	महामाया
+given_name	Q47531457	माधविका
+given_name	Q47531458	माधवी
+given_name	Q47531460	माधुरी
+given_name	Q47531463	माधुर्य
+given_name	Q47531465	मानवी
+given_name	Q47531466	माया
+given_name	Q47531467	मालती
+given_name	Q47531469	माला
+given_name	Q47531470	मालिका
+given_name	Q47531472	मालिनी
+given_name	Q47531473	मीना
+given_name	Q47531474	मीनाक्षि
+given_name	Q47531477	मीरा
+given_name	Q47531478	मृदुल
+given_name	Q47531480	मेधा
+given_name	Q47531481	मेनका
+given_name	Q47531483	मैत्री
+given_name	Q47531484	मैत्रेयी
+given_name	Q47531485	मैथिली
+given_name	Q47531487	मोहिनी
+given_name	Q47531488	रचना
+given_name	Q47531491	रश्मि
+given_name	Q47531492	रानी
+given_name	Q47531493	रुद्राणी
+given_name	Q47531495	रोशनी
+given_name	Q47531498	लता
+given_name	Q47531499	ललिता
+given_name	Q47531500	लालिमा
+given_name	Q47531502	वसुंधरा
+given_name	Q47531503	वसुधा
+given_name	Q47531505	विंदु
+given_name	Q47531506	विद्या
+given_name	Q47531508	विभा
+given_name	Q47531509	विमला
+given_name	Q47531510	वीणा
+given_name	Q47531512	वैदेही
+given_name	Q47531513	शक्ति
+given_name	Q47531515	शची
+given_name	Q47531516	शचि
+given_name	Q47531517	शरणी
+given_name	Q47531519	शारदा
+given_name	Q47531522	शिखा
+given_name	Q47531524	शिवानी
+given_name	Q47531525	शैलजा
+given_name	Q47531528	श्रद्धा
+given_name	Q47531529	श्री
+given_name	Q47531532	सरस्वती
+given_name	Q47531533	सीता
+given_name	Q47531534	सुधा
+given_name	Q47531536	सुवर्ण
+given_name	Q47531537	सोना
+given_name	Q47531539	स्वर्ण
+given_name	Q47531541	हर्षिता
+given_name	Q47531544	हेम
+given_name	Q4803295	असफ
+given_name	Q5250651	दीप्ति
+given_name	Q5529936	गीता
+given_name	Q59700804	सुमन
+given_name	Q59712248	भानुभक्त
+given_name	Q61107722	देविका
+given_name	Q6147511	टिटो
+given_name	Q62016996	राहीबाई
+given_name	Q76459340	विजय
+given_name	Q97352691	जॉर्ज-सिगिसमुंड
+given_name	Q99407970	कुणाल
+given_name	Q99410043	फारुख़
+given_name	Q10261	पाइथागोरस
+person_india	Q10296530	सुशान्त सिंह राजपुत
+person_india	Q103774	रवि शंकर
+person_india	Q104500791	शर्मिष्ठा अचर्जी
+person_india	Q104532664	अर्पिता चक्रवर्ती
+person_india	Q104586171	अनिशा सिंह
+person_india	Q104819894	जोया अग्रवाल
+person_india	Q105624952	रोशमी बनिक
+person_india	Q1058806	फिरोज खान
+person_india	Q1063412	रणबीर कपुर
+person_india	Q106356339	पिंकी राजगढ़िया
+person_india	Q1068582	फणीश्वर नाथ 'रेणु'
+person_india	Q107067	जगजीत सिंह
+person_india	Q107130	राजेश खन्ना
+person_india	Q107170185	पवन खेरा
+person_india	Q107213159	नेहा मलिक
+person_india	Q107378486	अरुणा तनवर
+person_india	Q107462	हरगोविन्द खुराना
+person_india	Q107643587	सुप्रिया श्रीनेत
+person_india	Q107699764	सुयश द्विवेदी
+person_india	Q107976392	प्रतीका दयाल
+person_india	Q108119518	पवनदीप राजन
+person_india	Q1085037	रिमी सेन
+person_india	Q108560	एआर रहमान
+person_india	Q108568167	रेणुका सिंह
+person_india	Q108741408	त्रिपुरारि
+person_india	Q108743166	मोहम्मद शानोज
+person_india	Q108756568	हरनाज सन्धु
+person_india	Q1089088	गीता फोगाट
+person_india	Q109238721	शारवरी
+person_india	Q10948640	हिना खान
+person_india	Q10993792	सुजोय घोश
+person_india	Q109993446	संतोष राम
+person_india	Q110118502	अमीर वायलर
+person_india	Q11027874	मनीष पाण्डे
+person_india	Q110727180	उदय मंडल
+person_india	Q111135669	सीता देवी (चित्रकार) २.
+person_india	Q111341502	माणिक साहा
+person_india	Q111649936	विशेष हुइरम
+person_india	Q111890121	आन्द्रिया केविचुसा
+person_india	Q112191581	सुखविन्दर सिंह सुक्खू
+person_india	Q11271703	इन्द्रबहादुर राई
+person_india	Q113026363	राघवन
+person_india	Q11303319	शहाना गोस्वामी
+person_india	Q113362583	वर्तिका झा
+person_india	Q113510611	बिनीता देसाई
+person_india	Q113669694	जया किशोरी
+person_india	Q11457118	अमृता सुभाष
+person_india	Q1156039	एस शङ्कर
+person_india	Q116290597	धीरेन्द्र कृष्ण शास्त्री
+person_india	Q1165649	दाराशाह नोशेरवान वाडिया
+person_india	Q1190439	प्रभु देवा
+person_india	Q1190856	नवीन पटनायक
+person_india	Q1192750	सोनम कपूर
+person_india	Q1203191	अरबाज खान
+person_india	Q12061048	कृतिका कामरा
+person_india	Q12065286	मीना परान्डे
+person_india	Q12068128	दीपिका स्यामसन
+person_india	Q12068272	मीरा सन्याल
+person_india	Q12068847	ईशा शरवानी
+person_india	Q1206954	कपिल सिब्बल
+person_india	Q12070269	कबीर सुमन
+person_india	Q12071488	पंकज त्रिपाठी
+person_india	Q12071510	इरा त्रिवेदी
+person_india	Q12073038	जेनिफर विङ्गेट
+person_india	Q121122	कुमार गंधर्व
+person_india	Q122304	नितीश कुमार
+person_india	Q1227162	दीपिका पल्लीकल
+person_india	Q1231626	दिव्यंका त्रिपाठी
+person_india	Q123669679	भजन लाल शर्मा
+person_india	Q123984011	मीर शाहनवाज बशीर
+person_india	Q124047728	मेधा शङ्कर
+person_india	Q12414166	अरातिल सी नारायण नाम्बियार
+person_india	Q12414237	अर्चना शर्मा
+person_india	Q12418241	कमलेंदुमति शाह
+person_india	Q12430825	डिपी राय चौधरी
+person_india	Q12432463	तेज सप्रू
+person_india	Q12435506	नारायण सुब्बाराव हार्दिकर
+person_india	Q12437709	पारसमणि प्रधान
+person_india	Q12438501	पूला तिरुपति राजु
+person_india	Q12445270	मनमोहन कृष्णा
+person_india	Q12445334	मनोज जोशी
+person_india	Q12447464	मृदुला सिन्हा
+person_india	Q12447893	मोतीलाल
+person_india	Q124488286	प्रेमानन्द गोविन्द शरण
+person_india	Q12449132	राज मेहरा
+person_india	Q12453172	वी मोहिनी गिरि
+person_india	Q12453740	शक्ति मोहन
+person_india	Q12455087	सई परांजपे
+person_india	Q124857455	जरीन शिहाब
+person_india	Q1248892	चिन्तामणी नागेश रामचन्द्र राव
+person_india	Q1250743	अदनान सामी
+person_india	Q125789932	प्रतिभा रान्टा
+person_india	Q126367712	शाम्भवी चौधरी
+person_india	Q126617519	बैजनाथ रावत
+person_india	Q12721344	अविनाश सचदेव
+person_india	Q12761322	शशांक व्यास
+person_india	Q127692610	अरविन्द ओत्ता
+person_india	Q127868	मरुदुर गोपाला रामचन्द्रन
+person_india	Q1287413	कमल नाथ
+person_india	Q1290010	सुरेखा सिकरी
+person_india	Q12974676	मुग्धा चाफेकर
+person_india	Q12985210	नीलिमा जोगलेकर
+person_india	Q12988600	लोपामुद्रा भट्टाचार्जी
+person_india	Q13001418	नैना लाल किदवई
+person_india	Q130248557	विनयानन्द झा
+person_india	Q130390376	वैभव सूर्यवंशी
+person_india	Q130777634	साधना नैथानी
+person_india	Q13112928	निवेथा थोमस
+person_india	Q13120775	रोहित राय
+person_india	Q131786434	संघमित्रा रे
+person_india	Q131840664	मिस्टर टीएसके
+person_india	Q132147	सानिया मिर्जा
+person_india	Q1322453	प्रकास राज
+person_india	Q132489	अमर्त्य सेन
+person_india	Q132800893	नयना उडुपी
+person_india	Q13422431	अरूणिमा सिन्हा
+person_india	Q13423802	श्रीकान्त किदम्बी
+person_india	Q134444150	देवी चित्रलेखा
+person_india	Q135908026	अखिला शिवदास
+person_india	Q135975504	अपर्णा भट्टाचार्य
+person_india	Q13619621	हेमन्त सोरेन
+person_india	Q1362153	जोरामथङ्गा
+person_india	Q13635554	गुरू ठाकूर
+person_india	Q13649920	इकबाल खान
+person_india	Q13650980	मृनालिनी शर्मा
+person_india	Q1373345	जिमी शेरगिल
+person_india	Q1373377	राकेश रोशन
+person_india	Q1373408	वी शान्ताराम
+person_india	Q1376396	शर्मन जोशी
+person_india	Q137669	अजिंक्य रहाने
+person_india	Q138048269	रिद्धि शर्मा
+person_india	Q138210304	धर्मवीर जाखड़
+person_india	Q1390803	रामानन्द सागर
+person_india	Q1391295	कैलाश खेर
+person_india	Q1391309	मनोहर पर्रीकर
+person_india	Q1391342	प्रकाश पादुकोण
+person_india	Q1393283	मनोज कुमार
+person_india	Q1395430	हिमेश रेशमिया
+person_india	Q1396211	नीरजा भनोट
+person_india	Q1397481	शक्ति सामंत
+person_india	Q1407499	सोनाली कुलकर्णी
+person_india	Q140797101	अमन चोपड़ा
+person_india	Q140908781	प्रभा पंत
+person_india	Q140995432	दिलराज सिंह रावत
+person_india	Q141142091	रामनाथ वर्मा
+person_india	Q141147738	रामसागर वर्मा
+person_india	Q141149486	महंत मुनीन्द्र गिरि
+person_india	Q141150655	जगदम्बा देवी
+person_india	Q141176522	मेधावी बिधूड़ी
+person_india	Q141184026	रसिका चौगुले
+person_india	Q141201798	प्रणव कर नाथ
+person_india	Q141393859	रवि वर्मा
+person_india	Q141546989	प्रिंस वर्मा
+person_india	Q141547109	आशा वर्मा
+person_india	Q141599448	राक़िब अरशद
+person_india	Q142184014	आचार्य मनीष शरण
+person_india	Q142613	चेतेश्वर पुजारा
+person_india	Q14317045	तेजस्वी यादव
+person_india	Q144391	महाश्वेता देवी
+person_india	Q144719	जाकिर हुसैन (सङ्गीतज्ञ)
+person_india	Q144732	जाकिर हुसैन
+person_india	Q14623534	उर्जित पटेल
+person_india	Q14643701	रामचन्द्र यादव
+person_india	Q146444	नूतन
+person_india	Q146724	तनुजा
+person_india	Q146830	तनिशा मुखर्जी
+person_india	Q146929	अजय देवगन
+person_india	Q1470413	मनोरमा
+person_india	Q147395	काजोल देवगन
+person_india	Q148109	सुब्रह्मण्यन चन्द्रशेखर
+person_india	Q149136	गुरु दत्त
+person_india	Q14917099	नेहा कक्कर
+person_india	Q14917764	श्री दिव्या
+person_india	Q14943379	राधा (अभिनेत्री)
+person_india	Q1495755	शरद मल्होत्रा
+person_india	Q15054580	सरला ठकराल
+person_india	Q15055683	श्रद्धा कपूर
+person_india	Q15057444	रोहिणी भाटे
+person_india	Q15071801	अरुन्धति भट्टाचार्य
+person_india	Q15104767	निकितिन धीर
+person_india	Q151798	तमन्ना भाटिया
+person_india	Q15205490	एकता बिष्ट
+person_india	Q15223546	राघवन (अभिनेता)
+person_india	Q15301800	सुलज्जा फिरोदिया मोटवानी
+person_india	Q15303283	तान्या दुबाश
+person_india	Q15340767	अङ्कित तिवारी
+person_india	Q15611257	निम्रत कौर
+person_india	Q156310	मन्ना डे
+person_india	Q156347	लता मंगेशकर
+person_india	Q156349	सर्वपल्ली राधाकृष्णन
+person_india	Q15644082	अर्चना भार्गव
+person_india	Q15645408	वाणी कपूर
+person_india	Q15648611	निकिता सिंह
+person_india	Q156815	मोहम्मद रफी
+person_india	Q15721444	नवीन कुमार गौडा
+person_india	Q15731212	शर्मिला विश्वास
+person_india	Q157803	फरीदा जलाल
+person_india	Q157901	रीना रोय
+person_india	Q158136	किरण खेर
+person_india	Q158214	बिपाशा बसु
+person_india	Q158225	अरुणा ईरानी
+person_india	Q158233	तबु
+person_india	Q158266	बिन्दू
+person_india	Q158450	आयशा टाकिया
+person_india	Q158533	मनोज बाजपेयी
+person_india	Q158558	डिम्पल कपाडिया
+person_india	Q15864307	सुर्यकुमार यादव
+person_india	Q158745	जुही चावला
+person_india	Q158957	प्रियङ्का चोपडा
+person_india	Q159166	विद्या बालन
+person_india	Q159169	नरगिस
+person_india	Q159178	दीपिका पादुकोण
+person_india	Q15930081	बीना बनर्जी
+person_india	Q15964676	विकास बहल
+person_india	Q15977284	जस्सी गिल
+person_india	Q15992906	महासुन्दरी देवी
+person_india	Q16003733	बृजलाल नेहरू
+person_india	Q16058172	जोया अफ्रोज
+person_india	Q1606036	रोहिणी हट्टन्गडी
+person_india	Q1607373	विधु विनोद चोपडा
+person_india	Q16090553	पूर्णिमा सिन्हा
+person_india	Q1609586	मुममुन सेन
+person_india	Q1612637	संजय कपूर
+person_india	Q16135484	दिलकुमारी भण्डारी
+person_india	Q16137769	मेथिल देविका
+person_india	Q16145907	शक्ति आनन्द
+person_india	Q16147361	अनुश्री
+person_india	Q16148374	अङ्किता गाबा
+person_india	Q16148994	अमायरा दस्तूर
+person_india	Q16149802	निकिता आनन्द
+person_india	Q16150687	मालिनी अवस्थी
+person_india	Q16150925	शक्ति अरोडा
+person_india	Q16154549	हरसिमरत कौर बादल
+person_india	Q16186720	सुब्रह्मण्यम जयशङ्कर
+person_india	Q16193764	जगत प्रकाश नड्डा
+person_india	Q16198032	नीलम सक्सेना चन्द्रा
+person_india	Q16198048	गुरबानी जज
+person_india	Q16199248	जया भट्टाचार्य
+person_india	Q16200046	शीबा चड्ढा
+person_india	Q16200096	उर्वशी चौधरी
+person_india	Q16200172	गुरलिन चोपडा
+person_india	Q16200282	इहाना ढिल्लोन
+person_india	Q16200342	एरिका फर्नान्डिज
+person_india	Q16200372	निक्की गलरानी
+person_india	Q16200413	पायल घोष
+person_india	Q16200421	ऋधिमा घोष
+person_india	Q16200469	अक्षरा हासन
+person_india	Q16200559	जन्नत जुबेर रहमानी
+person_india	Q16201400	रागिनी नन्दवानी
+person_india	Q16201531	करणवीर बोहरा
+person_india	Q16201746	खुशबू पुरोहित
+person_india	Q16201930	रानी चटर्जी
+person_india	Q16201971	रिंकु घोष
+person_india	Q16202179	फातिमा सना शेख
+person_india	Q16202280	वरुण शर्मा
+person_india	Q16202406	टाइगर श्राफ
+person_india	Q16202530	अल्लू शिरीष
+person_india	Q16202685	स्वाती वर्मा
+person_india	Q16202697	स्मिता ताम्बे
+person_india	Q16202819	मधुरिमा तुली
+person_india	Q16202998	पारुल यादव
+person_india	Q16206792	रविश देसाई
+person_india	Q16208477	मूनमून दत्ता
+person_india	Q16209728	राघव जुयाल
+person_india	Q16213761	ज्योतिरादित्य सिन्धिया
+person_india	Q16214589	रेशम टिपनिस
+person_india	Q16218779	डेजी शाह
+person_india	Q16221279	दिव्या खोसला कुमार
+person_india	Q16221424	कनिका महेश्वरी
+person_india	Q16221764	गुण कन्सरा
+person_india	Q16223121	फ्रेडी दारूवाला
+person_india	Q16223389	निशा रावल
+person_india	Q16224802	स्मृति मंधाना
+person_india	Q16225109	अक्षर पटेल
+person_india	Q16231757	कोमल झा
+person_india	Q16232402	अंशा सयद
+person_india	Q16233540	कृति सेनन
+person_india	Q16234243	मृणाल ठाकुर
+person_india	Q16235008	आथिया शेट्टी
+person_india	Q16240139	दीगंगना सूर्यवंशी
+person_india	Q16240361	नैना जायसवाल
+person_india	Q16240581	रोशनी वालिया
+person_india	Q16243490	श्रुति बाफना
+person_india	Q16250215	सुरभि ज्योति
+person_india	Q16258501	उषा किरण खान
+person_india	Q16271157	शफक नाज
+person_india	Q1628807	सुचित्रा कृष्णमूर्ति
+person_india	Q163225	सोनिया गान्धी
+person_india	Q16499745	निसा गोदरेज
+person_india	Q1652493	सुषमा स्वराज
+person_india	Q16546767	गीताञ्जलि थापा
+person_india	Q165816	दारा सिंह
+person_india	Q1662036	मुजफ्फर अली
+person_india	Q16727188	बिदिता बाग
+person_india	Q16727191	उमङ्ग जैन
+person_india	Q16728004	चिराग पासवान
+person_india	Q16728896	देवेन्द्र फडणवीस
+person_india	Q16729286	एनी गिल
+person_india	Q16729510	सिद्धान्त गुप्ता
+person_india	Q16730577	गौतमी कपूर
+person_india	Q16732433	नेहा मेहता
+person_india	Q16734076	सूरज पञ्चोली
+person_india	Q16734128	परिधि शर्मा
+person_india	Q16734742	प्रिया बनर्जी
+person_india	Q16734826	पर्निया कुरैशी
+person_india	Q16734901	पायल राजपुत
+person_india	Q16745369	सैयामि खेर
+person_india	Q16751568	प्रीति सिंह
+person_india	Q16762720	कियारा आडवाणी
+person_india	Q167636	फराह खान
+person_india	Q16773355	भार्गवी राव
+person_india	Q16799357	लव रञ्जन
+person_india	Q16832075	कान्ची सिंह
+person_india	Q16832081	सृष्टि रोडे
+person_india	Q16832103	शिल्पा शिन्दे
+person_india	Q16832105	मानसी श्रीवास्तव
+person_india	Q16845347	राम नाथ कोविन्द
+person_india	Q16853378	अनुकृति गोसाई
+person_india	Q1686232	जितेन्द्र
+person_india	Q1686500	प्रकाश सिंह बादल
+person_india	Q16875890	तारा अलिशा बेरी
+person_india	Q16886266	रूपा उन्नीकृष्णन
+person_india	Q16887691	गायत्री अय्यर
+person_india	Q16887713	अनासवारा कुमार
+person_india	Q16935062	अदा खान
+person_india	Q1705018	अमृता प्रीतम
+person_india	Q17141300	सुदेशना सिन्हा
+person_india	Q17198237	जसवीर कौर
+person_india	Q17273689	कोडेला शिव प्रसाद राव
+person_india	Q17285647	उमा नेहरु
+person_india	Q173118	विजय माल्या
+person_india	Q17318822	पत्रलेखा पल
+person_india	Q17352184	दीपा मलिक
+person_india	Q17386171	राशी खन्ना
+person_india	Q17386367	शिला मेहता
+person_india	Q17386539	पवन सिंह
+person_india	Q17403159	ताहिर राज भसीन
+person_india	Q17403438	शिल्पी शर्मा
+person_india	Q17403476	कीर्ति सुरेश
+person_india	Q17403687	वासुदेव वामन पाटणकर
+person_india	Q17415291	साइखोम मीराबाई चानु
+person_india	Q1741798	श्रीनिवास रामानुजन्
+person_india	Q17466291	दीपा कर्मकार
+person_india	Q17466423	साक्षी मलिक
+person_india	Q17489736	तेजस्वि मादीवाडा
+person_india	Q1749493	सलोनी असवानी
+person_india	Q17495871	बिएस सरोजा
+person_india	Q17523813	जगन्नाथ प्रसाद दास (मनोवैज्ञानिक)
+person_india	Q1756438	दिपिका कुमारी
+person_india	Q18022043	प्रनीत भट्ट
+person_india	Q18044224	मनोरमा जाफा
+person_india	Q18086585	श्वेता चौधरी
+person_india	Q18111579	अतानु दास
+person_india	Q18226273	संबित पात्रा
+person_india	Q18249269	अदिति पन्त
+person_india	Q1827521	बोम्बायला देवी लैशराम
+person_india	Q18336221	मनोहर लाल खट्टर
+person_india	Q18353268	सफीना हुसैन
+person_india	Q18354524	सनम पुरी
+person_india	Q18356322	बालकृष्ण
+person_india	Q18359064	जसलीन कौर रोयल
+person_india	Q184411	जीनत अमान
+person_india	Q184885	करीना कपूर खान
+person_india	Q18528664	मन्नारा चोपडा
+person_india	Q18563984	प्रणिती शिन्दे
+person_india	Q18629110	सोनम बाजवा
+person_india	Q18637171	आशा भाट
+person_india	Q18637768	प्रियंका गिल
+person_india	Q18638080	नीति टेलर
+person_india	Q1869101	अनिर्बन लहिरी
+person_india	Q187058	अभिषेक बच्चन
+person_india	Q18711799	मधु बाई किन्नर
+person_india	Q18750400	एकनाथ शिन्दे
+person_india	Q188671	प्रीति जिन्टा
+person_india	Q188744	फ्रिडा पिन्टो
+person_india	Q18921323	अमाल मलिक
+person_india	Q1892258	कमला बेनीवाल
+person_india	Q19059651	रुख्सार रहमान
+person_india	Q191311	लक्ष्मी मित्तल
+person_india	Q192207	अरविन्द घोष
+person_india	Q1953018	प्रतिभा राय
+person_india	Q19559992	आतिशी मार्लेना
+person_india	Q19560056	आध्या बेदी
+person_india	Q19560653	रेखा गुप्ता
+person_india	Q195616	शशि थरूर
+person_india	Q19609660	बादशाह
+person_india	Q19609674	सुराङ्गना बन्डोपाध्याय
+person_india	Q1963905	नजमा हेपतुल्ला
+person_india	Q196617	अबुल कलाम आजाद
+person_india	Q19663694	हेली शाह
+person_india	Q19663986	सायेशा सैगल
+person_india	Q19664326	भूमि पेडनेकर
+person_india	Q19664637	वरुण तेज
+person_india	Q19665632	ऋतु वर्मा
+person_india	Q19666177	श्रीया पिलगांवकर
+person_india	Q19667472	रफ्तार
+person_india	Q1974722	संजीव कुमार
+person_india	Q19760091	अदिति आर्य
+person_india	Q197736	राजेन्द्र प्रसाद
+person_india	Q1978808	प्रिया राय
+person_india	Q19882088	अपूर्वा अरोडा
+person_india	Q19882323	समीक्षा भटनागर
+person_india	Q19891147	पारुल चौधरी
+person_india	Q19891334	रूहानिका धवन
+person_india	Q19895060	हार्दिक पाण्डया
+person_india	Q19895090	अनुपमा परमेस्वरन
+person_india	Q19901232	द्रौपदी मुर्मू
+person_india	Q1992008	गोविन्दा
+person_india	Q19955788	सोनिया बलानी
+person_india	Q1995585	पुजा गुप्ता
+person_india	Q2001803	रवीना टन्डन
+person_india	Q2003153	भुवनेश्वर कुमार
+person_india	Q2003575	प्रत्युषा बनर्जी
+person_india	Q2003605	सृति झा
+person_india	Q2003652	अविका गोर
+person_india	Q2003807	नेहा मर्दा
+person_india	Q2003885	स्मिता बंसल
+person_india	Q2003940	साक्षी तन्वर
+person_india	Q20081051	साई पल्लवी
+person_india	Q20084308	आशा मिश्र
+person_india	Q20084365	उमानाथ झा
+person_india	Q20085935	कीर्तिनारायण मिश्र
+person_india	Q20086628	प्रबोध नारायण सिंह
+person_india	Q20087182	यशोधर झा
+person_india	Q20087739	शेफालिका वर्मा
+person_india	Q20087889	सियाराम झा "सरस"
+person_india	Q20090578	विजय देवरकोन्डा
+person_india	Q20090634	इशिता दत्ता
+person_india	Q20128241	जिज्ञासा सिंह
+person_india	Q2017182	उर्मिला मातोंडकर
+person_india	Q2038037	सायरस मिस्त्री
+person_india	Q2038656	विनोद खन्ना
+person_india	Q2040478	रागेश्वरी
+person_india	Q2045965	पद्मा सचदेव
+person_india	Q2049688	एसपी बालासुब्रमण्यम
+person_india	Q2049922	चिनमयी श्रीपदा
+person_india	Q2049950	के॰ एस॰ चित्रा
+person_india	Q2050056	साधना सरगम
+person_india	Q2050788	श्रेया घोषाल
+person_india	Q2051231	हरिहरन
+person_india	Q2051336	वाणी जयराम
+person_india	Q2051849	केजे येशुदास
+person_india	Q20631149	पारुल गुलाटी
+person_india	Q20649445	प्रज्ञा जैसवाल
+person_india	Q20677497	हर्षाली मल्होत्रा
+person_india	Q2069891	राजकुमार सन्तोषी
+person_india	Q207817	अमीर खुसरो
+person_india	Q2086574	हंसिका मोटवानी
+person_india	Q2087610	महेश बाबु
+person_india	Q20882771	हार्दिक पटेल
+person_india	Q20886164	श्याम कुमारी खान
+person_india	Q21036716	नाभा नतेश
+person_india	Q21063552	करिश्मा शर्मा
+person_india	Q21063646	विक्की कौशल
+person_india	Q21063745	साई धरम तेज
+person_india	Q21064132	अदार पूनावाला
+person_india	Q21064202	आस्था गिल
+person_india	Q21066326	आकांक्षा पुरी
+person_india	Q21066423	अवानी मोदी
+person_india	Q21066525	रुही सिंह
+person_india	Q21066531	अर्चना कोच्चर
+person_india	Q21066811	पिया सेनगुप्ता
+person_india	Q21066929	लक्ष्मीरानी माझी
+person_india	Q21100049	प्रिन्स नरूला
+person_india	Q21122386	सुहाना खान
+person_india	Q2119956	उर्वशी बुटालिया
+person_india	Q2121029	आनन्द महिन्द्रा
+person_india	Q212801	अरुन्धति राय
+person_india	Q21285560	इक्का सिंह
+person_india	Q21285611	विन्ध्या तिवारी
+person_india	Q213854	विराट कोहली
+person_india	Q21620673	साक्षी अग्रवाल
+person_india	Q21620877	सुबोथ भाटी
+person_india	Q21622330	हेबा पटेल
+person_india	Q21622838	दीप्ति शर्मा
+person_india	Q21663083	अञ्जना ओम कश्यप
+person_india	Q218661	मोरारजी देसाई
+person_india	Q21932128	लिमा बाबु
+person_india	Q22007335	दिशा पटानी
+person_india	Q2220177	साना सईद
+person_india	Q22277353	ट्रिधा चौधरी
+person_india	Q22280324	सतरुपा पायने
+person_india	Q22290570	जाह्नवी कपूर
+person_india	Q224962	काजल अग्रवाल
+person_india	Q2273463	रीता फारिया
+person_india	Q22811570	कन्हैया कुमार
+person_india	Q228589	किरण देसाई
+person_india	Q22950148	मान्यता दत्त
+person_india	Q22958059	मेहरीन पिरजादा
+person_india	Q23007884	प्रवेश मल्लिक
+person_india	Q23007906	हर्षवर्धन कपूर
+person_india	Q23008002	जुबिन नौटियाल
+person_india	Q230874	अन्ना हजारे
+person_india	Q2312503	तीस्ता सेटलवाड
+person_india	Q231690	भीमराव अम्बेडकर
+person_india	Q2319562	जावेद अख्तर
+person_india	Q232451	माधुरी दीक्षित
+person_india	Q23304385	बिन्दु भट्ट
+person_india	Q2332619	निखिल आडवाणी
+person_india	Q2332773	शिव चौरसिया
+person_india	Q233289	अटल बिहारी वाजपेयी
+person_india	Q233619	ऋतिक रोशन
+person_india	Q233748	अक्षय कुमार
+person_india	Q2341312	अखिल कुमार
+person_india	Q2341578	रीमा लागू
+person_india	Q2341602	मनोज कुमार
+person_india	Q2342144	नील नितिन मुकेश
+person_india	Q2344606	सुखविन्दर सिंह
+person_india	Q2347152	महेश भट्ट
+person_india	Q234898	अभयचरणारविन्द भक्तिवेदान्त स्वामी प्रभुपाद
+person_india	Q23498586	खेसारी लाल यादव
+person_india	Q235451	वन्दना शिवा
+person_india	Q235454	कोच्चेरील रामन नारायणन
+person_india	Q2360082	रीमा सेन
+person_india	Q2360377	गीता बाली
+person_india	Q2362968	आफताब शिवदसानी
+person_india	Q2363587	विक्रम
+person_india	Q2364996	प्रतीक बब्बर
+person_india	Q23664018	मनोज मुन्ताशिर
+person_india	Q23664195	अलवीरा खान अग्निहोत्री
+person_india	Q23664763	इशिता राज शर्मा
+person_india	Q2367593	मुकेश
+person_india	Q23712634	देबिका मित्रा
+person_india	Q23731498	जायरा वसीम
+person_india	Q23731525	अन्जुम फकिह
+person_india	Q23731530	कल्कि सुब्रमणियम
+person_india	Q23744851	सयानी घोष
+person_india	Q23751013	जाहिदा जेदी
+person_india	Q23760881	तेजस्वी प्रकाश
+person_india	Q23761237	राज तरुण
+person_india	Q23761861	महावीर सिंह फोगाट
+person_india	Q23762152	मोहन चरण माझी
+person_india	Q23770460	देविका वैद्य
+person_india	Q237879	कल्पना चावला
+person_india	Q23799828	इशा अम्बानी
+person_india	Q2383191	अर्जुन कपूर
+person_india	Q23879743	प्रेम सिंह तामाङ्ग
+person_india	Q23880200	चारूवी अग्रवाल
+person_india	Q23883056	पुनित मेहरा
+person_india	Q23883784	अरुणा रेड्डी
+person_india	Q23884166	बैसाली मोहन्ती
+person_india	Q2393916	शमिता शेट्टी
+person_india	Q23939927	मून बनर्जी
+person_india	Q24005629	राहुल यादव
+person_india	Q24045554	दीपिका अमिन
+person_india	Q24250412	काजल राघवानी
+person_india	Q244689	लालबहादुर शास्त्री
+person_india	Q24565120	निवेथा पेथुराज
+person_india	Q2475653	सुभाष घई
+person_india	Q2475703	पवन कुमार चामलिङ
+person_india	Q2475741	नाना पाटेकर
+person_india	Q24810029	मालिनी भट्टाचार्य
+person_india	Q248484	इन्द्र कुमार गुजराल
+person_india	Q24851788	त्रिवेन्द्र सिंह रावत
+person_india	Q24851854	मेघा आकाश
+person_india	Q24901394	धर्ती भट्ट
+person_india	Q24955843	नीरज चोपडा
+person_india	Q250165	सरोजनी नायडू
+person_india	Q2508461	जहीर खान
+person_india	Q2514244	टिना देसाइ
+person_india	Q252290	सैफ अली खान
+person_india	Q255044	हम्पी कोनेरु
+person_india	Q255076	सुष्मिता सेन
+person_india	Q25542722	हेतल दवे
+person_india	Q2556523	ट्विङ्कल खन्ना
+person_india	Q25585795	शमा भाटे
+person_india	Q25588412	कौशानी मुखर्जी
+person_india	Q2568389	महिमा चौधरी
+person_india	Q2573055	सोनू सूद
+person_india	Q2575841	रति अग्निहोत्री
+person_india	Q2576856	सीमा बिश्वास
+person_india	Q258005	अरविन्द स्वामी
+person_india	Q258820	ऋषि कपूर
+person_india	Q25915881	अनुस्मृति सरकार
+person_india	Q25990418	अदिति अशोक
+person_india	Q2602636	मोहिन्दर अमरनाथ
+person_india	Q2604936	मुरली मनोहर जोशी
+person_india	Q2617551	रुबीना अली
+person_india	Q26205992	थोनाकल गोपी
+person_india	Q26208238	नमिता टोप्पो
+person_india	Q26209664	अय्यासामी धरुण
+person_india	Q26210657	खेता राम
+person_india	Q26210833	कुन्हु मुहम्मद
+person_india	Q26260170	नितेन्द्र सिंह रावत
+person_india	Q262665	मल्लिका शेरावत
+person_india	Q2628657	निकोल फारिया
+person_india	Q263819	अमीषा पटेल
+person_india	Q263826	युक्ता मुखी
+person_india	Q263834	डायना हेडेन
+person_india	Q264896	मायावती
+person_india	Q264913	इंदिरा नुई
+person_india	Q2651226	पाण्डुरङ्ग वामन काणे
+person_india	Q2657648	बबीता फोगाट
+person_india	Q2670291	अमृता सिंह
+person_india	Q26703288	जिग्नेश मेवाणी
+person_india	Q2679233	यो यो हनी सिंह
+person_india	Q268495	अनिता देसाई
+person_india	Q2688170	प्रो. बीरबल साहनी
+person_india	Q26923060	शिवाङ्गी जोशी
+person_india	Q26923345	लोपामुद्रा राउत
+person_india	Q2700181	गुल पनाग
+person_india	Q270100	नवजोत सिंह सिद्धू
+person_india	Q27048923	रितिका सिंह
+person_india	Q27063361	स्वाति भिसे
+person_india	Q270665	शिल्पा शेट्टी
+person_india	Q270691	श्री देवी
+person_india	Q272014	कङ्कना सेन शर्मा
+person_india	Q2721457	रविन्द्र जडेजा
+person_india	Q2721485	अंकिता लोखन्डे
+person_india	Q2721505	अमोल पालेकर
+person_india	Q2721515	गौतम गम्भीर
+person_india	Q2721694	टीना अम्बानी
+person_india	Q2721812	कन्हैयालाल माणिकलाल मुन्शी
+person_india	Q2721868	मन्दिरा बेदी
+person_india	Q2722025	अजय जडेजा
+person_india	Q2722085	किरण बेदी
+person_india	Q2722727	अहिल्याबाई होल्कर
+person_india	Q2722933	सुनिधि चौहान
+person_india	Q2722967	अलीशा चिनाय
+person_india	Q2723290	शारदा सिन्हा
+person_india	Q2723357	मौसमी चटर्जी
+person_india	Q2723457	समीरा रेड्डी
+person_india	Q2723790	युवराज सिंह
+person_india	Q2723854	पंकज उधास
+person_india	Q2723880	विनोद काम्बली
+person_india	Q2724084	राहुल बजाज
+person_india	Q2724184	कोप्पिल्लिल राधाकृष्णन
+person_india	Q2724411	गोविन्द वल्लभ पन्त
+person_india	Q2726352	तुषार कपूर
+person_india	Q2728260	कीर्ति आजाद
+person_india	Q2728775	वरुण गान्धी
+person_india	Q2736550	मुलायम सिंह यादव
+person_india	Q2737017	महेन्द्र कपूर
+person_india	Q2737207	कङ्गना राणावत
+person_india	Q2737601	कुणाल कपूर
+person_india	Q2738917	विक्रम भट्ट
+person_india	Q2739159	मेनका गान्धी
+person_india	Q2744161	रोमिला थापर
+person_india	Q27451727	मीरा सेठ
+person_india	Q2745297	रोबिन उथप्पा
+person_india	Q2745305	उमर अब्दुल्ला
+person_india	Q2748319	नयनतारा
+person_india	Q2748513	तृषा
+person_india	Q2749279	ज्योतिका
+person_india	Q275146	पिभी नरसिंह राव
+person_india	Q2752875	आर्य बब्बर
+person_india	Q2757591	जवागल श्रीनाथ
+person_india	Q2759530	राममनोहर लोहिया
+person_india	Q2763244	निरूपा रोय
+person_india	Q2763668	पन्ना नाइक
+person_india	Q2768078	कृष्णकुमारसिंह भावसिंह गोहिल
+person_india	Q2769650	मोरारी बापू
+person_india	Q277698	लक्ष्मी
+person_india	Q277996	रेवती
+person_india	Q278015	भावना
+person_india	Q27921704	मानसी जोशी
+person_india	Q27940883	मानसी अग्रवाल
+person_india	Q27947626	तीरथ सिंह रावत
+person_india	Q27990568	श्रद्धा शर्मा
+person_india	Q28045045	इन्दिरा दाँगी
+person_india	Q28088964	रश्मिका मन्दाना
+person_india	Q281249	आशुतोष गोवरिकर
+person_india	Q2821596	अभिजीत भट्टाचार्य
+person_india	Q28222879	प्रमोद सावन्त
+person_india	Q2824471	आदित्य पञ्चोली
+person_india	Q28316728	सानिया मल्होत्रा
+person_india	Q28370220	पुष्कर सिंह धामी
+person_india	Q2837826	उसताद अलाउद्दीन खान
+person_india	Q2839215	आलोक नाथ
+person_india	Q2839609	अनुराग कश्यप
+person_india	Q28408160	नायब सिंह सैनी
+person_india	Q2849991	अनिल कुम्बले
+person_india	Q28529974	अनन्या बिड़ला
+person_india	Q286658	रामदेव
+person_india	Q28736658	रिया भाटिया
+person_india	Q2876219	मुकुल देव
+person_india	Q28794137	मोहन यादव
+person_india	Q28840013	शुबमन गिल
+person_india	Q28850200	डालीमा छिब्बर
+person_india	Q28869673	अप्रना दत्ता गुप्ता
+person_india	Q28916626	भावना कंठ
+person_india	Q28924924	नितिन नबीन
+person_india	Q2901773	बिधन चंद्र रय
+person_india	Q290322	मलाइका अरोडा खान
+person_india	Q290438	लारा दत्ता
+person_india	Q2904990	सालिम अली
+person_india	Q2917376	मोहित चौहान
+person_india	Q2926155	नलिनी जयवन्त
+person_india	Q292943	श्रिया सरन
+person_india	Q292958	अमृता अरोडा
+person_india	Q292967	सेलिना जेटली
+person_india	Q29415640	लिविंग स्माइल विद्या
+person_india	Q29532772	शीना बजाज
+person_india	Q29563202	रितु ललित
+person_india	Q29718528	शुभी अहुजा
+person_india	Q297950	रामस्वामी वेंकटरमण
+person_india	Q298547	मुकेश अम्बानी
+person_india	Q29909112	प्रकाशी तोमर
+person_india	Q299136	अमृता राव
+person_india	Q2992962	रामधारी सिंह दिनकर
+person_india	Q29950534	निधि अग्रवाल
+person_india	Q2995800	नवाजुद्दीन सिद्दीकी
+person_india	Q2995813	परिनिती चोपडा
+person_india	Q2997305	वसुन्धरा राजे सिन्धिया
+person_india	Q3006943	अशोक डिन्डा
+person_india	Q3007571	रविचन्द्रण अश्विन
+person_india	Q3012414	दिलीप ताहिल
+person_india	Q3021147	दीपक तिजोरी
+person_india	Q30323629	भुवन बाम
+person_india	Q30330391	अमृता पाटिल
+person_india	Q3046959	जरीन खान
+person_india	Q3053437	इमरान हाशमी
+person_india	Q30557637	गुरु रन्धावा
+person_india	Q3056379	जॉर्ज फर्नान्डिस
+person_india	Q3057324	ऋशिता भट्ट
+person_india	Q3065916	राकेश ओमप्रकाश मेहरा
+person_india	Q3070885	जोया अख्तर
+person_india	Q30716445	मनुषी छिल्लर
+person_india	Q3080325	इस्मत चुगताई
+person_india	Q3092199	उदिता गोस्वामी
+person_india	Q3107617	गिरिजा देवी
+person_india	Q310867	सञ्जय दत्त
+person_india	Q3109128	उमा भारती
+person_india	Q3111131	मुमताज
+person_india	Q3111264	प्राण
+person_india	Q3112826	गोविन्द निहलानी
+person_india	Q31160206	धिन्चक पूजा
+person_india	Q312092	अब्बास
+person_india	Q3123705	परेश रावल
+person_india	Q3124846	सिद्धार्थ
+person_india	Q312549	परमहंस योगानन्द
+person_india	Q312557	वी॰ वी॰ गिरि
+person_india	Q312701	मेहेर बाबा
+person_india	Q312789	शक्ति कपूर
+person_india	Q3129379	कृष्णा पूनिया
+person_india	Q313025	जोन अब्राहम
+person_india	Q31321233	कमल दास
+person_india	Q31321285	राधारमण मित्र
+person_india	Q313243	चिरञ्जीवी
+person_india	Q3133978	साधना शिवदासानी
+person_india	Q31344711	गौतम तिवारी
+person_india	Q3136554	प्रभास
+person_india	Q313956	अनिल कपूर
+person_india	Q31441138	नवजोत कौर
+person_india	Q3149575	इम्तियाज अली
+person_india	Q315338	विश्वनाथ प्रताप सिंह
+person_india	Q31726061	सागरमय घोष
+person_india	Q317769	गुलजारीलाल नन्दा
+person_india	Q317778	फखरुद्दीन अली अहमद
+person_india	Q3180602	शिवराज सिंह चौहान
+person_india	Q3181097	सुरेश वाडकर
+person_india	Q3181898	शकुन्तला देवी
+person_india	Q3182985	जनी वाकर
+person_india	Q3191765	कादर खान
+person_india	Q319491	शाहिद कपूर
+person_india	Q3196775	राखी गुलजार
+person_india	Q319824	चौधरी चरण सिंह
+person_india	Q3200364	कुमार सानु
+person_india	Q32003980	शन्नो देवी
+person_india	Q320115	देव आनन्द
+person_india	Q320610	अभिनव बिन्द्रा
+person_india	Q3236611	भूमिका चावला
+person_india	Q3272944	नेहा भासिन
+person_india	Q32752549	मेहुली घोष
+person_india	Q328951	मेरी कोम
+person_india	Q330315	जावेद जाफरी
+person_india	Q330970	अनुष्का शेट्टी
+person_india	Q331050	धनुष
+person_india	Q331155	श्रुति हासन
+person_india	Q331172	अबरार अलवी
+person_india	Q3319134	मोहित सूरी
+person_india	Q332157	शंकरदयाल शर्मा
+person_india	Q3327572	मुकुल आनन्द
+person_india	Q332876	जेपी दत्ता
+person_india	Q333443	अमरीश पुरी
+person_india	Q333448	बाइचुङ भूटिया
+person_india	Q333460	रतन टाटा
+person_india	Q334279	चन्द्रशेखर
+person_india	Q3345004	अशोक गहलोत
+person_india	Q3345031	अक्किनेनी नागार्जुन
+person_india	Q3345095	मोहम्मद अजहरुद्दीन
+person_india	Q3345399	बप्पी लाहिड़ी
+person_india	Q3345479	वीरेन्द्र सहवाग
+person_india	Q3345518	सूर्या
+person_india	Q3345623	अशोक चव्हाण
+person_india	Q3346448	शान
+person_india	Q334822	शम्मी कपूर
+person_india	Q3349252	अनूप जलोटा
+person_india	Q3349891	कल्पना दत्त
+person_india	Q3351108	कुप्पाली वी गौड़ा पुटप्पा
+person_india	Q3351688	कानन देवी
+person_india	Q335238	राहुल बोस
+person_india	Q336913	नीलम संजीव रेड्डी
+person_india	Q337434	मन्दाकिनी
+person_india	Q3380621	बेनेगल रामा राव
+person_india	Q3381455	शिवशक्ति सचदेव
+person_india	Q33959726	चाँद उस्मानी
+person_india	Q339896	अजित कुमार
+person_india	Q3401298	प्रकाश झा, फिल्म निर्देशक
+person_india	Q3401588	प्रेम चोपडा
+person_india	Q3418007	राजकुमार हिरानी
+person_india	Q3418709	राणा डग्गुबती
+person_india	Q3429883	बाला
+person_india	Q3429995	भानुमती
+person_india	Q3431100	वैद्यनाथ मिश्र 'यात्री'
+person_india	Q3442375	कैलाश सत्यार्थी
+person_india	Q3473673	सरोज खान
+person_india	Q3481958	शर्लिन चोपडा
+person_india	Q3483111	सिद्धार्थ मल्होत्रा
+person_india	Q3489680	गुलशन ग्रोवर
+person_india	Q3494299	नेहा धूपिया
+person_india	Q3494501	शाइनी आहूजा
+person_india	Q3496304	राजपाल यादव
+person_india	Q3497323	कुणाल खेमु
+person_india	Q3498996	जूनियर एनटिआर
+person_india	Q3499101	पंकज कपूर
+person_india	Q3503625	राबडी देवी
+person_india	Q3503829	सुन्दर पिचाई
+person_india	Q3504490	सुशील कुमार शिन्दे
+person_india	Q3504520	नितिन गडकरी
+person_india	Q3506475	राजनाथ सिंह
+person_india	Q3514905	अर्चिता साहु
+person_india	Q3517911	फारूक अब्दुल्ला
+person_india	Q3518013	चन्द्रबाबू नायडू
+person_india	Q3518383	जयाप्रदा
+person_india	Q3518417	मल्लिका साराभाई
+person_india	Q3518496	धोण्डो केशव कर्वे
+person_india	Q3518502	रवि शास्त्री
+person_india	Q3519476	ममता कुलकर्णी
+person_india	Q3519505	सुरेश रैना
+person_india	Q3519679	दिनेश कार्तिक
+person_india	Q3519936	प्रियामणि
+person_india	Q3520045	रोहित शर्मा
+person_india	Q3520225	सुधा मुर्ती
+person_india	Q3520250	दिग्विजय सिंह
+person_india	Q3520260	कमलिनी मुखर्जी
+person_india	Q3520276	शान्ताकुमारन श्रीसन्त
+person_india	Q3520314	सामन्था रूथ प्रभु
+person_india	Q3520403	अम्बाती रायडु
+person_india	Q3520429	रम्या कृष्णन
+person_india	Q3520472	लक्ष्मी राय
+person_india	Q3520476	मिताली राज
+person_india	Q3520482	लालचन्द राजपुत
+person_india	Q3520618	दीक्षा सेठ
+person_india	Q3520722	अमित मिश्रा
+person_india	Q3520790	मोहन भागवत
+person_india	Q3521115	डायना एडुल्जी
+person_india	Q3521181	रमन सिंह
+person_india	Q3521445	मुरली विजय
+person_india	Q3521468	उमेश यादव
+person_india	Q3521524	टेसी थोमस
+person_india	Q3521531	एसएस राजामौली
+person_india	Q3521617	राजदीप सरदेसाई
+person_india	Q3521637	करन सिंह ग्रोवर
+person_india	Q3521977	नास्सर
+person_india	Q3522062	इशान्त शर्मा
+person_india	Q3522405	रमेश पोखरियाल
+person_india	Q3523690	रिचा गंगोपाध्याय
+person_india	Q3523851	नगमा
+person_india	Q3523912	कृतिका सेंगर
+person_india	Q3525920	हरमनप्रीत कौर
+person_india	Q3526701	अन्जुम चोपडा
+person_india	Q3526852	झूलन गोस्वामी
+person_india	Q3526928	स्नेहल प्रधान
+person_india	Q3527608	स्टुआर्ट बिन्नी
+person_india	Q3530114	सुनिता कृष्णन
+person_india	Q3530214	नेफियू रियो
+person_india	Q3530303	राम जेठमलानी
+person_india	Q3530897	अरैकुडी रामानुज अयंगार
+person_india	Q3531155	अदिति गोवित्रिकर
+person_india	Q3531820	अर्चना
+person_india	Q3531971	वाइएस जगनमोहन रेड्डी
+person_india	Q3531998	सी रङ्गराजन
+person_india	Q3534361	कार्ति
+person_india	Q3534989	विशाल
+person_india	Q3535247	नीतू चन्द्रा
+person_india	Q3536381	गौतम मेनन
+person_india	Q3536937	विनय कुमार
+person_india	Q3537444	भाग्यश्री
+person_india	Q354051	सूरज बडजात्या
+person_india	Q3543017	राखी सावन्त
+person_india	Q355748	महमूद
+person_india	Q3557842	विद्युत जमवाल
+person_india	Q357608	आदित्य चोपडा
+person_india	Q3595110	आशुतोष राणा
+person_india	Q3595129	असरानी
+person_india	Q3595131	गुलाम नबी आजाद
+person_india	Q3595144	ऊषा उत्थुप
+person_india	Q3595158	जिया खान
+person_india	Q3595169	तनुश्री दत्ता
+person_india	Q3595187	सारिका
+person_india	Q3595191	अभिरामी
+person_india	Q3595213	लकी अली
+person_india	Q3595236	प्रीति झाङ्गियानी
+person_india	Q3595242	शत्रुघ्न सिन्हा
+person_india	Q3595255	मदन लाल खुराना
+person_india	Q3595263	रियाज खान
+person_india	Q3595311	आशा पारेख
+person_india	Q3595385	पिनाराई विजयन
+person_india	Q3595438	आशीष विद्यार्थी
+person_india	Q3595448	नालापत बालमणि अम्मा
+person_india	Q3595449	अस्मित पटेल
+person_india	Q3595475	ईला अरुण
+person_india	Q3595480	राज बब्बर
+person_india	Q3595522	अर्चना पुरण सिंह
+person_india	Q3595537	गौतमी
+person_india	Q3595538	चार्मी कौर
+person_india	Q3595559	नफीसा अली
+person_india	Q3595612	गेगोंग अपांग
+person_india	Q3595745	निरुपमा राव
+person_india	Q3595814	निर्मला देशपाण्डे
+person_india	Q3595832	मोनिका बेदी
+person_india	Q3595877	शान्ति स्वरूप भटनागर
+person_india	Q3595893	जुबिन गर्ग
+person_india	Q3595902	पद्मिनी कोल्हापुरी
+person_india	Q3595919	पूजा बेदी
+person_india	Q3595934	पूनम ढिल्लोन
+person_india	Q360927	इरफान खान
+person_india	Q3615051	अनन्य खरे
+person_india	Q3629480	अरुण जेटली
+person_india	Q3629539	शिव कुमार बटालवी
+person_india	Q3629983	इलियाना डीक्रूज
+person_india	Q3630005	एकता कपूर
+person_india	Q3630093	ललित नारायण मिश्र
+person_india	Q3630136	सुभाष चन्द्र
+person_india	Q3630378	प्रिया तेन्दुलकर
+person_india	Q3630446	भोज
+person_india	Q3630894	रूपा गांगुली
+person_india	Q3630922	रवि शङ्कर प्रसाद
+person_india	Q3631431	सचिन
+person_india	Q3631714	मीका सिंह
+person_india	Q3631779	परवीन सुल्ताना
+person_india	Q3631806	कृष्णा सोबती
+person_india	Q3631825	प्रशान्त तामाङ
+person_india	Q3632233	असित सेन
+person_india	Q3632490	रेणु खाटोर
+person_india	Q3632513	सुलक्षणा पण्डित
+person_india	Q3632518	राघव सच्चर
+person_india	Q3632820	स्मिता जयकर
+person_india	Q3632832	सुषमा सेठ
+person_india	Q3632964	साजिद नाडियाडवाला
+person_india	Q3633236	अमरिन्दर सिंह
+person_india	Q3633274	दुर्गा खोटे
+person_india	Q3633385	कल्याण सिंह
+person_india	Q3633715	जुही परमार
+person_india	Q3633732	माला सिन्हा
+person_india	Q3633940	दीपक डोबरियाल
+person_india	Q3633978	प्रीतम
+person_india	Q3633981	दादूदयाल
+person_india	Q3633989	अनिता हस्सनन्दनी
+person_india	Q3634230	केके
+person_india	Q3634256	श्रीराम लागू
+person_india	Q3634286	बिनोद बिहारी वर्मा
+person_india	Q3634346	उद्धव ठाकरे
+person_india	Q3634855	बरखा दत्त
+person_india	Q3634914	बन्सी लाल
+person_india	Q3634967	किटू गिडवानी
+person_india	Q3635993	मिस पूजा
+person_india	Q365007	मिनीषा लाम्बा
+person_india	Q3652147	नवनीत कौर राणा
+person_india	Q3676086	चङ्की पान्डे
+person_india	Q368447	डीनो मोरिया
+person_india	Q3694931	गुरदास मान
+person_india	Q3763779	सिडी देशमुख
+person_india	Q3763980	राज कुमार
+person_india	Q3764143	एलके झा
+person_india	Q3764667	वेङ्कैया नायडू
+person_india	Q3765047	राम चरण
+person_india	Q3765128	सन्ध्या अग्रवाल
+person_india	Q3765263	श्रुति सेठ
+person_india	Q377358	पी.चिदम्बरम
+person_india	Q377789	दिलीप कुमार
+person_india	Q377903	सुनील दत्त
+person_india	Q378384	सुशील कुमार
+person_india	Q378404	चक्रवर्ती राजगोपालाचारी
+person_india	Q379157	धर्मेन्द्र
+person_india	Q379171	शशि कपूर
+person_india	Q379604	मिथुन चक्रवर्ती
+person_india	Q379707	बिस्मिल्ला खाँ
+person_india	Q380221	वी. एस. रामचन्द्रन
+person_india	Q381138	ध्यानचन्द सिंह
+person_india	Q381477	कमल हासन
+person_india	Q381748	अनिल अम्बानी
+person_india	Q38186494	सीमा तोमर
+person_india	Q3844251	मानस्वी ममगई
+person_india	Q38460234	शालिनी पाण्डे
+person_india	Q38711433	गौरी लङ्केश
+person_india	Q3899724	अशोक कुमार
+person_india	Q3908346	पूजा चोपडा
+person_india	Q3951197	सयाली भगत
+person_india	Q402203	कोएल मल्लिक
+person_india	Q4100804	स्वेता भारद्वाज
+person_india	Q4141279	रणदीप हुड्डा
+person_india	Q4144488	आरती अग्रवाल
+person_india	Q4171474	द्रष्टी धामी
+person_india	Q417657	अखिलेश यादव
+person_india	Q4204522	प्रणिता सुभाष
+person_india	Q421581	अक्षय खन्ना
+person_india	Q4231920	रोबर्ट वाड्रा
+person_india	Q4272960	अभिजीत सावंत
+person_india	Q4279645	विभावरी देशपाण्डे
+person_india	Q4290555	कुमार पद्म शिव शंकर मेनन
+person_india	Q431012	ग्रेसी सिंह
+person_india	Q4319574	श्रद्धा दास
+person_india	Q43396404	निकिता दत्ता
+person_india	Q434435	सोहा अली खान
+person_india	Q4355620	कविता सेठ
+person_india	Q4396739	रोनित रोय
+person_india	Q442668	अर्जुन रामपाल
+person_india	Q448040	ज्वाला गुट्टा
+person_india	Q448360	पीवी सिन्धू
+person_india	Q448399	नयनतारा सहगल
+person_india	Q4507797	गुर्मीत चौधरी
+person_india	Q4511380	अनिता गोयल
+person_india	Q453607	तानिया सचदेवा
+person_india	Q455129	बासु चटर्जी
+person_india	Q45921951	प्रिया रैना
+person_india	Q46248994	अनुप्रिया गोयनका
+person_india	Q464311	साइना नेहवाल
+person_india	Q464578	करिश्मा कपूर
+person_india	Q464835	पद्मा लक्ष्मी
+person_india	Q464900	शीला दीक्षित
+person_india	Q464932	जया बच्चन
+person_india	Q464950	नादिरा
+person_india	Q464969	पद्मिनी
+person_india	Q465005	दिव्या भारती
+person_india	Q465018	जयललिता
+person_india	Q465021	रुक्मिणी देवी अरुन्डेल
+person_india	Q465036	अपर्णा पोपट
+person_india	Q465041	ममता बनर्जी
+person_india	Q465047	विजयलक्ष्मी पण्डित
+person_india	Q465060	देविका रानी
+person_india	Q465067	एम. एस. सुब्बुलक्ष्मी
+person_india	Q465208	झुम्पा लाहिड़ी
+person_india	Q465815	अनुष्का शर्मा
+person_india	Q465826	रेखा
+person_india	Q465830	शर्मिला टेगोर
+person_india	Q465848	मीना कुमारी
+person_india	Q465859	वहीदा रहमान
+person_india	Q465863	शबाना आजमी
+person_india	Q466080	दिया मिर्जा
+person_india	Q4661483	आमिर अली
+person_india	Q4661511	आमना शरीफ
+person_india	Q4661550	आंचल कुमार
+person_india	Q4662645	आरती छाबड़िया
+person_india	Q4662647	आरती मुखर्जी
+person_india	Q4662719	आशका गोरडिया
+person_india	Q4662722	आशीष चौधरी
+person_india	Q4662727	आशिया काजी
+person_india	Q466320	मीरा नायर
+person_india	Q466325	अपर्णा सेन
+person_india	Q466337	महादेवी वर्मा
+person_india	Q4667376	अभि भट्टाचार्य
+person_india	Q4667902	अबीर अबरार
+person_india	Q466826	अलका याज्ञनिक
+person_india	Q466974	ईशा कोपिकर
+person_india	Q467074	गायत्री जोशी
+person_india	Q467201	मीरा कुमार
+person_india	Q467213	परवीन बबी
+person_india	Q467215	किरण मजूमदार-शा
+person_india	Q467223	हेलन
+person_india	Q467315	कविता कृष्णमूर्ति
+person_india	Q467318	मेधा पाटकर
+person_india	Q467322	इरोम चानू शर्मिला
+person_india	Q467327	कर्णम मल्लेश्वरी
+person_india	Q467336	इला भट्ट
+person_india	Q467343	सुचित्रा सेन
+person_india	Q4673544	आचार्य रामलोचन शरण
+person_india	Q4673547	महाश्रमण
+person_india	Q4673791	अचिन्त कौर
+person_india	Q467416	श्वेता तिवारी
+person_india	Q4678398	अदा शर्मा
+person_india	Q467931	अश्विनी पोनप्पा
+person_india	Q467960	स्मिता पाटिल
+person_india	Q467964	दिव्या दत्ता
+person_india	Q467977	वेजयन्ती माला
+person_india	Q4681309	अदिति गुप्ता
+person_india	Q4682801	आदिल हुसैन
+person_india	Q4683039	अदिति राव हैदरी
+person_india	Q4683085	आदित्य नारायण
+person_india	Q4683087	आदित्य रोय कपूर
+person_india	Q4683091	आदित्य ठाकरे
+person_india	Q4683097	योगी आदित्यनाथ
+person_india	Q468324	लालकृष्ण आडवाणी
+person_india	Q468334	जहांगीर रतनजी दादाभाई टाटा
+person_india	Q468339	गुलजार
+person_india	Q468364	धीरूभाई अम्बानी
+person_india	Q468442	करण जोहर
+person_india	Q469215	स्नेहा उल्लाल
+person_india	Q4694945	अहाना देओल
+person_india	Q4697419	ऐन्ड्रिता रे
+person_india	Q469818	उदित नारायण झा
+person_india	Q469886	जयम रवि
+person_india	Q469887	किम शर्मा
+person_india	Q4699184	ऐश्वर्या सखुजा
+person_india	Q469919	भैरोंसिंह शेखावत
+person_india	Q469945	नसीरुद्दीन शाह
+person_india	Q46994915	कल्याणी प्रियदर्शन
+person_india	Q4699751	अजिङ्क्या देव
+person_india	Q470226	असिन
+person_india	Q4703519	पूनम पाण्डेय
+person_india	Q470416	गीता दत्त
+person_india	Q47076041	दिपेस भण्डारी
+person_india	Q470772	राहुल द्रविड
+person_india	Q470774	महेन्द्र सिंह धोनी
+person_india	Q47086639	हारजीत सिंह
+person_india	Q47086907	सागर कुमार
+person_india	Q470893	विजेन्द्र सिंह
+person_india	Q470898	सोनू निगम
+person_india	Q471040	विनायक दामोदर सावरकर
+person_india	Q471542	किशोर कुमार
+person_india	Q4724516	अली
+person_india	Q4724522	अली अब्बास जफर
+person_india	Q4724667	अली असगर
+person_india	Q4724794	अली फजल
+person_india	Q4727618	अलका लाम्बा
+person_india	Q47288136	सिमरत कौर
+person_india	Q4739489	अमन वर्मा
+person_india	Q4740056	अमर उपाध्याय
+person_india	Q4740593	ममता शर्मा
+person_india	Q47454145	रोशनी सहोटा
+person_india	Q47463042	बिप्लब कुमार देब
+person_india	Q4746854	अमित कुमार
+person_india	Q4746875	अमित शाह
+person_india	Q4746891	अमित त्रिवेदी
+person_india	Q4746908	अमिताभ भट्टाचार्जी
+person_india	Q4746910	अमिताभ भट्टाचार्य
+person_india	Q4746914	अमिताभ ठाकुर
+person_india	Q4748620	आम्रपाली दुबे
+person_india	Q4748736	अमृता खानविलकर
+person_india	Q4751365	आनन्दीबेन पटेल
+person_india	Q47538612	निवेदिता अर्जुन
+person_india	Q4761956	पापोन
+person_india	Q4765735	अंजली लावानिया
+person_india	Q4765744	अञ्जली शर्मा
+person_india	Q4765768	अञ्जना सुखानी
+person_india	Q4765855	अंजोरी अलघ
+person_india	Q47658716	अनुकुल रॉय
+person_india	Q4766074	अङ्किथा
+person_india	Q4766912	अन्ना चान्डी
+person_india	Q4769639	अन्नू कपूर
+person_india	Q4770677	अंशुमान झा
+person_india	Q4770968	अन्तरा विश्वास
+person_india	Q477710	अमृता प्रकाश
+person_india	Q4777683	अनु आगा
+person_india	Q4777684	अनु अग्रवाल
+person_india	Q4777765	अनुजा चौहान
+person_india	Q4777837	अनुपमा देशपाण्डे
+person_india	Q4777901	अनुरिता झा
+person_india	Q4779112	अपरा मेहता
+person_india	Q4781915	डायना पेन्टी
+person_india	Q4785556	अर्चना गुप्ता
+person_india	Q4790608	अरिजीत सिंह
+person_india	Q4791553	अर्जुन बिज्लानी
+person_india	Q4792485	अरमान कोहली
+person_india	Q4792489	अरमान मलिक
+person_india	Q4794405	अर्णव गोस्वामी
+person_india	Q4794782	जानकी अम्माल
+person_india	Q4802093	अरुण गोविल
+person_india	Q4802249	अरुन्धति घोष
+person_india	Q4802508	अरविन्द त्रिवेदी
+person_india	Q4804507	आशा नेगी
+person_india	Q4804517	आशा सचदेव
+person_india	Q4804518	फ्लोरा सैनी
+person_india	Q4805162	अशिता धवन
+person_india	Q4806201	अश्विनी कलसेकर
+person_india	Q4806202	अश्विनी अकुंजी
+person_india	Q4818780	अतुल अग्निहोत्री
+person_india	Q4818791	अतुल कुलकर्णी
+person_india	Q4831843	आयुष्मान खुराना
+person_india	Q4834121	बिएन आदरकार
+person_india	Q48459207	प्रिया प्रकाश वरियर
+person_india	Q485557	रानी मुखर्जी
+person_india	Q487198	माहि गिल
+person_india	Q48732972	भूपेन्द्रभाई पटेल
+person_india	Q48818237	मेघना मिश्रा
+person_india	Q48884766	सपना चौधरी
+person_india	Q4889964	बेनी दयाल
+person_india	Q4900607	भगत सिंह कोश्यारी
+person_india	Q4900687	भगवन्त मान
+person_india	Q4901101	भारत भूषण
+person_india	Q4901204	भारती आचरेकर
+person_india	Q4901322	भारती सिंह
+person_india	Q4901706	भिखारी ठाकुर
+person_india	Q4902181	भूपेश बघेल
+person_india	Q4913680	बिमल जालान
+person_india	Q491459	चेतना दास
+person_india	Q492241	बछेन्द्री पाल
+person_india	Q50082989	सुनन्दा शर्मा
+person_india	Q50351453	मनु भाकर
+person_india	Q50410280	जगदीप धनखड़
+person_india	Q5052949	क्याथरीन टेरेसा
+person_india	Q5054439	पूजा बोस
+person_india	Q5067673	चाहत खन्ना
+person_india	Q50924797	दारोजि एराम्मा
+person_india	Q5094774	छन्नूलाल मिश्र
+person_india	Q5094848	छवि पाण्डे
+person_india	Q5094849	छवि राजावत
+person_india	Q5102344	चित्रांगदा सिंह
+person_india	Q51120666	प्राजक्ता कोली
+person_india	Q511589	अभय देओल
+person_india	Q5162596	कनराड सङ्गमा
+person_india	Q51876537	हिमा दास
+person_india	Q5207879	दादा लेखराज
+person_india	Q52082280	जॉयिता मोंडल
+person_india	Q5208551	दग्गुबती बेङ्कटेश
+person_india	Q522048	के. कामराज
+person_india	Q522232	शेखर कपूर
+person_india	Q5230578	डेविड अब्राहम
+person_india	Q523103	बीना राय
+person_india	Q5243049	दयानन्द शेट्टी
+person_india	Q5248075	कायरा दत्त
+person_india	Q5248100	देबिना बनर्जी
+person_india	Q5250240	दीप नारायण सिंह
+person_india	Q5250629	दीपिका चिखलिया
+person_india	Q5250630	दीपिका सिंह
+person_india	Q5250644	दीपराज राणा
+person_india	Q5250647	दीपशिखा
+person_india	Q526008	अनुपमा चोपडा
+person_india	Q5266968	देवी शेट्टी
+person_india	Q5271379	डायेन्ड्रा सोरेस
+person_india	Q5276803	दिलीप जोशी
+person_india	Q5277786	डिम्पल यादव
+person_india	Q5277871	दीना वाडिया
+person_india	Q5278091	दिनेश लाल यादव
+person_india	Q5282199	दिशा वकानी
+person_india	Q5282932	उषा खन्ना
+person_india	Q528496	विजय
+person_india	Q5316660	दुर्जोय दत्ता
+person_india	Q533341	महालक्ष्मी अय्यर
+person_india	Q539765	भानु अथैय्या
+person_india	Q539776	शोभा डे
+person_india	Q5397761	इशा गुप्ता
+person_india	Q5397938	ईश्वरी बाई
+person_india	Q5408135	सना खान
+person_india	Q541274	राधा कृष्ण चौधरी
+person_india	Q541513	सिमी गरेवाल
+person_india	Q5431065	फैजल खान
+person_india	Q5434725	फराह खान अली
+person_india	Q5437755	फातिमा बीबी
+person_india	Q5476489	फावजीह खलीली
+person_india	Q54864378	सुमन कुमार मल्लिक
+person_india	Q5517588	गजेन्द्र ठाकुर
+person_india	Q5520834	गणेश हेगडे
+person_india	Q5523189	गार्गी बेनर्जी
+person_india	Q5527641	गौहर खान
+person_india	Q5527775	गौरी प्रधान तेजवानी
+person_india	Q5527787	गौरी शिन्दे
+person_india	Q5527865	गौतम अदानी
+person_india	Q5527878	गौतम गुलाटी
+person_india	Q5529949	गीता कपूर
+person_india	Q555247	बासप्पा दनप्पा जत्ती
+person_india	Q5557645	गुलाम मुस्तफा खान
+person_india	Q555778	बाबुल सुप्रियो
+person_india	Q5557814	जिया मानेक
+person_india	Q55583818	चन्दन तिवारी
+person_india	Q5564076	गिप्पी ग्रेवाल
+person_india	Q5565037	गीता सहगल
+person_india	Q557749	मुहम्मद हिदायतुल्लाह
+person_india	Q558182	सुनील गावस्कर
+person_india	Q558189	कपिल देव
+person_india	Q558522	मकबुल फिदा हुसैन
+person_india	Q560094	उदय चोपडा
+person_india	Q560163	अनुपम खेर
+person_india	Q560178	जैकी श्राफ
+person_india	Q56025865	सुरेन्द्र भण्डारी
+person_india	Q561004	सुनिल क्षेत्री
+person_india	Q561487	सौरभ गांगुली
+person_india	Q561812	लालू प्रसाद यादव
+person_india	Q5619906	गुरदीप कोहली
+person_india	Q5620175	गुरमीत राम रहीम सिंह
+person_india	Q5628622	एचभिआर आयङ्गर
+person_india	Q56394071	नितान्शी गोयल
+person_india	Q56425189	तृप्ति डिमरी
+person_india	Q5651399	राव राजा हनुत सिंह
+person_india	Q5673882	हर्षदीप कौर
+person_india	Q5679286	हसलिन कौर
+person_india	Q5698012	हिना सिद्धू
+person_india	Q5712227	हेमलता
+person_india	Q574504	अरुणा वासुदेव
+person_india	Q57524229	टोनी कक्कड़
+person_india	Q575917	डैनी डेन्जोंगपा
+person_india	Q5765114	हिमन्त बिश्व शर्मा
+person_india	Q5765372	हिमान्शु मल्होत्रा
+person_india	Q5768775	हीरा देवी वाइबा
+person_india	Q579995	नम्रता शिरोडकर
+person_india	Q58198484	अनन्या पाण्डे
+person_india	Q58213267	उत्कर्ष शर्मा
+person_india	Q5871909	हितेन तेजवानी
+person_india	Q590853	फरहान अख्तर
+person_india	Q5936662	हुमा कुरैसी
+person_india	Q594565	कमला सुरय्या
+person_india	Q5949546	हुसैन कुवाजेर्वाला
+person_india	Q59513147	सारा अली खान
+person_india	Q6017668	इन्दर कुमार
+person_india	Q60194419	एन मंडल
+person_india	Q6026916	इन्द्रनील सेनगुप्ता
+person_india	Q6036905	रामविलास पासवान
+person_india	Q60369798	जय प्रकाश
+person_india	Q60675647	गौर गोपाल दास
+person_india	Q6067643	पवन कल्याण
+person_india	Q60734086	अर्शदीप सिंह
+person_india	Q6073919	इरशाद कामिल
+person_india	Q607685	प्रियङ्का गान्धी
+person_india	Q6079884	इशा तलवार
+person_india	Q6079899	इशान खट्टर
+person_india	Q6080393	इशिता शर्मा
+person_india	Q6080395	इशिता अरुण
+person_india	Q6095720	मुफ्ती मोहम्मद सईद
+person_india	Q61103396	ख्याति मङ्गला
+person_india	Q6113138	प्रियङ्का कोठारी
+person_india	Q612167	अनु मलिक
+person_india	Q6122272	जगदीप
+person_india	Q6123452	जयराम ठाकुर
+person_india	Q6126886	शारदा राजन अयङ्गर
+person_india	Q6148297	जमुना
+person_india	Q614907	सोनाक्षी सिन्हा
+person_india	Q6161680	जैस्मिन भसीन
+person_india	Q6164123	जसपिन्दर नरूला
+person_india	Q6164378	जसविन्दर ब्रार
+person_india	Q6166404	जय भानुशाली
+person_india	Q6167208	जय सोनी
+person_india	Q6167514	जयमन्त मिश्र
+person_india	Q6167612	जयन्ति पटनायक
+person_india	Q6167758	जयदेव उनाडकट
+person_india	Q6172986	जीत गांगुली
+person_india	Q61855067	लतिका भण्डारी
+person_india	Q6186778	जेसी रन्धावा
+person_india	Q61896827	ध्वनि भानुशाली
+person_india	Q61926955	अभिनन्दन वर्द्धमान
+person_india	Q6203171	जिष्णु राघवन
+person_india	Q628832	कुणाल कोहली
+person_india	Q6289572	जोशना चिनप्पा
+person_india	Q6305121	जूही बब्बर
+person_india	Q6323338	के जी अम्बेगाओङ्कर
+person_india	Q6323772	क पलानीस्वामी
+person_india	Q6323911	राम दुलारी सिन्हा
+person_india	Q633252	सञ्जय लीला भन्साली
+person_india	Q63348419	पद्मनाबन चेन्गलवारायण
+person_india	Q6344216	कबीर खान
+person_india	Q6345084	कादम्बरी मुरली
+person_india	Q6354369	कल्पना मोहन
+person_india	Q6358169	कामिनी कौशल
+person_india	Q6359918	काम्या पंजाबी
+person_india	Q6363189	कनिका कपूर
+person_india	Q6366618	कपिल शर्मा
+person_india	Q6368389	करन कुन्दरा
+person_india	Q6368391	करन मेहरा
+person_india	Q6368403	करन वाही
+person_india	Q6371092	करिश्मा तन्ना
+person_india	Q6373319	कर्पुरी ठाकुर
+person_india	Q6373552	कार्तिक आर्यन
+person_india	Q6379189	कावेरी झा
+person_india	Q6379289	कविता कौशिक
+person_india	Q6380219	के के मेनन
+person_india	Q6395418	केतकी दवे
+person_india	Q6398859	खदीजा मुमताज
+person_india	Q63992659	तेजस्वी सूर्य
+person_india	Q6414804	किरन जुनेजा
+person_india	Q6414856	किरत भट्टल
+person_india	Q642827	अल्लू अर्जुन
+person_india	Q6435847	नित्या मेनन
+person_india	Q6437374	कृष्णा अभिषेक
+person_india	Q6437488	कृष्ण सिंह
+person_india	Q6438563	कृति खरबन्दा
+person_india	Q6439798	क्रिस्टल डिसूजा
+person_india	Q6443510	कुमार विश्वास
+person_india	Q6444155	कुणाल गाञ्जावाला
+person_india	Q6447877	कुशाल टण्डन
+person_india	Q6479880	लक्ष्मी मेनन
+person_india	Q6479913	लक्ष्मी पुरी
+person_india	Q6480391	ललिता पवार
+person_india	Q6480414	ललिता लेनिन
+person_india	Q6495046	लता सभरवाल
+person_india	Q6495834	लता रजनीकांत
+person_india	Q6502376	लावण्या त्रिपाठी
+person_india	Q6505202	लक्ष्मी छाया
+person_india	Q6505228	लक्ष्मी नारायण त्रिपाठी
+person_india	Q6516344	लीना जुमानी
+person_india	Q6516358	लीना यादव
+person_india	Q6519907	लीला सेठ
+person_india	Q65283139	अक्षरा सिंह
+person_india	Q65285292	सम्राट चौधरी
+person_india	Q65321197	अन्ना बेन
+person_india	Q6547395	लीलबहादुर क्षेत्री
+person_india	Q6558075	लिजा हेडन
+person_india	Q65640372	खुशहाली कुमार
+person_india	Q66058246	समीर थापर
+person_india	Q66528582	मैथिली ठाकुर
+person_india	Q6716074	रोहित शेट्टी
+person_india	Q6727522	मधुरा नायक
+person_india	Q6727547	नायरा बनर्जी
+person_india	Q6733711	महक चहल
+person_india	Q6733875	महेश ठाकुर
+person_india	Q6733983	माही विज
+person_india	Q6741393	मालती बेडेकर
+person_india	Q6744179	मल्लिका
+person_india	Q6744197	मल्लिकार्जुन खड़गे
+person_india	Q6749787	मानिणी मिश्रा
+person_india	Q6749891	मनीष पल
+person_india	Q6749900	मनीष सिसोदिया
+person_india	Q6751191	मनोज मान्चू
+person_india	Q6751197	मनोज तिवारी
+person_india	Q6796854	मयन्ती ल्याङ्गर
+person_india	Q6807585	मीना कन्दासामी
+person_india	Q6807608	मीनाक्षी दीक्षित
+person_india	Q6807665	मीरा चोपडा
+person_india	Q6807673	मीरा शङ्कर
+person_india	Q6809265	महबुबा मुफ्ती
+person_india	Q684474	सिद्धार्थ आनन्द
+person_india	Q6862116	मिमी चक्रवर्ती
+person_india	Q6865056	मिनी माथुर
+person_india	Q6869394	मिनोती देसाई
+person_india	Q6881637	मिथुन
+person_india	Q6892073	मोहम्मद इरफान अली
+person_india	Q6894207	मोहित मल्होत्रा
+person_india	Q6894216	मोहित शर्मा
+person_india	Q6897722	मोना सिंह
+person_india	Q6897935	मोनाली ठाकुर
+person_india	Q6918980	मौली गाङ्गुली
+person_india	Q6919169	मौनी राय
+person_india	Q6932094	मुग्धा गोडसे
+person_india	Q6933441	मुकेश तिवारी
+person_india	Q6933443	मुकेश ऋषि
+person_india	Q6933626	मुक्ति मोहन
+person_india	Q6958274	नागा चैतन्य
+person_india	Q6962310	नाना पालसिकर
+person_india	Q6963169	नन्दमुरी बालकृष्ण
+person_india	Q6963172	नन्दमुरी कल्याण राम
+person_india	Q6963590	नानी
+person_india	Q6981172	नौहीद सेरुसी
+person_india	Q6986762	नीलम देओ
+person_india	Q6986770	निलम कोठारी
+person_india	Q6986799	नीलेश मिश्रा
+person_india	Q6986875	नीना गुप्ता
+person_india	Q6986921	नीरा टन्डन
+person_india	Q6986972	नीता कदम
+person_india	Q6986973	नीता लुल्ला
+person_india	Q6986984	नीति मोहन
+person_india	Q6987747	नेहा पेन्डसे
+person_india	Q7023510	निया शर्मा
+person_india	Q7030844	निधि राजदान
+person_india	Q7032158	निगार खान
+person_india	Q7034236	निहारिका सिंह
+person_india	Q7034881	निखिल पौल जर्ज
+person_india	Q7035116	निकिता ठुक्राल
+person_india	Q7040049	निर्मला सीतारमन
+person_india	Q7040121	निरुता सिंह
+person_india	Q7041178	नीता अम्बानी
+person_india	Q7041296	नितिन
+person_india	Q7041818	निविन पौली
+person_india	Q704859	अर्शद वार्सी
+person_india	Q7049407	एन बीरेन सिंह
+person_india	Q7070357	नुसरत भरुचा
+person_india	Q7070412	नूतन ठाकुर
+person_india	Q7089335	ओम बिड़ला
+person_india	Q7090148	ओमी वैद्य
+person_india	Q7105809	ओसबोर्न स्मिथ
+person_india	Q71123008	लिसीप्रिया कानगुजाम
+person_india	Q7117152	पिसी भट्टाचार्य
+person_india	Q7123831	पदमा खन्ना
+person_india	Q7123887	पद्मिनी राउट
+person_india	Q7125472	पाखी हेगडे
+person_india	Q7126623	पलक जैन
+person_india	Q7126627	पलक मुच्छल
+person_india	Q7127775	पल्लवी कुलकर्णी
+person_india	Q7131283	पंकज धीर
+person_india	Q7131323	पंकित ठक्कर
+person_india	Q7141199	पारूल चौहान
+person_india	Q7141282	पार्वती थिरुवोथु
+person_india	Q7161834	पेमा खान्डू
+person_india	Q717997	नन्दिता दास
+person_india	Q718211	टिस्का चोपडा
+person_india	Q7199798	पीयूष गोयल
+person_india	Q7214157	उर्वशी ढोलकिया
+person_india	Q7228518	पूजा गौर
+person_india	Q7228519	पूजा हेगडे
+person_india	Q7228526	पूजा गांधी
+person_india	Q7235568	पौलोमी घटक
+person_india	Q7237298	प्राची शाह
+person_india	Q7237300	प्राची तेहलान
+person_india	Q7238560	प्रसून जोशी
+person_india	Q7238683	प्रतिभा सिंह
+person_india	Q7239780	प्रीति सागर
+person_india	Q7239781	प्रीति शिनोय
+person_india	Q7239782	प्रीतिका राव
+person_india	Q7245925	प्रीतम कोटल
+person_india	Q7246458	प्रिया आनन्द
+person_india	Q7246505	प्रियङ्का बस्सी
+person_india	Q7255900	सोना मोहपात्रा
+person_india	Q7259368	पुलकित सम्राट
+person_india	Q725970	डेविड धवन
+person_india	Q7260123	पुनीत इस्सर
+person_india	Q7260124	पुनित बिस्ट
+person_india	Q7261235	पुरी जगन्नाध
+person_india	Q7261356	पूर्णिमा चौधरी
+person_india	Q7280241	राधिका आप्टे
+person_india	Q7280244	राधिका पण्डित
+person_india	Q7282937	राघव लरेन्स
+person_india	Q7282990	रघुवर दास
+person_india	Q7283097	रागिनी खन्ना
+person_india	Q7283596	राहुल कँवल
+person_india	Q7283617	राहुल रोय
+person_india	Q7285367	राजकुमार राव
+person_india	Q7285383	राजा एबेल
+person_india	Q7286258	राजकमल चौधरी
+person_india	Q7286442	राजश्री ठाकुर
+person_india	Q7286597	राकेश बेदी
+person_india	Q7286816	रकुल प्रित सिंह
+person_india	Q7288501	राम कृपाल यादव
+person_india	Q7289084	रामाश्रय झा 'रामरंग'
+person_india	Q7289261	रामवृक्ष बेनीपुरी
+person_india	Q7292990	रानी रामपाल
+person_india	Q7293098	रञ्जन गोगोई
+person_india	Q7293410	रणविजय सिंह
+person_india	Q7294410	राकेश वशिष्ठ
+person_india	Q7294801	रश्मी देसाइ
+person_india	Q7295452	रतन कुमार नेहरू
+person_india	Q7295459	रतन राजपूत
+person_india	Q7295698	रति पाण्डेय
+person_india	Q7295837	रत्ना पाठक
+person_india	Q7296622	रवि दुबे
+person_india	Q7296641	रवि किशन
+person_india	Q7296669	रवि तेजा
+person_india	Q7296681	रवि वर्मन
+person_india	Q7296728	रवीन्द्र जैन
+person_india	Q7296776	रवीश कुमार
+person_india	Q7299451	रजा मुराद
+person_india	Q729982	आर. माधवन
+person_india	Q730045	संजय गान्धी
+person_india	Q7308445	रेजिना क्यासेन्द्रा
+person_india	Q7310608	रेखा भारद्वाज
+person_india	Q7310613	रेखा पुणेकर
+person_india	Q7312034	रेमो डीसूजा
+person_india	Q7317733	रेवन्त रेड्डी
+person_india	Q731854	विवेक ओबेरोय
+person_india	Q731969	फरदीन खान
+person_india	Q7320290	रिया चक्रवर्ती
+person_india	Q7320299	रिया कपूर
+person_india	Q7323499	ऋचा चड्ढा
+person_india	Q7323504	ऋचा सोनी
+person_india	Q732416	विजय आनन्द
+person_india	Q7332371	रिद्धि डोगरा
+person_india	Q7336478	रिटा भादुडी
+person_india	Q7336508	रीता डे
+person_india	Q7336833	रितु बेरी
+person_india	Q7336835	रितु कुमार
+person_india	Q734509	जयप्रकाश नारायण
+person_india	Q7353890	रोशेल राव
+person_india	Q7363235	रोमित राज
+person_india	Q7368842	रोशनी चोपडा
+person_india	Q7376141	रुबिना दीलैक
+person_india	Q7376575	रुचा हसब्निस
+person_india	Q7376601	रुचिरा कम्बोज
+person_india	Q7377094	सुदीप
+person_india	Q7377106	उपेन्द्र
+person_india	Q7379606	रुना बासु
+person_india	Q7382531	रुस्तम जाल वकील
+person_india	Q738291	रितेश देशमुख
+person_india	Q7395599	साधिका रंधावा
+person_india	Q7397582	सदाशिव अमरापुरकर
+person_india	Q7397891	साध्वी ऋतम्भरा
+person_india	Q7399061	सागरिका घाटगे
+person_india	Q7399611	साहिब सिंह वर्मा
+person_india	Q7404563	सलीम खान
+person_india	Q7408770	समापिका देबनाथ
+person_india	Q7409036	सम्भावना सेठ
+person_india	Q7409654	संजीव कपूर
+person_india	Q7415416	साना अमीन शेख
+person_india	Q7415555	सनाया ईरानी
+person_india	Q7415964	सन्दली सिन्हा
+person_india	Q741700	मोक्षगुंडम विश्वेश्वरय्या
+person_india	Q7418358	सञ्जय मिश्र
+person_india	Q7418443	संजय खान
+person_india	Q7418498	संजीदा शेख
+person_india	Q7420992	सपना मुखर्जी
+person_india	Q7421553	सारा अर्जुन
+person_india	Q7421671	सारा खान
+person_india	Q7423486	सर्बानन्दा सोनवाल
+person_india	Q7423973	सरगुन मेहता
+person_india	Q7425145	वीके शशिकला
+person_india	Q7426870	सत्य नडेला
+person_india	Q7426941	सत्यात्मा तीर्थ
+person_india	Q7427518	सौरभ शुक्ला
+person_india	Q7429093	सयाजी शिन्दे
+person_india	Q7429118	सायंतनी घोष
+person_india	Q7429192	सईद कादरी
+person_india	Q743568	बृज कुमार नेहरू
+person_india	Q7460063	शब्बीर अहलूवालिया
+person_india	Q7461590	शाहीर शेख
+person_india	Q7462472	शैली चोपड़ा
+person_india	Q7487024	शिखर धवन
+person_india	Q7487294	शाल्मली खोलगडे
+person_india	Q7487383	शमा सिकन्दर
+person_india	Q7487531	मोहम्मद शमी
+person_india	Q7489048	शान्ता सिन्हा
+person_india	Q748926	रिया सेन
+person_india	Q7489358	शरद कपूर
+person_india	Q7489431	शरत सक्सेना
+person_india	Q7490569	शशि कला
+person_india	Q7491730	शाजान पद्मसी
+person_india	Q7491735	शाजिया इल्मी
+person_india	Q7492558	शेफाली जरिवाला
+person_india	Q7493263	शेखर सुमन
+person_india	Q7496767	शिल्पा शिरोडकर
+person_india	Q7499339	शिवानी सुर्वे
+person_india	Q7499788	शोभा कपूर
+person_india	Q7500270	शोमा चौधरी
+person_india	Q7503382	श्रद्धा अर्या
+person_india	Q7503591	श्रेनु पारिख
+person_india	Q7503817	लालदुहोमा
+person_india	Q7504566	शुभांगी अत्रे पूरे
+person_india	Q7505874	श्वेता गुलाटी
+person_india	Q7505879	श्वेता बासु प्रसाद
+person_india	Q7505881	स्वेता साल्वे
+person_india	Q7505949	श्यामा
+person_india	Q7508046	सिद्धारमैया
+person_india	Q7520416	सिमोन सिंह
+person_india	Q7521197	सिमरन कौर मुन्डी
+person_india	Q7531186	शिवानी वर्मा
+person_india	Q7545428	स्मिता हरिकृष्ण
+person_india	Q7546539	स्मृति ईरानी
+person_india	Q7546542	स्मृति मेहरा
+person_india	Q7560721	सोना नायर
+person_india	Q7560758	सोनल चौहान
+person_india	Q7560811	सोनारिका भदोरिया
+person_india	Q7562409	सोनू वालिया
+person_india	Q7585741	श्रीरूपा बोस
+person_india	Q7631221	सुवास घिसिङ
+person_india	Q7631913	सुब्रत रॉय
+person_india	Q7632914	सुचित्रा भट्टाचार्य
+person_india	Q7633682	सुदीपा सिंह
+person_india	Q7633701	सुदेश बेरी
+person_india	Q7633736	सुधा पेन्नाथुर
+person_india	Q7633741	सुधा शाह
+person_india	Q7634710	सुगन्धा मिश्रा
+person_india	Q7635636	सुजाता श्रीधर
+person_india	Q7635860	सुकृति काण्डपाल
+person_india	Q7636937	सुमन रङ्गनाथन
+person_india	Q7637062	सुमीत राघवन
+person_india	Q7637158	सुमित्रा महाजन
+person_india	Q7638021	सुमोना चक्रवर्ती
+person_india	Q7638829	सुनन्दा पुष्कर
+person_india	Q7639650	सन्दीप किशन
+person_india	Q7640298	सुनील ग्रोवर
+person_india	Q7640322	सुनील लहरी
+person_india	Q7640370	सुनीता देशपान्डे
+person_india	Q7640379	सुनिता सिंह
+person_india	Q7645142	सुप्रिया पाठक
+person_india	Q7645145	सुप्रिया पिलगांवकर
+person_india	Q7647021	सुरवीन चावला
+person_india	Q7648006	सुसान इट्टिचेरिया
+person_india	Q7648950	सुशील कुमार मोदी
+person_india	Q7648978	सुष्मा श्रेष्ठ
+person_india	Q7653555	स्वानन्द किरकिरे
+person_india	Q7653824	स्वप्निल जोशी
+person_india	Q7653831	स्वरा भास्कर
+person_india	Q7653917	स्वरूप सम्पत
+person_india	Q7654043	स्वाती रेड्डी
+person_india	Q7672815	तापसी पन्नू
+person_india	Q7683966	तान्या अब्रोल
+person_india	Q7685156	तारा सुतारिया
+person_india	Q7701944	टेरेन्स लुईस
+person_india	Q77599314	अजय नागर
+person_india	Q777478	वीरभद्र सिंह
+person_india	Q7800009	टिया बाजपेई
+person_india	Q7807890	टीना दत्ता
+person_india	Q7808398	टीनू आनन्द
+person_india	Q7825384	तोरल रसपुत्र
+person_india	Q7843809	तृप्ती नदाकर
+person_india	Q7852394	तुलसी कुमार
+person_india	Q7852779	टुन टुन
+person_india	Q786469	पूजा भट्ट
+person_india	Q7878239	उज्वला निकम
+person_india	Q7897123	उन्मुक्त चन्द
+person_india	Q7898180	उपासना सिंह
+person_india	Q7901587	उर्वशी रौटेला
+person_india	Q7901588	उर्वशी शर्मा
+person_india	Q7901881	ऊषा किरण
+person_india	Q7901885	उषा नाडकर्णी
+person_india	Q7906147	भी नारायणस्वामी
+person_india	Q7916220	वरुण धवन
+person_india	Q7917038	वसुन्धरा कश्यप
+person_india	Q7929207	विजय सेतुपति
+person_india	Q7929316	विजय रूपाणी
+person_india	Q7932575	विनीता बाली
+person_india	Q7935972	मान्चू विष्णु
+person_india	Q7935991	विष्णु देव साय
+person_india	Q7937699	विवियन डीसेना
+person_india	Q793985	सद्गुरु
+person_india	Q795241	बीएस येदयुरप्पा
+person_india	Q80309	ओम पुरी
+person_india	Q8048050	यामी गौतम
+person_india	Q8049765	यशपाल शर्मा
+person_india	Q8054376	योगेश नगर
+person_india	Q8062169	युविका चौधरी
+person_india	Q8064635	जहीर
+person_india	Q80732	तेन्जिङ नोर्गे शेर्पा
+person_india	Q834338	बोमन इरानी
+person_india	Q84411448	चम्पई सोरेन
+person_india	Q84703730	गरिमा चौरासिया
+person_india	Q854704	भगवान दास
+person_india	Q863745	नेहा शर्मा
+person_india	Q901655	जीवा
+person_india	Q902879	रणवीर सिंह
+person_india	Q92365949	प्रिया चौहान
+person_india	Q93082750	अलिझेह अग्निहोत्री
+person_india	Q9369646	विशाल टकलानी
+person_india	Q942959	सायरा बानो
+person_india	Q94314588	निशा गुरागाईँ
+person_india	Q944546	सनी देओल
+person_india	Q949606	सोनू कक्कड़
+person_india	Q96267261	गोलु आनन्द
+person_india	Q96802555	रघुनन्दन दास
+person_india	Q970456	कोइना मित्रा
+person_india	Q979990	सईद जाफरी
+person_india	Q981496	रघुराम राजन
+person_india	Q982109	एम.एस. स्वामीनाथन
+person_india	Q983043	सुनील शेट्टी
+person_india	Q983053	सोहेल खान
+person_india	Q983057	पुरूषोत्तम दास टंडन
+person_india	Q983475	एम॰ के॰ स्टालिन
+person_india	Q98355881	नृत्य गोपाल दास
+person_india	Q983571	जोनी लिवर
+person_india	Q98450623	मनधीर पंडित
+person_india	Q99518149	पत्राली चट्टोपाध्याय
+person_india	Q1001	महात्मा गान्धी
+person_india	Q10218	राहुल गान्धी
+person_india	Q1047	जवाहरलाल नेहरू
+person_india	Q1149	इन्दिरा गान्धी
+person_india	Q13021	विनोबा भावे
+person_india	Q30547	मदर टेरेसा
+person_india	Q30876	यश चोपडा
+person_india	Q32342	सोनाली बेन्द्रे
+person_india	Q33168	के चन्द्रशेखर राव
+person_india	Q33635	हेमा मालिनी
+person_india	Q36881	मधुबाला
+person_india	Q37714	रीमा कागती
+person_india	Q38393	आशा भोसले
+person_india	Q41914	मनमोहन सिंह
+person_india	Q42018	अनुराधा पौडवाल
+person_india	Q44482	द ग्रेट खली
+person_india	Q45789	सत्येन्द्र नाथ बोस
+person_india	Q45870	गौरी खान
+person_india	Q45889	अन्तरा माली
+person_india	Q4593	राजीव गान्धी
+person_india	Q46018	राइमा सेन
+person_india	Q46392	अमजद खान
+person_india	Q46926	चेतन भगत
+person_india	Q47059	ऐश्वर्या राय बच्चन
+person_india	Q47854	प्रतिभा पाटिल
+person_india	Q48619	बबी देओल
+person_india	Q48622	ईशा देओल
+person_india	Q53619	रामभद्राचार्य
+person_india	Q55405	बिमल राय
+person_india	Q55406	श्याम बेनेगल
+person_india	Q55407	राज कपूर
+person_india	Q55408	ऋषिकेश मुखर्जी
+person_india	Q55409	महबूब खान
+person_india	Q57446	प्रणब मुखर्जी
+person_india	Q58292	एस एम कृष्णा
+person_india	Q59155	अरविन्द केजरीवाल
+person_india	Q60068	रजनीकान्त
+person_india	Q60429	चन्द्रशेखर वेङ्कट रामन
+person_india	Q61193	बाल ठाकरे
+person_india	Q62136	प्राची देसाई
+person_india	Q63730	जेनेलिया डिसुजा
+person_india	Q7450	असिमा चटर्जी
+person_india	Q8873	सत्यजीत राय
+person_india	Q9455	सरदार बल्लभ भाई पटेल
+person_india	Q9475	हरभजन सिंह
+person_india	Q9488	सचिन तेन्दुलकर
+person_india	Q9513	अब्दुल कलाम
+person_india	Q9535	शाहरूख खान
+person_india	Q9543	सलमान खान
+person_india	Q9557	आमिर खान
+person_india	Q9570	अमिताभ बच्चन
+person_india	Q9575	हरिवंश राय बच्चन
+company_india	Q1057110	इन्डिगो
+company_india	Q10910065	बजाज अटो
+company_india	Q1145306	कलकत्ता विश्वविद्यालय
+company_india	Q117443338	बिस्फी विद्यापति डीह
+company_india	Q12417027	एयरटेल भारत
+company_india	Q1321122	आकाशवाणी
+company_india	Q1340361	भारतीय स्टेट बैंक
+company_india	Q1350144	गोएयर
+company_india	Q138430314	पंडित सुंदर लाल मेमोरियल स्नातकोत्तर महाविद्यालय,कन्नौज
+company_india	Q140395521	मोतीराम बाबूराम राजकीय स्नातकोत्तर महाविद्यालय
+company_india	Q140811543	प्रिंस आ संजय ज्वेलर्स
+company_india	Q141576283	अर्थिनेटर्स क्लाइमेट स्कूल
+company_india	Q1575044	विश्व-भारती विश्वविद्यालय
+company_india	Q1613763	हीरो मोटोकर्प
+company_india	Q1653258	आइसिआइसिआई बैंक
+company_india	Q1655008	आइटिसी लिमिटेड
+company_india	Q1696916	यश राज फिल्म्स
+company_india	Q17056472	इंद्रप्रस्थ सूचना प्रौद्योगिकी संस्थान-दिल्ली
+company_india	Q18636352	बजाज फिनसर्भ
+company_india	Q18643672	जिओ
+company_india	Q188514	टाटा मोटर्स
+company_india	Q1967805	राष्ट्रिय तापविद्युत निगम लिमिटेड
+company_india	Q2003797	बैङ्क अफ बड़ौदा
+company_india	Q2004439	बैंक अफ इन्डिया
+company_india	Q2018840	इलाहाबाद बैंक
+company_india	Q216243	नालन्दा
+company_india	Q229058	भारतीय अन्तरिक्ष अनुसन्धान सङ्गठन
+company_india	Q2722580	गीताप्रेस
+company_india	Q2749583	प्रेसिडेन्सी विश्वविद्यालय, कोलकाता
+company_india	Q2812291	पटना कौलेज
+company_india	Q31724551	जोगमाया देवी कॉलेज
+company_india	Q3300084	टिभिएस मोटर्स
+company_india	Q3400886	पावर ग्रिड कारपोरेशन ऑफ इण्डिया लिमिटेड
+company_india	Q3440945	आइआइटी पटना
+company_india	Q3519827	रेडियो मिर्ची
+company_india	Q3530803	कोचीन विज्ञान और प्रौद्योगिकी विश्वविद्यालय
+company_india	Q3630199	भारतीय विमानस्थल प्राधिकरण
+company_india	Q407343	एयर इन्डिया एक्सप्रेस
+company_india	Q4673539	आचार्य नागार्जुन विश्वविद्यालय
+company_india	Q48728782	केन्द्रीय हिन्दी संस्थान
+company_india	Q60760440	प्रबंधन शिक्षा एवं अनुसंधान संस्थान
+company_india	Q6214727	जोगेश चंद्र चौधरी लॉ कॉलेज
+company_india	Q631047	एचडीएफसी बैंक
+company_india	Q6402791	खुदा बक्स पुस्तकालय
+company_india	Q6480379	ललित नारायण मिथिला विश्वविद्यालय
+company_india	Q69906	एयर इन्डिया
+company_india	Q726193	अशोक लेलैन्ड
+company_india	Q727066	जेट एयरवेज
+company_india	Q7503858	श्री शिक्षायतन कॉलेज
+company_india	Q7513814	सिक्किम मणिपाल विश्वविद्यालय
+company_india	Q806116	काशी हिन्दू विश्वविद्यालय
+company_india	Q819425	भारतीय रेल
+company_india	Q848059	महिन्द्रा एण्ड महिन्द्रा लिमिटेड
+company_india	Q854820	भारत हेवी इलेक्ट्रिकल्स लिमिटेड
+company_india	Q87119733	श्री राम जन्मभूमि तीर्थ क्षेत्र
+company_india	Q908931	रिलायन्स इन्डस्ट्रिज
+company_india	Q908961	डा. रेड्डीज ल्याबोरेटरीज
+company_india	Q92399454	रामबेटी बालिका डिग्री कॉलेज, तालग्राम
+company_india	Q92399463	रामबेटी महिला महाविद्यालय, कन्नौज
+company_india	Q92399469	रामकली मोतीलाल स्मारक महाविद्यालय, कन्नौज
+company_india	Q92399477	राव बलवीर सिंह रणवीर सिंह महाविद्यालय, सकरावा
+company_india	Q92399484	सुभाष चंद्र बोस महाविद्यालय, कन्नौज
+company_india	Q92399494	साईं मीर डिग्री कॉलेज, छिबरामऊ
+company_india	Q92399499	साईं मीर विधि महाविद्यालय, छिबरामऊ
+company_india	Q92399508	एस.बी. डिग्री कॉलेज, जी.टी. रोड
+company_india	Q92399514	एस.जी.आर. महाविद्यालय, यदुवंश नगर
+company_india	Q92399520	शिव ओम पब्लिक महाविद्यालय, तिरवागंज
+company_india	Q92399525	श्री राम चंद्र चतुर्वेदी महाविद्यालय, कन्नौज
+company_india	Q92399533	एस.एम.डी. डिग्री कॉलेज, महावीरनगर
+company_india	Q92399539	श्रीमती अमतुन्ना बानो महिला महाविद्यालय, गुरसहायगंज
+company_india	Q92399544	श्रीमती लौंगश्री महिला महाविद्यालय, कन्नौज
+company_india	Q92399547	श्रीमती शकुंतला देवी महिला महाविद्यालय, रूर
+company_india	Q92399555	सोने श्री स्मारक बालिका महाविद्यालय, तिरवा
+company_india	Q92399563	एस.पी. महिला महाविद्यालय, तिरवा
+company_india	Q92399570	श्री गोपीनाथ सिंह विधि महाविद्यालय, यदुवंश नगर
+company_india	Q92399578	श्री जी. सिंह मीरा देवी महाविद्यालय, प्रेमपुर
+company_india	Q92399581	श्री कल्याण सिंह डिग्री कॉलेज, कन्नौज
+company_india	Q92399589	श्री कप्तान सिंह महाविद्यालय, सराय प्रयाग
+company_india	Q92399596	श्री कोमिल सिंह एस.डी. महाविद्यालय, लदैता
+company_india	Q92400016	एस.एस. महाविद्यालय, रंजीत नगर
+company_india	Q92400024	सुमन देवी ब्रज किशोर सिंह विधि महाविद्यालय, छिबरामऊ
+company_india	Q92400030	स्वामी गिरीशानंद कॉलेज, तिरवा
+company_india	Q92400038	स्वामी विवेकानंद महाविद्यालय, उमरान
+company_india	Q92400042	स्व. बाबू सिंह बालिका महाविद्यालय, रामपुर
+company_india	Q92400050	स्व. महादेव प्रसाद स्मारक महिला महाविद्यालय, कन्नौज
+company_india	Q92400055	बलदेव सिंह महाविद्यालय, कन्नौज
+company_india	Q92400061	उजागर लाल डिग्री कॉलेज, टपकापुर
+company_india	Q92400067	विद्या प्रकाश महाविद्यालय, उध्रनपुर
+company_india	Q92400072	विजय विद्रोही क्रांतिकारी शिक्षण संस्थान, नदेमऊ
+company_india	Q92400077	विनीता देवी महिला महाविद्यालय, वैशापुर
+company_india	Q92400082	वी.वी.के. डिग्री कॉलेज, ट्योर
+company_india	Q93966407	राजकीय इंजीनियरिंग कॉलेज, कन्नौज
+company_india	Q943813	स्पाइस जेट
+company_india	Q944085	भारतीय रिजर्व बैंक
+company_india	Q963101	टाटा स्टील
+company_india	Q963718	मारुति सुजुकी
+company_india	Q26989	इन्फोसिस
+place_town_city	Q1000495	रीवा
+place_town_city	Q1013544	काजा, हिमाचल प्रदेश
+place_town_city	Q1024667	हजारीबाग
+place_town_city	Q1025475	जौनपुर
+place_town_city	Q1025625	खुल्दाबाद
+place_town_city	Q1026193	श्रवणबेलगोला
+place_town_city	Q1071519	छतरपुर
+place_town_city	Q1093334	ॐकारेश्वर
+place_town_city	Q1136189	दरभंगा
+place_town_city	Q1192238	दतिया
+place_town_city	Q1192410	चित्रकूट
+place_town_city	Q1192453	देवघर
+place_town_city	Q1266413	देवास
+place_town_city	Q127041	मंगलोर
+place_town_city	Q1389472	दुमका
+place_town_city	Q1436816	तिरुपति
+place_town_city	Q1453180	रोहतक
+place_town_city	Q1453196	मुजफ्फरपुर
+place_town_city	Q1487593	रामपुर
+place_town_city	Q1525330	एटा
+place_town_city	Q158467	ग्वालियर
+place_town_city	Q162442	प्रयागराज
+place_town_city	Q163798	त्रिशूर
+place_town_city	Q167715	तिरुवनन्तपुरम
+place_town_city	Q169997	दार्जिलिङ
+place_town_city	Q170115	श्रीनगर
+place_town_city	Q170454	अगरतला
+place_town_city	Q171771	भुवनेश्वर
+place_town_city	Q174461	राँची
+place_town_city	Q1771762	पूर्णिया
+place_town_city	Q1772825	हिसार
+place_town_city	Q178948	खजुराहो
+place_town_city	Q179046	फतेहपुर सिकरी
+place_town_city	Q186040	अयोध्या
+place_town_city	Q186141	गान्टोक
+place_town_city	Q192379	आइजोल
+place_town_city	Q1925191	समस्तीपुर
+place_town_city	Q1949134	खरगोन
+place_town_city	Q1949403	हाजीपुर
+place_town_city	Q199528	देहरादून
+place_town_city	Q199605	गुवाहाटी
+place_town_city	Q200017	विजयवाड़ा
+place_town_city	Q200019	जोधपुर
+place_town_city	Q200049	अजमेर
+place_town_city	Q200054	जमशेदपुर
+place_town_city	Q200119	उज्जैन
+place_town_city	Q200235	नासिक
+place_town_city	Q200237	मेरठ
+place_town_city	Q200663	फरीदाबाद
+place_town_city	Q200713	औरङ्गाबाद, महाराष्ट्र
+place_town_city	Q200718	बीकानेर
+place_town_city	Q200878	जबलपुर
+place_town_city	Q201631	ओरछा
+place_town_city	Q201832	अलीगढ़
+place_town_city	Q202139	आसनसोल
+place_town_city	Q203476	श्री विजयपुरम
+place_town_city	Q2036966	शिवपुरी
+place_town_city	Q207098	गाजियाबाद, उत्तर प्रदेश
+place_town_city	Q207324	कटक
+place_town_city	Q207752	शिलोङ्ग
+place_town_city	Q207754	तिरुचिरापल्ली
+place_town_city	Q207799	पुरी
+place_town_city	Q208000	मामल्लपुरम
+place_town_city	Q208097	इम्फाल
+place_town_city	Q208162	पटियाला
+place_town_city	Q214681	पणजी
+place_town_city	Q222267	कन्याकुमारी
+place_town_city	Q228405	मदुरै
+place_town_city	Q22997102	बाघा कुसमार
+place_town_city	Q234056	कोहिमा
+place_town_city	Q2360633	सीतामढ़ी
+place_town_city	Q238508	गुरुग्राम
+place_town_city	Q242144	भिलाई
+place_town_city	Q242898	जैसलमेर
+place_town_city	Q242995	झाँसी
+place_town_city	Q244159	धनबाद
+place_town_city	Q255455	जम्मू
+place_town_city	Q259030	मोगा
+place_town_city	Q271911	दिशपुर
+place_town_city	Q2722762	अलवर
+place_town_city	Q273030	हरिद्वार
+place_town_city	Q321475	कोल्लम
+place_town_city	Q330531	कोटा
+place_town_city	Q3373052	भोजपुर, मध्य प्रदेश (भारत)
+place_town_city	Q3595139	हूली
+place_town_city	Q372773	रायपुर
+place_town_city	Q456624	अम्बाला
+place_town_city	Q459714	हस्तिनापुर
+place_town_city	Q461922	बीदर
+place_town_city	Q463252	दमन
+place_town_city	Q4660870	अररिया
+place_town_city	Q4789666	कन्नूर
+place_town_city	Q500877	कालिम्पोङ
+place_town_city	Q502141	ऋषिकेश
+place_town_city	Q518791	वेरावल
+place_town_city	Q5584396	गोरखपुर लोक सभा निर्वाचन क्षेत्र
+place_town_city	Q584295	उडुपी
+place_town_city	Q593256	कुरुक्षेत्र
+place_town_city	Q593695	पन्ना, मध्य प्रदेश
+place_town_city	Q598985	बेगूसराय
+place_town_city	Q612328	बलरामपुर
+place_town_city	Q631849	दिउ
+place_town_city	Q639421	पुदुचेरी
+place_town_city	Q66485	जयपुर
+place_town_city	Q66568	कानपुर
+place_town_city	Q66616	इन्दौर
+place_town_city	Q7180187	बलिया
+place_town_city	Q760714	भागलपुर
+place_town_city	Q79980	बनारस
+place_town_city	Q80484	पटना
+place_town_city	Q808365	बाड़मेर
+place_town_city	Q80989	भोपाल
+place_town_city	Q825673	कुशीनगर
+place_town_city	Q83786	शिमला
+place_town_city	Q860452	बिलासपुर
+place_town_city	Q878237	इटावा
+place_town_city	Q939610	उन्नाव
+place_town_city	Q956893	मलप्पुरम
+place_town_city	Q980917	चिकमगलूर
+place_town_city	Q10086	मैसूर
+place_town_city	Q1070	अहमदाबाद
+place_town_city	Q1156	मुम्बई
+place_town_city	Q11854	राजकोट
+place_town_city	Q11909	वडोदरा
+place_town_city	Q11910	गान्धीनगर
+place_town_city	Q1353	दिल्ली
+place_town_city	Q1355	बेङ्गलोर
+place_town_city	Q1513	नागपुर
+place_town_city	Q1538	पुणे
+place_town_city	Q1800	कोच्चि
+place_town_city	Q27832	देवप्रयाग
+place_town_city	Q28729	कोझिकोड
+place_town_city	Q36796	मुँगेर
+place_town_city	Q41128	ईटानगर
+place_town_city	Q42941	आगरा
+place_town_city	Q43433	चण्डीगढ
+place_town_city	Q4629	सूरत
+place_town_city	Q47916	लखनऊ
+place_town_city	Q58794	सतना
+place_town_city	Q61445	नवी मुम्बई
+place_town_city	Q9885	कोयम्बटोर
+place_settlement_india	Q1000495	रीवा
+place_settlement_india	Q1013544	काजा, हिमाचल प्रदेश
+place_settlement_india	Q1022305	दानापुर
+place_settlement_india	Q1024667	हजारीबाग
+place_settlement_india	Q1025475	जौनपुर
+place_settlement_india	Q1025625	खुल्दाबाद
+place_settlement_india	Q1026193	श्रवणबेलगोला
+place_settlement_india	Q1071519	छतरपुर
+place_settlement_india	Q108208447	बासुकी बिहारी
+place_settlement_india	Q1093334	ॐकारेश्वर
+place_settlement_india	Q1136189	दरभंगा
+place_settlement_india	Q1192238	दतिया
+place_settlement_india	Q1192410	चित्रकूट
+place_settlement_india	Q1192453	देवघर
+place_settlement_india	Q12424362	गोकुल
+place_settlement_india	Q12428855	जितवारपुर
+place_settlement_india	Q12434286	दौलतपुर
+place_settlement_india	Q12442721	बैजनाथपुर
+place_settlement_india	Q1266413	देवास
+place_settlement_india	Q127041	मंगलोर
+place_settlement_india	Q131145198	बालूटोला
+place_settlement_india	Q1389472	दुमका
+place_settlement_india	Q1436816	तिरुपति
+place_settlement_india	Q1453180	रोहतक
+place_settlement_india	Q1453196	मुजफ्फरपुर
+place_settlement_india	Q1487593	रामपुर
+place_settlement_india	Q15196141	बेली रोड, पटना
+place_settlement_india	Q15243267	एमकेबी नगर
+place_settlement_india	Q1525330	एटा
+place_settlement_india	Q158467	ग्वालियर
+place_settlement_india	Q162442	प्रयागराज
+place_settlement_india	Q163798	त्रिशूर
+place_settlement_india	Q1656897	गढवा
+place_settlement_india	Q167715	तिरुवनन्तपुरम
+place_settlement_india	Q16892833	जैमङ्गलापुर
+place_settlement_india	Q169997	दार्जिलिङ
+place_settlement_india	Q170115	श्रीनगर
+place_settlement_india	Q170454	अगरतला
+place_settlement_india	Q17059715	कसार देवी
+place_settlement_india	Q171771	भुवनेश्वर
+place_settlement_india	Q172903	कटिहार
+place_settlement_india	Q17320310	राजेसुल्तानपुर
+place_settlement_india	Q174461	राँची
+place_settlement_india	Q1755440	छपरा
+place_settlement_india	Q176767	बोधगया
+place_settlement_india	Q1771762	पूर्णिया
+place_settlement_india	Q1772825	हिसार
+place_settlement_india	Q1785641	कोवलम
+place_settlement_india	Q178948	खजुराहो
+place_settlement_india	Q179046	फतेहपुर सिकरी
+place_settlement_india	Q186040	अयोध्या
+place_settlement_india	Q186141	गान्टोक
+place_settlement_india	Q18986820	ठाडिया ,राजस्थान
+place_settlement_india	Q192379	आइजोल
+place_settlement_india	Q1925191	समस्तीपुर
+place_settlement_india	Q1949134	खरगोन
+place_settlement_india	Q1949403	हाजीपुर
+place_settlement_india	Q19672275	पहेतिया
+place_settlement_india	Q1975540	इन्द्रप्रस्थ
+place_settlement_india	Q199528	देहरादून
+place_settlement_india	Q199605	गुवाहाटी
+place_settlement_india	Q200016	विशाखपट्नम
+place_settlement_india	Q200017	विजयवाड़ा
+place_settlement_india	Q200019	जोधपुर
+place_settlement_india	Q200049	अजमेर
+place_settlement_india	Q200054	जमशेदपुर
+place_settlement_india	Q200119	उज्जैन
+place_settlement_india	Q200123	लुधियाना
+place_settlement_india	Q200235	नासिक
+place_settlement_india	Q200237	मेरठ
+place_settlement_india	Q200311	मथुरा
+place_settlement_india	Q200663	फरीदाबाद
+place_settlement_india	Q200713	औरङ्गाबाद, महाराष्ट्र
+place_settlement_india	Q200718	बीकानेर
+place_settlement_india	Q200878	जबलपुर
+place_settlement_india	Q201631	ओरछा
+place_settlement_india	Q201832	अलीगढ़
+place_settlement_india	Q202139	आसनसोल
+place_settlement_india	Q203476	श्री विजयपुरम
+place_settlement_india	Q2036966	शिवपुरी
+place_settlement_india	Q207098	गाजियाबाद, उत्तर प्रदेश
+place_settlement_india	Q207324	कटक
+place_settlement_india	Q207752	शिलोङ्ग
+place_settlement_india	Q207754	तिरुचिरापल्ली
+place_settlement_india	Q207799	पुरी
+place_settlement_india	Q208000	मामल्लपुरम
+place_settlement_india	Q208097	इम्फाल
+place_settlement_india	Q208162	पटियाला
+place_settlement_india	Q2087687	कोडरमा
+place_settlement_india	Q214681	पणजी
+place_settlement_india	Q222267	कन्याकुमारी
+place_settlement_india	Q2223823	ऐनेगुन्डी
+place_settlement_india	Q2237414	लक्ष्मणगढ़
+place_settlement_india	Q228405	मदुरै
+place_settlement_india	Q2287213	टीकमगढ़
+place_settlement_india	Q22997102	बाघा कुसमार
+place_settlement_india	Q234056	कोहिमा
+place_settlement_india	Q2360633	सीतामढ़ी
+place_settlement_india	Q238508	गुरुग्राम
+place_settlement_india	Q242144	भिलाई
+place_settlement_india	Q242898	जैसलमेर
+place_settlement_india	Q242995	झाँसी
+place_settlement_india	Q244159	धनबाद
+place_settlement_india	Q244415	गोरखपुर
+place_settlement_india	Q2483944	शिवहर
+place_settlement_india	Q24928011	विद्यापति नगर
+place_settlement_india	Q2544374	नीमकाथाना
+place_settlement_india	Q255455	जम्मू
+place_settlement_india	Q2560573	मुण्डका
+place_settlement_india	Q256194	करनाल
+place_settlement_india	Q259030	मोगा
+place_settlement_india	Q271911	दिशपुर
+place_settlement_india	Q2721681	नारायण सरोवर
+place_settlement_india	Q2722762	अलवर
+place_settlement_india	Q2724894	रणथम्भोर किला
+place_settlement_india	Q273030	हरिद्वार
+place_settlement_india	Q2767858	मधुबनी, भारत
+place_settlement_india	Q29156637	पैगाँव
+place_settlement_india	Q2992462	अशोक नगर, चेन्नै
+place_settlement_india	Q2992986	मुरुदेश्वर
+place_settlement_india	Q30595144	छतवन
+place_settlement_india	Q30675461	भुरुगाओन
+place_settlement_india	Q318404	सिलवास
+place_settlement_india	Q321475	कोल्लम
+place_settlement_india	Q3236763	एस्प्लेनेड मार्ग, चान्दनी चौक, दिल्ली
+place_settlement_india	Q330531	कोटा
+place_settlement_india	Q3373052	भोजपुर, मध्य प्रदेश (भारत)
+place_settlement_india	Q3595139	हूली
+place_settlement_india	Q3630554	तुङ्गनाथ
+place_settlement_india	Q372773	रायपुर
+place_settlement_india	Q389755	पाटलिपुत्र
+place_settlement_india	Q39847179	काला चौना
+place_settlement_india	Q456624	अम्बाला
+place_settlement_india	Q459714	हस्तिनापुर
+place_settlement_india	Q461922	बीदर
+place_settlement_india	Q463252	दमन
+place_settlement_india	Q4660870	अररिया
+place_settlement_india	Q4663549	अबसपुरा
+place_settlement_india	Q4739131	क्रोमपेट
+place_settlement_india	Q4789666	कन्नूर
+place_settlement_india	Q4805771	अशोक नगर, इलाहाबाद
+place_settlement_india	Q4901843	भिट्ठामोड़
+place_settlement_india	Q500877	कालिम्पोङ
+place_settlement_india	Q502141	ऋषिकेश
+place_settlement_india	Q5074149	चारभुजा मन्दिर
+place_settlement_india	Q518791	वेरावल
+place_settlement_india	Q553907	पुरान गोवा
+place_settlement_india	Q5584396	गोरखपुर लोक सभा निर्वाचन क्षेत्र
+place_settlement_india	Q5635997	एचएसआर लेआउट
+place_settlement_india	Q564781	यादगीर
+place_settlement_india	Q582958	अरेराज
+place_settlement_india	Q584295	उडुपी
+place_settlement_india	Q584823	अरक्कोनम
+place_settlement_india	Q584845	अलन्दूर
+place_settlement_india	Q593256	कुरुक्षेत्र
+place_settlement_india	Q593695	पन्ना, मध्य प्रदेश
+place_settlement_india	Q598985	बेगूसराय
+place_settlement_india	Q60626335	गंगासागर
+place_settlement_india	Q612328	बलरामपुर
+place_settlement_india	Q614890	कन्नौज
+place_settlement_india	Q6301868	जुबली हिल्स
+place_settlement_india	Q631849	दिउ
+place_settlement_india	Q639421	पुदुचेरी
+place_settlement_india	Q6400983	खाटू
+place_settlement_india	Q6473218	लहरियासराई
+place_settlement_india	Q65410800	खूंटी जिला
+place_settlement_india	Q65410917	तिरुअनन्तपुरम
+place_settlement_india	Q65412730	मुझफ्फरनगर जिला
+place_settlement_india	Q66485	जयपुर
+place_settlement_india	Q66568	कानपुर
+place_settlement_india	Q66616	इन्दौर
+place_settlement_india	Q688281	वृन्दावन
+place_settlement_india	Q695221	माउण्ट आबू
+place_settlement_india	Q6965288	नारायणा
+place_settlement_india	Q7180187	बलिया
+place_settlement_india	Q720133	गोपालगञ्ज जिला
+place_settlement_india	Q721917	सुल्तानगञ्ज
+place_settlement_india	Q7377510	रुद्रनाथ मन्दिर
+place_settlement_india	Q740050	गौर नगरपालिका
+place_settlement_india	Q7521204	सिमरी बख्तियारपुर
+place_settlement_india	Q760714	भागलपुर
+place_settlement_india	Q7918771	वेलाचेरी
+place_settlement_india	Q79980	बनारस
+place_settlement_india	Q80484	पटना
+place_settlement_india	Q808365	बाड़मेर
+place_settlement_india	Q80989	भोपाल
+place_settlement_india	Q825673	कुशीनगर
+place_settlement_india	Q83786	शिमला
+place_settlement_india	Q860452	बिलासपुर
+place_settlement_india	Q878237	इटावा
+place_settlement_india	Q888908	मिर्जापुर
+place_settlement_india	Q90831589	पिपरा दीक्षित
+place_settlement_india	Q911310	ठुमकूर
+place_settlement_india	Q91610650	नेहरा वेस्ट
+place_settlement_india	Q939610	उन्नाव
+place_settlement_india	Q956893	मलप्पुरम
+place_settlement_india	Q96380003	गूजेपुर
+place_settlement_india	Q967961	श्री माधोपुर
+place_settlement_india	Q980917	चिकमगलूर
+place_settlement_india	Q986135	छिन्दवाड़ा
+place_settlement_india	Q10086	मैसूर
+place_settlement_india	Q1070	अहमदाबाद
+place_settlement_india	Q1156	मुम्बई
+place_settlement_india	Q11854	राजकोट
+place_settlement_india	Q11909	वडोदरा
+place_settlement_india	Q11910	गान्धीनगर
+place_settlement_india	Q1348	कोलकाता
+place_settlement_india	Q1352	चेन्नई
+place_settlement_india	Q1353	दिल्ली
+place_settlement_india	Q1355	बेङ्गलोर
+place_settlement_india	Q1361	हैदराबाद
+place_settlement_india	Q1513	नागपुर
+place_settlement_india	Q1538	पुणे
+place_settlement_india	Q1800	कोच्चि
+place_settlement_india	Q27832	देवप्रयाग
+place_settlement_india	Q28729	कोझिकोड
+place_settlement_india	Q36796	मुँगेर
+place_settlement_india	Q37112	गुलबर्गा
+place_settlement_india	Q41128	ईटानगर
+place_settlement_india	Q42941	आगरा
+place_settlement_india	Q43433	चण्डीगढ
+place_settlement_india	Q4629	सूरत
+place_settlement_india	Q47916	लखनऊ
+place_settlement_india	Q48403	अमृतसर
+place_settlement_india	Q58794	सतना
+place_settlement_india	Q61445	नवी मुम्बई
+place_settlement_india	Q9468	धोलावीरा
+place_settlement_india	Q987	नयाँ दिल्ली
+place_settlement_india	Q9885	कोयम्बटोर
+district_state	Q100067	नवादा जिला
+district_state	Q100082	पूर्णिया जिला
+district_state	Q100085	रोहतास जिला
+district_state	Q100093	शेखपुरा जिला
+district_state	Q100117	समस्तीपुर जिला
+district_state	Q100120	सहरसा जिला
+district_state	Q100124	पश्चिम चम्पारण जिला
+district_state	Q100130	वैशाली जिला
+district_state	Q100131	सीवान जिला
+district_state	Q100139	सुपौल जिला
+district_state	Q100144	सीतामढ़ी जिला
+district_state	Q100146	सारन जिला
+district_state	Q100157	बिलासपुर जिला, छत्तिसगढ
+district_state	Q1030918	मलप्पुरम जिला
+district_state	Q107941	मध्य दिल्ली जिला
+district_state	Q107960	पूर्वी दिल्ली जिला
+district_state	Q1144349	गोरखपुर जिला
+district_state	Q12945777	सीकर ज़िला
+district_state	Q1357107	टिहरी जिला
+district_state	Q1434965	जोधपुर ज़िला
+district_state	Q1518847	मऊ जिला
+district_state	Q15732396	आगर मालवा जिला
+district_state	Q1585433	प्रतापगढ़ ज़िला
+district_state	Q165264	चित्रदुर्ग
+district_state	Q172385	फिरोजपुर जिला
+district_state	Q1773416	लखनऊ जिला
+district_state	Q1773426	प्रयागराज जिला
+district_state	Q1773437	उत्तरकाशी जिला
+district_state	Q1797245	भोपाल जिला
+district_state	Q1797254	पलामू जिला
+district_state	Q1797372	चमोली जिला
+district_state	Q1805066	अल्मोड़ा जिला
+district_state	Q1805082	उधम सिंह नगर जिला
+district_state	Q1815223	रायसेन जिला
+district_state	Q1815253	विदिशा जिला
+district_state	Q1815279	बैतूल जिला
+district_state	Q1815740	देहरादून जिला
+district_state	Q1816657	मैनपुरी जिला
+district_state	Q1833306	राजगढ़ जिला
+district_state	Q1870014	मंदसौर जिला
+district_state	Q1945416	हजारीबाग जिला
+district_state	Q1946950	फिरोजाबाद जिला
+district_state	Q1947380	राँची जिला
+district_state	Q1948301	लोहरदग्गा जिला
+district_state	Q1950527	पश्चिमी सिंहभूम जिला
+district_state	Q1979499	चतरा जिला
+district_state	Q1986096	छिंदवाड़ा जिला
+district_state	Q2025998	देवास जिला
+district_state	Q202822	अमृतसर जिल्ला
+district_state	Q2030017	देवघर जिला
+district_state	Q2085310	ग्वालियर जिला
+district_state	Q2085336	झाबुआ जिला
+district_state	Q2085421	सागर जिला
+district_state	Q2085436	खंडवा जिला
+district_state	Q2085464	शहडोल जिला
+district_state	Q2085480	कोडरमा जिला
+district_state	Q2086226	अंबाला
+district_state	Q2125592	बुरहानपुर जिला
+district_state	Q2126754	बडवानी जिला
+district_state	Q2173003	हरदा जिला
+district_state	Q2206266	दतिया जिला
+district_state	Q2221184	सिवनी जिला
+district_state	Q2240791	धनबाद जिला
+district_state	Q2244762	लातेहार जिला
+district_state	Q2246416	अशोकनगर जिला
+district_state	Q2273900	खरगोन जिला
+district_state	Q2295865	गुमला जिला
+district_state	Q2295925	बोकारो जिला
+district_state	Q2295930	पाकुड़ जिला
+district_state	Q2299029	सीहोर जिला
+district_state	Q2299042	शिवपुरी जिला
+district_state	Q2299069	धार जिला
+district_state	Q2299093	अनूपपुर जिला
+district_state	Q2299164	रतलाम जिला
+district_state	Q2302065	गिरीडीह जिला
+district_state	Q2302076	गढवा जिला
+district_state	Q2341467	मुरैना जिला
+district_state	Q2341616	नरसिंहपुर जिला
+district_state	Q2341630	पन्ना जिला
+district_state	Q2341670	मंडला जिला
+district_state	Q2341700	भिंड जिला
+district_state	Q2341713	नीमच जिला
+district_state	Q2360266	बक्सा जिला
+district_state	Q2362658	सराइकेला खरसावाँ जिला
+district_state	Q2373368	निचली दिबाङ घाटी जिला
+district_state	Q2398551	डिंडौरी जिला
+district_state	Q2449506	कुरुङ कुमे जिला
+district_state	Q2449760	टीकमगढ जिला
+district_state	Q2449785	छतरपुर जिला
+district_state	Q2449793	सीधी जिला
+district_state	Q2449803	शाजापुर जिला
+district_state	Q2452921	पूर्वी सिंहभूम जिला
+district_state	Q2479331	दमोह जिला
+district_state	Q2574898	चिरांग जिला
+district_state	Q2577657	दुमका जिला
+district_state	Q2577924	सतना जिला
+district_state	Q2597889	सिमडेगा जिला
+district_state	Q2663612	रामगढ़ जिला
+district_state	Q2667586	अलीराजपुर जिला
+district_state	Q2668638	सिंगरौली जिला
+district_state	Q288278	चम्पावत जिला
+district_state	Q2980986	जामताड़ा जिला
+district_state	Q321998	उदलगुड़ी जिला
+district_state	Q413037	अजमेर ज़िला
+district_state	Q449690	अलवर ज़िला
+district_state	Q456764	अम्बेडकर नगर
+district_state	Q526862	रीवा जिला
+district_state	Q579205	उत्तरा कन्नड
+district_state	Q584644	बलिया जिला
+district_state	Q606343	आगरा जिला
+district_state	Q620105	श्योपुर जिला
+district_state	Q620297	उमरिया जिला
+district_state	Q620801	होशंगाबाद जिला
+district_state	Q632093	जबलपुर जिला
+district_state	Q63563797	निवाड़ी जिला
+district_state	Q638980	गोड्डा जिला
+district_state	Q641904	बालाघाट जिला
+district_state	Q677037	तेलङ्गाना
+district_state	Q742938	इन्दौर जिला
+district_state	Q746441	कटनी जिला
+district_state	Q766918	अलीगढ़ जिला
+district_state	Q767878	साहिबगंज जिला
+district_state	Q77367	कैमुर जिला
+district_state	Q77375	किशनगञ्ज जिला
+district_state	Q77452	मुङ्गेर जिला
+district_state	Q77474	मधुबनी जिला
+district_state	Q77505	लखीसराय जिला
+district_state	Q77568	कटिहार जिला
+district_state	Q77633	नालन्दा जिला
+district_state	Q77746	मधेपुरा जिला
+district_state	Q778996	बीकानेर ज़िला
+district_state	Q793553	आजमगढ जिला
+district_state	Q806969	बांसवाड़ा ज़िला
+district_state	Q83108	बीजापुर
+district_state	Q892641	उज्जैन जिला
+district_state	Q930027	गुना जिला
+district_state	Q956732	हासन
+district_state	Q999432	कोटा ज़िला
+district_state	Q1061	गुजरात
+district_state	Q1159	आन्ध्र प्रदेश
+district_state	Q1162	अरुणाचल प्रदेश
+district_state	Q1164	असाम
+district_state	Q1165	बिहार
+district_state	Q1168	छत्तिसगढ
+district_state	Q1171	गोवा
+district_state	Q1174	हरियाणा
+district_state	Q1177	हिमाचल प्रदेश
+district_state	Q1180	जम्मु आर कश्मिर
+district_state	Q1184	झारखण्ड
+district_state	Q1185	कर्नाटका
+district_state	Q1186	केरला
+district_state	Q1188	मध्ये प्रदेस
+district_state	Q1191	महाराष्ट्र
+district_state	Q1193	मणिपुर
+district_state	Q1195	मेघालय
+district_state	Q1356	पश्चिम बङ्गाल
+district_state	Q1363	त्रिपुरा
+district_state	Q1437	राजस्थान
+district_state	Q1445	तामिलनाडु
+district_state	Q1498	उत्तर प्रदेश
+district_state	Q1499	उत्तराखण्ड
+district_state	Q1502	मिजोरम
+district_state	Q1505	सिक्किम
+district_state	Q15212	अनन्तपुर जिला
+district_state	Q15213	चित्तूर जिला
+district_state	Q15338	पूर्व गोदावरी जिला
+district_state	Q15341	गुन्टुर जिला
+district_state	Q15342	कडपा जिला
+district_state	Q15381	कुर्नूल जिला
+district_state	Q15382	कृष्णा जिला
+district_state	Q15383	नेल्लोर जिला
+district_state	Q15390	प्रकाशम जिला
+district_state	Q15392	विजयनगरम जिला
+district_state	Q15394	विशाखापट्टनम जिला
+district_state	Q15395	श्रीकाकुलम जिला
+district_state	Q15404	पच्छिम गोदावरी जिला
+district_state	Q15413	अन्जाव जिला
+district_state	Q15419	पूर्व सियाङ जिला
+district_state	Q15424	पूर्व कमेङ जिला
+district_state	Q15427	चेङ्गलङ जिला
+district_state	Q15432	पपुमपारे जिला
+district_state	Q15436	निचली सुबनसिरी जिला
+district_state	Q15438	लोहित जिला
+district_state	Q15446	दिबाङ घाटी
+district_state	Q15448	तिरप जिला
+district_state	Q15449	तवाङ जिला
+district_state	Q15453	पच्छिम सियाङ जिला
+district_state	Q15459	पच्छिम कामेङ जिला
+district_state	Q15464	उपरी सुबनसिरी जिला
+district_state	Q15465	ऊपरी सियाङ जिला
+district_state	Q1599	नागा ल्याण्ड
+district_state	Q22048	उडिसा
+district_state	Q22424	पन्जाब
+district_state	Q41249	बारपेटा जिला
+district_state	Q42016	बाड़मेर ज़िला
+district_state	Q42461	दारांग जिला
+district_state	Q42611	जोरहाट जिला
+district_state	Q42743	लखीमपुर जिला
+district_state	Q42756	तिनसुकिया जिला
+district_state	Q42901	अररिया जिला
+district_state	Q42917	अरवल जिला
+district_state	Q43086	औरङ्गाबाद जिला
+district_state	Q43097	बाँका जिला
+district_state	Q46107	दादरा आर नगर हवेली
+district_state	Q49153	भोजपुर जिला
+district_state	Q49155	भागलपुर जिला
+district_state	Q49157	बेगूसराय जिला
+district_state	Q49159	पूर्वी चम्पारण जिला
+district_state	Q49160	दड़िभङ्गा जिला
+district_state	Q49161	बक्सर जिला
+district_state	Q49168	जमुई जिला
+district_state	Q49173	गया जिला
+district_state	Q49175	खगड़िया जिला
+district_state	Q49176	जहानाबाद जिला
