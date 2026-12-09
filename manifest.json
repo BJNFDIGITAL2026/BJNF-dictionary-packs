@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "BJNFDIGITAL2026/BJNF-dictionary-packs",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-09",
   "packs": [
     {
       "code": "as",
@@ -277,6 +277,171 @@
       "license_file": "licenses/ur/SOURCES_AND_LICENCES.txt",
       "source": "IndicCorp v2 (AI4Bharat) - CC0 - + Wikidata sector labels (CC0) - words only",
       "licence_review": "source licences verified from the dataset cards; AI-reviewed samples only - NOT native-speaker reviewed (see review/ur/AI_REVIEW.md)"
+    },
+    {
+      "code": "tew",
+      "version": 1,
+      "path": "packs/tew/1/tew.txt.gz",
+      "sha256": "13250b3cbea66ca6a09c104cb9abf2c7bd8940ea25e052e94170a619d03eb86b",
+      "bytes": 32545,
+      "words": 5732,
+      "license_file": "licenses/tew/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/tew/"
+    },
+    {
+      "code": "hiw",
+      "version": 1,
+      "path": "packs/hiw/1/hiw.txt.gz",
+      "sha256": "edc3a79e4baae8c091d9f551c0752df5fb08e19cf33d1a03783c69a7703142ac",
+      "bytes": 403686,
+      "words": 84594,
+      "license_file": "licenses/hiw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/hiw/"
+    },
+    {
+      "code": "mrw",
+      "version": 1,
+      "path": "packs/mrw/1/mrw.txt.gz",
+      "sha256": "239a5971674eb4e28c6cb0afcc6af8a7fb62ebd4837fc7ccda57a0cb028a2682",
+      "bytes": 25603,
+      "words": 5135,
+      "license_file": "licenses/mrw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/mrw/"
+    },
+    {
+      "code": "new",
+      "version": 1,
+      "path": "packs/new/1/new.txt.gz",
+      "sha256": "2d9041a5d0630d120b5f087ec9606f5b13906649196647ccbdc8a109405c4a0c",
+      "bytes": 19691,
+      "words": 3894,
+      "license_file": "licenses/new/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/new/"
+    },
+    {
+      "code": "saw",
+      "version": 1,
+      "path": "packs/saw/1/saw.txt.gz",
+      "sha256": "ddcb99ddc0341777f084b0f385712daa02eb03b7ec5da1b1418ed5b6c1983819",
+      "bytes": 11612,
+      "words": 2067,
+      "license_file": "licenses/saw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/saw/"
+    },
+    {
+      "code": "bnw",
+      "version": 1,
+      "path": "packs/bnw/1/bnw.txt.gz",
+      "sha256": "22e7f4a3015dfa95bd3f87e725470934bcdeffd118f6304ba7428b5737129343",
+      "bytes": 127871,
+      "words": 26998,
+      "license_file": "licenses/bnw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/bnw/"
+    },
+    {
+      "code": "asw",
+      "version": 1,
+      "path": "packs/asw/1/asw.txt.gz",
+      "sha256": "551b449f155c65dda0d6aaf832479d232e9f75ddf49b47bce5bd36f0d96c2bf0",
+      "bytes": 18834,
+      "words": 3853,
+      "license_file": "licenses/asw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/asw/"
+    },
+    {
+      "code": "guw",
+      "version": 1,
+      "path": "packs/guw/1/guw.txt.gz",
+      "sha256": "b862e8434f5bdb4d62335a19b5155b22eb5ce9acd5645ead5b534e8a7207adf1",
+      "bytes": 30861,
+      "words": 6598,
+      "license_file": "licenses/guw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/guw/"
+    },
+    {
+      "code": "paw",
+      "version": 1,
+      "path": "packs/paw/1/paw.txt.gz",
+      "sha256": "7d41c3530079e7af3622a38d483dedc4a385539d4535da994ab4cabe88aa435e",
+      "bytes": 31517,
+      "words": 6940,
+      "license_file": "licenses/paw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/paw/"
+    },
+    {
+      "code": "orw",
+      "version": 1,
+      "path": "packs/orw/1/orw.txt.gz",
+      "sha256": "6659c0bef52a77778d895cc8b869727381394441f87e113273bab4755fadd087",
+      "bytes": 37199,
+      "words": 7416,
+      "license_file": "licenses/orw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/orw/"
+    },
+    {
+      "code": "taw",
+      "version": 1,
+      "path": "packs/taw/1/taw.txt.gz",
+      "sha256": "e0e113eb6da2e1cedb505b6328f607b9bd96e8b4e6b4b6f6d91cbe568a1239e6",
+      "bytes": 153419,
+      "words": 30594,
+      "license_file": "licenses/taw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/taw/"
+    },
+    {
+      "code": "knw",
+      "version": 1,
+      "path": "packs/knw/1/knw.txt.gz",
+      "sha256": "87155aaf7df992081c052ff7b522cca4149f102691f1a2c499d9f0602ad2762a",
+      "bytes": 61658,
+      "words": 12398,
+      "license_file": "licenses/knw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/knw/"
+    },
+    {
+      "code": "mlw",
+      "version": 1,
+      "path": "packs/mlw/1/mlw.txt.gz",
+      "sha256": "9cf872e85c061c6b2b44d13c39b635c8e04d78e9f054ea369f7c5e9052c497bb",
+      "bytes": 135911,
+      "words": 26097,
+      "license_file": "licenses/mlw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/mlw/"
+    },
+    {
+      "code": "urw",
+      "version": 1,
+      "path": "packs/urw/1/urw.txt.gz",
+      "sha256": "852f2133a20862af328099fab1047cfd4f9132e9dfe4928753808e6851a7b188",
+      "bytes": 113170,
+      "words": 29258,
+      "license_file": "licenses/urw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/urw/"
+    },
+    {
+      "code": "sdw",
+      "version": 1,
+      "path": "packs/sdw/1/sdw.txt.gz",
+      "sha256": "718ce57f5c7ae9743bf066f42e8c2fbf22af394bc98c44a1d846204ffe626283",
+      "bytes": 5265,
+      "words": 1234,
+      "license_file": "licenses/sdw/SOURCES_AND_LICENCES.txt",
+      "source": "Wikidata (CC0 1.0) labels split into words: rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people. Words only.",
+      "licence_review": "source licence verified CC0; automatic filtering only; native-speaker review NOT done yet - published on the owner's decision, errors to be reported by users; review sheets: review/sdw/"
     }
   ]
 }
