@@ -1,0 +1,12 @@
+BJNF AI Keyboard - Wikidata sector words pack (taw, language ta) - sources and licences
+
+CONTENT
+  Words taken from Wikidata labels (rivers, mountains, birds, animals, places, villages, temples, positions, professions, notable people ...) in language "ta". Labels are split into single words; only the words and how often they occur are kept. No definitions, sentences or descriptions.
+  Words that occur once and come only from labels of people are dropped (rare personal names). Words already in the main ta pack are left out.
+
+LICENCE
+  Wikidata structured data is released under CC0 1.0 (public domain dedication): https://www.wikidata.org/wiki/Wikidata:Licensing
+  Retrieved 2026-12-02 through https://query.wikidata.org/sparql (raw files and manifests on branch dictprep/wikidata, folder dictprep/wikidata2).
+
+STATUS
+  Native-speaker spelling review: PENDING. Do not merge to main or add to manifest.json until a ta speaker has signed review/taw/.
